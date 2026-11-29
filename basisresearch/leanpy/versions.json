@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.2.0",
+  "data": [
+    {
+      "version": "0.1.0",
+      "revision": "0291e94262978cb605fbd1d11c10f70823cc2e78",
+      "date": "2026-10-30T23:24:03Z",
+      "tag": null,
+      "toolchain": "leanprover/lean4:v4.34.1",
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "Regex",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "30b7188eeecd7268d0f9816f97eb6304083c1bfb",
+          "inputRev": "v4.34.0-rc1",
+          "url": "https://github.com/pandaman64/lean-regex.git"
+        },
+        {
+          "type": "git",
+          "name": "Pantograph",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "92d4818a4b343d7be293731e03359a19e8082626",
+          "inputRev": "dev",
+          "url": "https://github.com/leanprover/Pantograph.git"
+        },
+        {
+          "type": "git",
+          "name": "LSpec",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "3e23a4ad2e91eaf07845cecad157b7ffbb437aed",
+          "inputRev": "3e23a4ad2e91eaf07845cecad157b7ffbb437aed",
+          "url": "https://github.com/argumentcomputer/LSpec.git"
+        }
+      ]
+    }
+  ]
+}

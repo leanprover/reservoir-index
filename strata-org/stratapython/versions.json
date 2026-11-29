@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.2.0",
+  "data": [
+    {
+      "version": "0.1.0",
+      "revision": "44cc18ceee18d133b6bcdbe0d3f36f2363828d13",
+      "date": "2026-11-29T11:45:23Z",
+      "tag": null,
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "Strata",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "cade020ff447a8e673318d6a294de4b8d2ddd0d7",
+          "inputRev": "main",
+          "url": "https://github.com/strata-org/Strata.git"
+        },
+        {
+          "type": "git",
+          "name": "plausible",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "4bdad1f417437e3331492708ce8320aec350280a",
+          "inputRev": "bump_to_v4.29.0-rc8",
+          "url": "https://github.com/leanprover-community/plausible.git"
+        },
+        {
+          "type": "git",
+          "name": "StrataDDM",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "aa0bf21c7317b7dafdd1e8f548d1ad68308a27af",
+          "inputRev": "main",
+          "url": "https://github.com/strata-org/Strata-DDM"
+        }
+      ]
+    }
+  ]
+}

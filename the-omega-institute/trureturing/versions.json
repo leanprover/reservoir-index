@@ -3,8 +3,8 @@
   "data": [
     {
       "version": "0.1.0",
-      "revision": "f599c36084344d30aaef4097ada7258e68c45067",
-      "date": "2026-11-22T14:02:02Z",
+      "revision": "0709f8824b36cb00eb89a373e65ea2974e52f4d9",
+      "date": "2026-11-29T14:14:18Z",
       "tag": null,
       "toolchain": "leanprover/lean4:v4.35.0",
       "platformIndependent": null,
@@ -14,6 +14,16 @@
       ],
       "readmeFile": "README.md",
       "dependencies": [
+        {
+          "type": "git",
+          "name": "omegamath",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "7c27e57f7671c6739b42c5c0b6639f9dd3108f50",
+          "inputRev": "7c27e57f7671c6739b42c5c0b6639f9dd3108f50",
+          "url": "https://github.com/the-omega-institute/omegamath"
+        },
         {
           "type": "git",
           "name": "mathlib",
