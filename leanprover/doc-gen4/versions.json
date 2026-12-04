@@ -3,10 +3,10 @@
   "data": [
     {
       "version": "0.0.0",
-      "revision": "2dfc6cfccf0a9726fa1c9d25fa0ad4ce5c8315f7",
-      "date": "2026-11-30T14:26:17Z",
-      "tag": null,
-      "toolchain": "leanprover/lean4:v4.37.0-rc1",
+      "revision": "3a97c5d2f472b627f6a28da2ff4aff6ad7949331",
+      "date": "2026-12-03T15:06:34Z",
+      "tag": "v4.37.0-rc2",
+      "toolchain": "leanprover/lean4:v4.37.0-rc2",
       "platformIndependent": null,
       "license": null,
       "licenseFiles": [
@@ -20,7 +20,7 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": false,
-          "rev": "f70f98332fcc304da5f19ad6097a0f25d0ea18fb",
+          "rev": "2d58529003998db1e00636269760bc632823c438",
           "inputRev": "main",
           "url": "https://github.com/leanprover/leansqlite"
         },
@@ -30,7 +30,7 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": false,
-          "rev": "c830de39b67d5d447d854a4e390fff9bb0a9c897",
+          "rev": "ede83ee5d3be8ccd213d851768a67f53536c52b1",
           "inputRev": "main",
           "url": "https://github.com/leanprover/lean4-cli"
         },
@@ -40,7 +40,7 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": false,
-          "rev": "27be2261f203ec722a662fcf6b4be2c8e6fb7de8",
+          "rev": "06ef2c76f17898757ea3f68b8561173ef3078133",
           "inputRev": "main",
           "url": "https://github.com/fgdorais/lean4-unicode-basic"
         },
@@ -50,7 +50,7 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": false,
-          "rev": "72b116a13f22320bc7d1845da9bd6eaaaf52119c",
+          "rev": "59c0792900369e83f2388212e8fdc000290fa642",
           "inputRev": "master",
           "url": "https://github.com/dupuisf/BibtexQuery"
         },
@@ -60,7 +60,72 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": false,
-          "rev": "31907cc18f48a95384f99cee5582c00fb39e0f67",
+          "rev": "1651a1ae9f51979811c934203503a2c383c79d3e",
+          "inputRev": "main",
+          "url": "https://github.com/acmepjz/md4lean"
+        }
+      ]
+    },
+    {
+      "version": "0.0.0",
+      "revision": "3a97c5d2f472b627f6a28da2ff4aff6ad7949331",
+      "date": "2026-12-03T15:06:34Z",
+      "tag": "v4.37.0-rc2",
+      "toolchain": "leanprover/lean4:v4.37.0-rc2",
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "leansqlite",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "2d58529003998db1e00636269760bc632823c438",
+          "inputRev": "main",
+          "url": "https://github.com/leanprover/leansqlite"
+        },
+        {
+          "type": "git",
+          "name": "Cli",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "ede83ee5d3be8ccd213d851768a67f53536c52b1",
+          "inputRev": "main",
+          "url": "https://github.com/leanprover/lean4-cli"
+        },
+        {
+          "type": "git",
+          "name": "UnicodeBasic",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "06ef2c76f17898757ea3f68b8561173ef3078133",
+          "inputRev": "main",
+          "url": "https://github.com/fgdorais/lean4-unicode-basic"
+        },
+        {
+          "type": "git",
+          "name": "BibtexQuery",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "59c0792900369e83f2388212e8fdc000290fa642",
+          "inputRev": "master",
+          "url": "https://github.com/dupuisf/BibtexQuery"
+        },
+        {
+          "type": "git",
+          "name": "MD4Lean",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "1651a1ae9f51979811c934203503a2c383c79d3e",
           "inputRev": "main",
           "url": "https://github.com/acmepjz/md4lean"
         }
@@ -75,7 +140,7 @@
       "platformIndependent": null,
       "license": null,
       "licenseFiles": [
-        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+        "LICENSE"
       ],
       "readmeFile": "README.md",
       "dependencies": [
@@ -140,7 +205,7 @@
       "platformIndependent": null,
       "license": null,
       "licenseFiles": [
-        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+        "LICENSE"
       ],
       "readmeFile": "README.md",
       "dependencies": [
@@ -2660,7 +2725,7 @@
       "platformIndependent": null,
       "license": null,
       "licenseFiles": [
-        "LICENSE"
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
       ],
       "readmeFile": "README.md",
       "dependencies": [

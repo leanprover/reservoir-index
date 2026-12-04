@@ -3,10 +3,10 @@
   "data": [
     {
       "version": "0.1.0",
-      "revision": "d688e1e5b96a50499977e76c067305a9272bc0b3",
-      "date": "2026-10-21T19:04:24Z",
-      "tag": "nightly-20261022",
-      "toolchain": "leanprover/lean4:v4.34.0",
+      "revision": "aa16e820649ecb8b7eb7931dbfde8276d33d1d2a",
+      "date": "2026-12-02T22:04:54Z",
+      "tag": "nightly-20261203",
+      "toolchain": "leanprover/lean4:v4.35.0",
       "platformIndependent": null,
       "license": null,
       "licenseFiles": [
@@ -16,12 +16,22 @@
       "dependencies": [
         {
           "type": "git",
+          "name": "basalt",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "2c6e912897f96ab8838617f69494a5916b2ef078",
+          "inputRev": "2c6e912897f96ab8838617f69494a5916b2ef078",
+          "url": "https://github.com/hgoldstein95/basalt"
+        },
+        {
+          "type": "git",
           "name": "proofwidgets",
           "scope": "leanprover-community",
           "version": "0.0.0",
           "transitive": false,
-          "rev": "106ff4fafc74ef4ac99d81dbf3ab399118f497a5",
-          "inputRev": "106ff4fafc74ef4ac99d81dbf3ab399118f497a5",
+          "rev": "df72b022e558978a1c50264cfc4d7fec86fa8e04",
+          "inputRev": "df72b022e558978a1c50264cfc4d7fec86fa8e04",
           "url": "https://github.com/leanprover-community/ProofWidgets4"
         },
         {
@@ -30,8 +40,8 @@
           "scope": "leanprover-community",
           "version": "0.0.0",
           "transitive": false,
-          "rev": "118aa17ee84656b8bd727fef7c458ee8c833385c",
-          "inputRev": "118aa17ee84656b8bd727fef7c458ee8c833385c",
+          "rev": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+          "inputRev": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
           "url": "https://github.com/leanprover-community/plausible"
         },
         {
@@ -40,9 +50,79 @@
           "scope": "leanprover-community",
           "version": "0.0.0",
           "transitive": false,
-          "rev": "f2effa3d803fda822b1f97b806c47cf2adfbcbc2",
-          "inputRev": "f2effa3d803fda822b1f97b806c47cf2adfbcbc2",
+          "rev": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+          "inputRev": "66e469188fe07963e5cf666c7d4433f45b8131c5",
           "url": "https://github.com/leanprover-community/batteries"
+        },
+        {
+          "type": "git",
+          "name": "splitmix",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "b21ce28b4d926bdad26c0f6737ae4fdd98e45519",
+          "inputRev": "splitmix-0.3.0",
+          "url": "https://github.com/hgoldstein95/splitmix"
+        },
+        {
+          "type": "git",
+          "name": "mathlib",
+          "scope": "leanprover-community",
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+          "inputRev": "v4.35.0",
+          "url": "https://github.com/leanprover-community/mathlib4"
+        },
+        {
+          "type": "git",
+          "name": "LeanSearchClient",
+          "scope": "leanprover-community",
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+          "inputRev": "main",
+          "url": "https://github.com/leanprover-community/LeanSearchClient"
+        },
+        {
+          "type": "git",
+          "name": "importGraph",
+          "scope": "leanprover-community",
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+          "inputRev": "main",
+          "url": "https://github.com/leanprover-community/import-graph"
+        },
+        {
+          "type": "git",
+          "name": "aesop",
+          "scope": "leanprover-community",
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "4a174c490d8707121c4a9290800489f105d85e07",
+          "inputRev": "master",
+          "url": "https://github.com/leanprover-community/aesop"
+        },
+        {
+          "type": "git",
+          "name": "Qq",
+          "scope": "leanprover-community",
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+          "inputRev": "master",
+          "url": "https://github.com/leanprover-community/quote4"
+        },
+        {
+          "type": "git",
+          "name": "Cli",
+          "scope": "leanprover",
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "c24fe6078c630e89b489bffe59b3e20ac30d12c8",
+          "inputRev": "v4.35.0",
+          "url": "https://github.com/leanprover/lean4-cli"
         }
       ]
     }
