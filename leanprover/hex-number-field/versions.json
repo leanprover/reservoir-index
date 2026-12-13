@@ -1,0 +1,3040 @@
+{
+  "schemaVersion": "1.2.0",
+  "data": [
+    {
+      "version": "0.0.0",
+      "revision": "02723e08f9f2f343f51e27ae2a796304154bf0e9",
+      "date": "2026-12-13T03:27:38Z",
+      "tag": "v0.13.0",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "batteries",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+          "inputRev": "main",
+          "url": "https://github.com/leanprover-community/batteries"
+        },
+        {
+          "type": "git",
+          "name": "HexBerlekampZassenhaus",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "40f8f52a87fedb80985814e1a1460246ee091015",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-berlekamp-zassenhaus.git"
+        },
+        {
+          "type": "git",
+          "name": "HexResultant",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "b9df103085f6ea43eb25008295dc5c690b3e77e0",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-resultant.git"
+        },
+        {
+          "type": "git",
+          "name": "HexRowReduce",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "ac0e147ffeaed9e68d288f43004a9431d5d58c03",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-row-reduce.git"
+        },
+        {
+          "type": "git",
+          "name": "HexRoots",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "8b0d0a5c18b281b9ea804b4f1679dc69c924450d",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-roots.git"
+        },
+        {
+          "type": "git",
+          "name": "HexLLL",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "1f70a2e257007338f1808b8fcceb933f8fae9e2e",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-lll.git"
+        },
+        {
+          "type": "git",
+          "name": "HexHensel",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "de7582ab8e3b3cf87be6baa17c20690dc3617459",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-hensel.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBerlekamp",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "fc7328493ded284fcd97c81df1c23ca97fc9a28c",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-berlekamp.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBasic",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "2a29fd928d0a4d9e0dd8146948814ef69112202c",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-basic.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPoly",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "507052f31d580fe61c6ac7643a8bc5b64c17a2c4",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-poly.git"
+        },
+        {
+          "type": "git",
+          "name": "HexMatrix",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "a39993a290907d26a28e16ef2d973aa2e0cdffdb",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-matrix.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPolyZ",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "cf31a17f95b0a00e6a5eab02cc78f38b7992bcba",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-poly-z.git"
+        },
+        {
+          "type": "git",
+          "name": "HexGramSchmidt",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "7ce68b74f9e88a35a8359d788ff264d1c5f70a9c",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-gram-schmidt.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPolyFp",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "291c3a37b2ecff183d091976cbea86ee7993fc6c",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-poly-fp.git"
+        },
+        {
+          "type": "git",
+          "name": "HexGFqRing",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "2925d33a9605ef3f8fd8be9a131ef10b7d618f39",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-gfq-ring.git"
+        },
+        {
+          "type": "git",
+          "name": "HexArith",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "6fc6dfbc284349714fdf90f253a41bae6b305197",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-arith.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBareiss",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "a1342db6a5af0d2d058ab3ea4c76560e59314cf2",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-bareiss.git"
+        },
+        {
+          "type": "git",
+          "name": "HexDeterminant",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "2930492e640d7bd58b0d23311f9e102b9501f511",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-determinant.git"
+        },
+        {
+          "type": "git",
+          "name": "HexModArith",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "69a07c7b43a048a7bb652d71c66c8d7ab4aa1141",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-mod-arith.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPrimality",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "9dd027c761de7b682f561bc2731f71fe830331d1",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-primality.git"
+        },
+        {
+          "type": "git",
+          "name": "HexTruncatedSeries",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "7ad303abdce5178f42140a04c7f47d4a78175bcd",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-truncated-series.git"
+        },
+        {
+          "type": "git",
+          "name": "HexModular",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "8ccb0bbb3587a580208792e12c904447b8bb2ea4",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-modular.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPolyFast",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "1c61a75ddb759bb8cd41cb005ecd185ad361c768",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-poly-fast.git"
+        }
+      ]
+    },
+    {
+      "version": "0.0.0",
+      "revision": "02723e08f9f2f343f51e27ae2a796304154bf0e9",
+      "date": "2026-12-13T03:27:38Z",
+      "tag": "v0.13.0",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "batteries",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+          "inputRev": "main",
+          "url": "https://github.com/leanprover-community/batteries"
+        },
+        {
+          "type": "git",
+          "name": "HexBerlekampZassenhaus",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "40f8f52a87fedb80985814e1a1460246ee091015",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-berlekamp-zassenhaus.git"
+        },
+        {
+          "type": "git",
+          "name": "HexResultant",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "b9df103085f6ea43eb25008295dc5c690b3e77e0",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-resultant.git"
+        },
+        {
+          "type": "git",
+          "name": "HexRowReduce",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "ac0e147ffeaed9e68d288f43004a9431d5d58c03",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-row-reduce.git"
+        },
+        {
+          "type": "git",
+          "name": "HexRoots",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "8b0d0a5c18b281b9ea804b4f1679dc69c924450d",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-roots.git"
+        },
+        {
+          "type": "git",
+          "name": "HexLLL",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "1f70a2e257007338f1808b8fcceb933f8fae9e2e",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-lll.git"
+        },
+        {
+          "type": "git",
+          "name": "HexHensel",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "de7582ab8e3b3cf87be6baa17c20690dc3617459",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-hensel.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBerlekamp",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "fc7328493ded284fcd97c81df1c23ca97fc9a28c",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-berlekamp.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBasic",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "2a29fd928d0a4d9e0dd8146948814ef69112202c",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-basic.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPoly",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "507052f31d580fe61c6ac7643a8bc5b64c17a2c4",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-poly.git"
+        },
+        {
+          "type": "git",
+          "name": "HexMatrix",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "a39993a290907d26a28e16ef2d973aa2e0cdffdb",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-matrix.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPolyZ",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "cf31a17f95b0a00e6a5eab02cc78f38b7992bcba",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-poly-z.git"
+        },
+        {
+          "type": "git",
+          "name": "HexGramSchmidt",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "7ce68b74f9e88a35a8359d788ff264d1c5f70a9c",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-gram-schmidt.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPolyFp",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "291c3a37b2ecff183d091976cbea86ee7993fc6c",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-poly-fp.git"
+        },
+        {
+          "type": "git",
+          "name": "HexGFqRing",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "2925d33a9605ef3f8fd8be9a131ef10b7d618f39",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-gfq-ring.git"
+        },
+        {
+          "type": "git",
+          "name": "HexArith",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "6fc6dfbc284349714fdf90f253a41bae6b305197",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-arith.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBareiss",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "a1342db6a5af0d2d058ab3ea4c76560e59314cf2",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-bareiss.git"
+        },
+        {
+          "type": "git",
+          "name": "HexDeterminant",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "2930492e640d7bd58b0d23311f9e102b9501f511",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-determinant.git"
+        },
+        {
+          "type": "git",
+          "name": "HexModArith",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "69a07c7b43a048a7bb652d71c66c8d7ab4aa1141",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-mod-arith.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPrimality",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "9dd027c761de7b682f561bc2731f71fe830331d1",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-primality.git"
+        },
+        {
+          "type": "git",
+          "name": "HexTruncatedSeries",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "7ad303abdce5178f42140a04c7f47d4a78175bcd",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-truncated-series.git"
+        },
+        {
+          "type": "git",
+          "name": "HexModular",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "8ccb0bbb3587a580208792e12c904447b8bb2ea4",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-modular.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPolyFast",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "1c61a75ddb759bb8cd41cb005ecd185ad361c768",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/leanprover/hex-poly-fast.git"
+        }
+      ]
+    },
+    {
+      "version": "0.0.0",
+      "revision": "287b66df034cb0af1237c5f2440757b71980210b",
+      "date": "2026-12-01T12:34:33Z",
+      "tag": "v0.12.0",
+      "toolchain": "leanprover/lean4:v4.35.0-rc3",
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "batteries",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "33131f4fb10067cb3009bf4db615d9680c1ccd6b",
+          "inputRev": "main",
+          "url": "https://github.com/leanprover-community/batteries"
+        },
+        {
+          "type": "git",
+          "name": "HexBerlekampZassenhaus",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "8dd9ef54a8be6aba85de9d78efab37fdd2f9d53b",
+          "inputRev": "v0.12.0",
+          "url": "https://github.com/leanprover/hex-berlekamp-zassenhaus.git"
+        },
+        {
+          "type": "git",
+          "name": "HexResultant",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "3edcc530baae6e7539c525e506d682e532efce82",
+          "inputRev": "v0.12.0",
+          "url": "https://github.com/leanprover/hex-resultant.git"
+        },
+        {
+          "type": "git",
+          "name": "HexRowReduce",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "69a52b120d8b51925bae4513f8aaf552fcc4170d",
+          "inputRev": "v0.12.0",
+          "url": "https://github.com/leanprover/hex-row-reduce.git"
+        },
+        {
+          "type": "git",
+          "name": "HexRoots",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "06818626fa606535ab5fe5b8c983cc4954a93509",
+          "inputRev": "v0.12.0",
+          "url": "https://github.com/leanprover/hex-roots.git"
+        },
+        {
+          "type": "git",
+          "name": "HexLLL",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "70f0eaecf3f70fc842d8ea0a82b29a10b3820aa0",
+          "inputRev": "v0.12.0",
+          "url": "https://github.com/leanprover/hex-lll.git"
+        },
+        {
+          "type": "git",
+          "name": "HexHensel",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "ce5b54edb3c6dd94eedf7afffaf03068d546e410",
+          "inputRev": "v0.12.0",
+          "url": "https://github.com/leanprover/hex-hensel.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBerlekamp",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "4328593ccd49c2364deb75db7dc7e96a0a88800d",
+          "inputRev": "v0.12.0",
+          "url": "https://github.com/leanprover/hex-berlekamp.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBasic",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "f3ec4bd78149d07b4fd2372010563334f285b37e",
+          "inputRev": "v0.12.0",
+          "url": "https://github.com/leanprover/hex-basic.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPoly",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "abd5af1e8e95d110a4a38466de98e079670a9fdf",
+          "inputRev": "v0.12.0",
+          "url": "https://github.com/leanprover/hex-poly.git"
+        },
+        {
+          "type": "git",
+          "name": "HexMatrix",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "9ddb48e6f3749621903c6f47217293fd32770b94",
+          "inputRev": "v0.12.0",
+          "url": "https://github.com/leanprover/hex-matrix.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPolyZ",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "9a6908a4d088034b75c0ca3aca986f7734693226",
+          "inputRev": "v0.12.0",
+          "url": "https://github.com/leanprover/hex-poly-z.git"
+        },
+        {
+          "type": "git",
+          "name": "HexGramSchmidt",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "c1e79db744e3352b9bd55b4a77479cae2f0ac399",
+          "inputRev": "v0.12.0",
+          "url": "https://github.com/leanprover/hex-gram-schmidt.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPolyFp",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "af043a29afc4a51aab2ed46dfd0f4b3f35866161",
+          "inputRev": "v0.12.0",
+          "url": "https://github.com/leanprover/hex-poly-fp.git"
+        },
+        {
+          "type": "git",
+          "name": "HexGFqRing",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "b0a9743feed772fdc1f466898f7ab0228dae0fc4",
+          "inputRev": "v0.12.0",
+          "url": "https://github.com/leanprover/hex-gfq-ring.git"
+        },
+        {
+          "type": "git",
+          "name": "HexArith",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "5ae42d0127e49eb3973ae01a5304a7adb2a9ee65",
+          "inputRev": "v0.12.0",
+          "url": "https://github.com/leanprover/hex-arith.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBareiss",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "92185d7aa38c681038abf00fdef743883b41dad7",
+          "inputRev": "v0.12.0",
+          "url": "https://github.com/leanprover/hex-bareiss.git"
+        },
+        {
+          "type": "git",
+          "name": "HexDeterminant",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "63ac605db0f09621b7f783537761609ddbc1a8c7",
+          "inputRev": "v0.12.0",
+          "url": "https://github.com/leanprover/hex-determinant.git"
+        },
+        {
+          "type": "git",
+          "name": "HexModArith",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "2688c3795438f41788bbaf2b32f9de7ab95d0916",
+          "inputRev": "v0.12.0",
+          "url": "https://github.com/leanprover/hex-mod-arith.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPrimality",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "a1c09bf31790cc6f9d4869d97fcd736c1ef7ef68",
+          "inputRev": "v0.12.0",
+          "url": "https://github.com/leanprover/hex-primality.git"
+        },
+        {
+          "type": "git",
+          "name": "HexTruncatedSeries",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "5eeffbe26aa0ba8c5389f5523088f68cb09c576e",
+          "inputRev": "v0.12.0",
+          "url": "https://github.com/leanprover/hex-truncated-series.git"
+        },
+        {
+          "type": "git",
+          "name": "HexModular",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "e06542b296abf09ff37c441dd3cb84f84a4ac6c0",
+          "inputRev": "v0.12.0",
+          "url": "https://github.com/leanprover/hex-modular.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPolyFast",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "940c806ea055a71492be413b8bd547439d07013e",
+          "inputRev": "v0.12.0",
+          "url": "https://github.com/leanprover/hex-poly-fast.git"
+        }
+      ]
+    },
+    {
+      "version": "0.0.0",
+      "revision": "f9c1eae734d59e403334d190b54673527ab3695c",
+      "date": "2026-12-01T04:57:48Z",
+      "tag": "v0.11.0",
+      "toolchain": "leanprover/lean4:v4.35.0-rc3",
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "batteries",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "33131f4fb10067cb3009bf4db615d9680c1ccd6b",
+          "inputRev": "main",
+          "url": "https://github.com/leanprover-community/batteries"
+        },
+        {
+          "type": "git",
+          "name": "HexBerlekampZassenhaus",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "4ea092ee4168a30105add616157fd1c8f4ffec99",
+          "inputRev": "v0.11.0",
+          "url": "https://github.com/leanprover/hex-berlekamp-zassenhaus.git"
+        },
+        {
+          "type": "git",
+          "name": "HexResultant",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "f41465bb2ab46ae3948169fe9ffe18451105fc15",
+          "inputRev": "v0.11.0",
+          "url": "https://github.com/leanprover/hex-resultant.git"
+        },
+        {
+          "type": "git",
+          "name": "HexRowReduce",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "9f6ed601da054dbd217dd1dc302528a6f795192e",
+          "inputRev": "v0.11.0",
+          "url": "https://github.com/leanprover/hex-row-reduce.git"
+        },
+        {
+          "type": "git",
+          "name": "HexRoots",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "01ff7672f7128f42a8b2b34fc89f9e68ef263dd4",
+          "inputRev": "v0.11.0",
+          "url": "https://github.com/leanprover/hex-roots.git"
+        },
+        {
+          "type": "git",
+          "name": "HexLLL",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "ed9f693ed00a671a5384f26b4adf1846cccde3da",
+          "inputRev": "v0.11.0",
+          "url": "https://github.com/leanprover/hex-lll.git"
+        },
+        {
+          "type": "git",
+          "name": "HexHensel",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "4c8677aedd823959448be651b088f9602ac17a29",
+          "inputRev": "v0.11.0",
+          "url": "https://github.com/leanprover/hex-hensel.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBerlekamp",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "c2ab5df21afbd140165c0e6ea4e2d1cf8ff34288",
+          "inputRev": "v0.11.0",
+          "url": "https://github.com/leanprover/hex-berlekamp.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBasic",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "f3ec4bd78149d07b4fd2372010563334f285b37e",
+          "inputRev": "v0.11.0",
+          "url": "https://github.com/leanprover/hex-basic.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPoly",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "abd5af1e8e95d110a4a38466de98e079670a9fdf",
+          "inputRev": "v0.11.0",
+          "url": "https://github.com/leanprover/hex-poly.git"
+        },
+        {
+          "type": "git",
+          "name": "HexMatrix",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "873c2e15cebf512926eb84a6e778a06ddb723cde",
+          "inputRev": "v0.11.0",
+          "url": "https://github.com/leanprover/hex-matrix.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPolyZ",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "f92accf3786b985d1fdd685e060d086803aee4dc",
+          "inputRev": "v0.11.0",
+          "url": "https://github.com/leanprover/hex-poly-z.git"
+        },
+        {
+          "type": "git",
+          "name": "HexGramSchmidt",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "a9c5890244a4f3e7256bc21813305a7164c5bfab",
+          "inputRev": "v0.11.0",
+          "url": "https://github.com/leanprover/hex-gram-schmidt.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPolyFp",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "75f92b6465bee0d299a841dc085f58b93f6798c9",
+          "inputRev": "v0.11.0",
+          "url": "https://github.com/leanprover/hex-poly-fp.git"
+        },
+        {
+          "type": "git",
+          "name": "HexGFqRing",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "7998038fc9efb6cae8abc7e6b144040ea89c8723",
+          "inputRev": "v0.11.0",
+          "url": "https://github.com/leanprover/hex-gfq-ring.git"
+        },
+        {
+          "type": "git",
+          "name": "HexArith",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "5ae42d0127e49eb3973ae01a5304a7adb2a9ee65",
+          "inputRev": "v0.11.0",
+          "url": "https://github.com/leanprover/hex-arith.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBareiss",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "6ec6f7eedbe1f59c274f84cae685cb164b032708",
+          "inputRev": "v0.11.0",
+          "url": "https://github.com/leanprover/hex-bareiss.git"
+        },
+        {
+          "type": "git",
+          "name": "HexDeterminant",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "76359da9bc7811f0458a6b1b7bbf7de473cad378",
+          "inputRev": "v0.11.0",
+          "url": "https://github.com/leanprover/hex-determinant.git"
+        },
+        {
+          "type": "git",
+          "name": "HexModArith",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "98257f552b99483cc9ea1cf2f91a4b2466e4ea96",
+          "inputRev": "v0.11.0",
+          "url": "https://github.com/leanprover/hex-mod-arith.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPrimality",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "5ff630baa3c45e77e6671781ed7b2054b4079e97",
+          "inputRev": "v0.11.0",
+          "url": "https://github.com/leanprover/hex-primality.git"
+        },
+        {
+          "type": "git",
+          "name": "HexTruncatedSeries",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "0d0d2e723d5910d8f2c84d0c6d2b9342976407b5",
+          "inputRev": "v0.11.0",
+          "url": "https://github.com/leanprover/hex-truncated-series.git"
+        },
+        {
+          "type": "git",
+          "name": "HexModular",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "dd348a71aa729202ef4766176a73bda17dff4497",
+          "inputRev": "v0.11.0",
+          "url": "https://github.com/leanprover/hex-modular.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPolyFast",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "2478c25c2fad2caf6885b49cc8b746e23c733e52",
+          "inputRev": "v0.11.0",
+          "url": "https://github.com/leanprover/hex-poly-fast.git"
+        }
+      ]
+    },
+    {
+      "version": "0.0.0",
+      "revision": "745b5710e01d31b4b50c7c0fded68bb077bcb8d1",
+      "date": "2026-10-15T07:05:20Z",
+      "tag": "v0.10.0",
+      "toolchain": "leanprover/lean4:v4.35.0-rc3",
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "batteries",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "33131f4fb10067cb3009bf4db615d9680c1ccd6b",
+          "inputRev": "main",
+          "url": "https://github.com/leanprover-community/batteries"
+        },
+        {
+          "type": "git",
+          "name": "HexBerlekampZassenhaus",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "889247d48eb9aa6c435e12e8d30c705ae12c7fe8",
+          "inputRev": "v0.10.0",
+          "url": "https://github.com/leanprover/hex-berlekamp-zassenhaus.git"
+        },
+        {
+          "type": "git",
+          "name": "HexResultant",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "5ee2f386a417da019f65752cc4738e269a8d7f93",
+          "inputRev": "v0.10.0",
+          "url": "https://github.com/leanprover/hex-resultant.git"
+        },
+        {
+          "type": "git",
+          "name": "HexRowReduce",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "b6ecfa3e5f3a135e97b6788e0aa1081667ecadb2",
+          "inputRev": "v0.10.0",
+          "url": "https://github.com/leanprover/hex-row-reduce.git"
+        },
+        {
+          "type": "git",
+          "name": "HexRoots",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "328bb4676adf45ba64fae254eadaaabf453a490d",
+          "inputRev": "v0.10.0",
+          "url": "https://github.com/leanprover/hex-roots.git"
+        },
+        {
+          "type": "git",
+          "name": "HexLLL",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "4eafe8b77cf4cbf709c4c067831e789e67b957a0",
+          "inputRev": "v0.10.0",
+          "url": "https://github.com/leanprover/hex-lll.git"
+        },
+        {
+          "type": "git",
+          "name": "HexHensel",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "a9bbfc60ac6bb0e03c05ad2990ce53cb26c383b3",
+          "inputRev": "v0.10.0",
+          "url": "https://github.com/leanprover/hex-hensel.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBerlekamp",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "7c640a7fb32dd2eb7a319f7d204717af6a273a7a",
+          "inputRev": "v0.10.0",
+          "url": "https://github.com/leanprover/hex-berlekamp.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBasic",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "f3ec4bd78149d07b4fd2372010563334f285b37e",
+          "inputRev": "v0.10.0",
+          "url": "https://github.com/leanprover/hex-basic.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPoly",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "abd5af1e8e95d110a4a38466de98e079670a9fdf",
+          "inputRev": "v0.10.0",
+          "url": "https://github.com/leanprover/hex-poly.git"
+        },
+        {
+          "type": "git",
+          "name": "HexMatrix",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "29ad1c6634e830d472c915198bf4178e050c4e4d",
+          "inputRev": "v0.10.0",
+          "url": "https://github.com/leanprover/hex-matrix.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPolyZ",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "efba09e69762734c0fbaec07027e206cedb975e8",
+          "inputRev": "v0.10.0",
+          "url": "https://github.com/leanprover/hex-poly-z.git"
+        },
+        {
+          "type": "git",
+          "name": "HexGramSchmidt",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "974e3fd5cf5e7bd4de9a09d7d9a02d655c1effaf",
+          "inputRev": "v0.10.0",
+          "url": "https://github.com/leanprover/hex-gram-schmidt.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPolyFp",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "0e177f09f6368775ea1666b3a853644cfd02b95c",
+          "inputRev": "v0.10.0",
+          "url": "https://github.com/leanprover/hex-poly-fp.git"
+        },
+        {
+          "type": "git",
+          "name": "HexGFqRing",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "05f0c5dd180bcc5c4dc79b612f606f3f0dcad295",
+          "inputRev": "v0.10.0",
+          "url": "https://github.com/leanprover/hex-gfq-ring.git"
+        },
+        {
+          "type": "git",
+          "name": "HexArith",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "5ae42d0127e49eb3973ae01a5304a7adb2a9ee65",
+          "inputRev": "v0.10.0",
+          "url": "https://github.com/leanprover/hex-arith.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBareiss",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "4bb755e7c2d214e3234c14b209ad0965f6ede73e",
+          "inputRev": "v0.10.0",
+          "url": "https://github.com/leanprover/hex-bareiss.git"
+        },
+        {
+          "type": "git",
+          "name": "HexDeterminant",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "cf2557d6712e2f61c8c0bec82dc9c86fce8b8017",
+          "inputRev": "v0.10.0",
+          "url": "https://github.com/leanprover/hex-determinant.git"
+        },
+        {
+          "type": "git",
+          "name": "HexModArith",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "8a75295974eade3a8b89d04af7323fa831e5c139",
+          "inputRev": "v0.10.0",
+          "url": "https://github.com/leanprover/hex-mod-arith.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPrimality",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "e89daa43f1c6f2038a59674598e2a5097e64c3df",
+          "inputRev": "v0.10.0",
+          "url": "https://github.com/leanprover/hex-primality.git"
+        },
+        {
+          "type": "git",
+          "name": "HexTruncatedSeries",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "51b4ca4c04e508a58e129426e86f31dc9a8ff0c2",
+          "inputRev": "v0.10.0",
+          "url": "https://github.com/leanprover/hex-truncated-series.git"
+        },
+        {
+          "type": "git",
+          "name": "HexModular",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "38a2d620bef993ad02e39a6da6135cddad33ab1c",
+          "inputRev": "v0.10.0",
+          "url": "https://github.com/leanprover/hex-modular.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPolyFast",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "c2ef17e935a21b168a60cc89ee2967ee06a7f228",
+          "inputRev": "v0.10.0",
+          "url": "https://github.com/leanprover/hex-poly-fast.git"
+        }
+      ]
+    },
+    {
+      "version": "0.0.0",
+      "revision": "b6c587a967030d6c37579b3b0b77c4032d8f9c3e",
+      "date": "2026-10-09T01:20:35Z",
+      "tag": "v0.9.0",
+      "toolchain": "leanprover/lean4:v4.35.0-rc3",
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "batteries",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "33131f4fb10067cb3009bf4db615d9680c1ccd6b",
+          "inputRev": "main",
+          "url": "https://github.com/leanprover-community/batteries"
+        },
+        {
+          "type": "git",
+          "name": "HexBerlekampZassenhaus",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "c178065cb054f456c70fac8defdf229e180e0dc8",
+          "inputRev": "v0.9.0",
+          "url": "https://github.com/leanprover/hex-berlekamp-zassenhaus.git"
+        },
+        {
+          "type": "git",
+          "name": "HexResultant",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "be27e3848d7111592ea9acbe817a67050e8d34f2",
+          "inputRev": "v0.9.0",
+          "url": "https://github.com/leanprover/hex-resultant.git"
+        },
+        {
+          "type": "git",
+          "name": "HexRowReduce",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "d0f03c990081aeff21c00bb83a928ff76d16adeb",
+          "inputRev": "v0.9.0",
+          "url": "https://github.com/leanprover/hex-row-reduce.git"
+        },
+        {
+          "type": "git",
+          "name": "HexRoots",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "89f86a08e406ed07819fb1f6323e76c23d1d3cb9",
+          "inputRev": "v0.9.0",
+          "url": "https://github.com/leanprover/hex-roots.git"
+        },
+        {
+          "type": "git",
+          "name": "HexLLL",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "4691e2483624e5c724a77c21d717fc09002b500f",
+          "inputRev": "v0.9.0",
+          "url": "https://github.com/leanprover/hex-lll.git"
+        },
+        {
+          "type": "git",
+          "name": "HexHensel",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "33c6fb462884d05933265622349d6b26a4838b0d",
+          "inputRev": "v0.9.0",
+          "url": "https://github.com/leanprover/hex-hensel.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBerlekamp",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "1a4ab3624684130c91a3bafcabd0aa52bedcd337",
+          "inputRev": "v0.9.0",
+          "url": "https://github.com/leanprover/hex-berlekamp.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBasic",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "c5b9f3befd306eba663345c8d0bd3a252e3b803e",
+          "inputRev": "v0.9.0",
+          "url": "https://github.com/leanprover/hex-basic.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPoly",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "140cd37d532d487a20f27e89e647ab9cb1ea7fb9",
+          "inputRev": "v0.9.0",
+          "url": "https://github.com/leanprover/hex-poly.git"
+        },
+        {
+          "type": "git",
+          "name": "HexMatrix",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "0f899131841ca2f128ad79ec1e0baf47103f0908",
+          "inputRev": "v0.9.0",
+          "url": "https://github.com/leanprover/hex-matrix.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPolyZ",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "ad9df4a2a7b96057a523323bbda55312f89b4188",
+          "inputRev": "v0.9.0",
+          "url": "https://github.com/leanprover/hex-poly-z.git"
+        },
+        {
+          "type": "git",
+          "name": "HexGramSchmidt",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "93961a59113baf5f7d79831af22391bfaac289e3",
+          "inputRev": "v0.9.0",
+          "url": "https://github.com/leanprover/hex-gram-schmidt.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPolyFp",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "3502c096cca1ea849bfe760d9cc44b2b81291694",
+          "inputRev": "v0.9.0",
+          "url": "https://github.com/leanprover/hex-poly-fp.git"
+        },
+        {
+          "type": "git",
+          "name": "HexGFqRing",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "8917b5760faed9856da165e21b9bce714c74376b",
+          "inputRev": "v0.9.0",
+          "url": "https://github.com/leanprover/hex-gfq-ring.git"
+        },
+        {
+          "type": "git",
+          "name": "HexArith",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "5ae42d0127e49eb3973ae01a5304a7adb2a9ee65",
+          "inputRev": "v0.9.0",
+          "url": "https://github.com/leanprover/hex-arith.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBareiss",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "fa108938da21f117ffc88b58e9168f506863ec6d",
+          "inputRev": "v0.9.0",
+          "url": "https://github.com/leanprover/hex-bareiss.git"
+        },
+        {
+          "type": "git",
+          "name": "HexDeterminant",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "175d4b71653fba768d5d075c08681af3a660254c",
+          "inputRev": "v0.9.0",
+          "url": "https://github.com/leanprover/hex-determinant.git"
+        },
+        {
+          "type": "git",
+          "name": "HexModArith",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "4a0c0264dd57cceeb5813b1a08fa63fb3b238d99",
+          "inputRev": "v0.9.0",
+          "url": "https://github.com/leanprover/hex-mod-arith.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPrimality",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "902932e483b285587a1ddbda0e9ba9b9f89d8461",
+          "inputRev": "v0.9.0",
+          "url": "https://github.com/leanprover/hex-primality.git"
+        },
+        {
+          "type": "git",
+          "name": "HexTruncatedSeries",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "2e01efca5c8a3886d774eea6ef188e27863b3101",
+          "inputRev": "v0.9.0",
+          "url": "https://github.com/leanprover/hex-truncated-series.git"
+        },
+        {
+          "type": "git",
+          "name": "HexModular",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "53cb6e95600b8e363a352f64a040b9023a3b71ef",
+          "inputRev": "v0.9.0",
+          "url": "https://github.com/leanprover/hex-modular.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPolyFast",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "8721ea8df42c9a3a273be4f727dc5cf20a88c43f",
+          "inputRev": "v0.9.0",
+          "url": "https://github.com/leanprover/hex-poly-fast.git"
+        }
+      ]
+    },
+    {
+      "version": "0.0.0",
+      "revision": "ad35c50b612c007f17ac615ff8bb8ba9d1968b34",
+      "date": "2026-10-08T17:35:22Z",
+      "tag": "v0.8.0",
+      "toolchain": "leanprover/lean4:v4.35.0-rc3",
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "batteries",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "33131f4fb10067cb3009bf4db615d9680c1ccd6b",
+          "inputRev": "main",
+          "url": "https://github.com/leanprover-community/batteries"
+        },
+        {
+          "type": "git",
+          "name": "HexBerlekampZassenhaus",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "bfec464085a8fc44a3b676e8692cd52ba559285c",
+          "inputRev": "v0.8.0",
+          "url": "https://github.com/leanprover/hex-berlekamp-zassenhaus.git"
+        },
+        {
+          "type": "git",
+          "name": "HexResultant",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "4219f18a2a1d6085d5b3e6012a7ffae3da4cba96",
+          "inputRev": "v0.8.0",
+          "url": "https://github.com/leanprover/hex-resultant.git"
+        },
+        {
+          "type": "git",
+          "name": "HexRowReduce",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "0c0f328b2175244d9fb39a70d69b6644142969fc",
+          "inputRev": "v0.8.0",
+          "url": "https://github.com/leanprover/hex-row-reduce.git"
+        },
+        {
+          "type": "git",
+          "name": "HexRoots",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "6bc2665ba7d141f18bf77c712e769bff74d4b288",
+          "inputRev": "v0.8.0",
+          "url": "https://github.com/leanprover/hex-roots.git"
+        },
+        {
+          "type": "git",
+          "name": "HexLLL",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "6b4fda9db07784a15dbd7936913168e6a3c08d0b",
+          "inputRev": "v0.8.0",
+          "url": "https://github.com/leanprover/hex-lll.git"
+        },
+        {
+          "type": "git",
+          "name": "HexHensel",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "a74bea6c2721db417d2d3a12ac75d6cd01cba40e",
+          "inputRev": "v0.8.0",
+          "url": "https://github.com/leanprover/hex-hensel.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBerlekamp",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "bd6fcd2c7d98eb8d4df45356599cb0171ecb2a78",
+          "inputRev": "v0.8.0",
+          "url": "https://github.com/leanprover/hex-berlekamp.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBasic",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "c5b9f3befd306eba663345c8d0bd3a252e3b803e",
+          "inputRev": "v0.8.0",
+          "url": "https://github.com/leanprover/hex-basic.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPoly",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "140cd37d532d487a20f27e89e647ab9cb1ea7fb9",
+          "inputRev": "v0.8.0",
+          "url": "https://github.com/leanprover/hex-poly.git"
+        },
+        {
+          "type": "git",
+          "name": "HexMatrix",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "29589a8de1337bcf6c8d846eb3447351b7c22b34",
+          "inputRev": "v0.8.0",
+          "url": "https://github.com/leanprover/hex-matrix.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPolyZ",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "e6b64d1ce5d7883a7f74e2be933ab5f717f5ede6",
+          "inputRev": "v0.8.0",
+          "url": "https://github.com/leanprover/hex-poly-z.git"
+        },
+        {
+          "type": "git",
+          "name": "HexGramSchmidt",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "1225ad38952021be981f1cdc65574a35c7725f00",
+          "inputRev": "v0.8.0",
+          "url": "https://github.com/leanprover/hex-gram-schmidt.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPolyFp",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "e31c2627c26fd2fb93a9af35df59a04059454f25",
+          "inputRev": "v0.8.0",
+          "url": "https://github.com/leanprover/hex-poly-fp.git"
+        },
+        {
+          "type": "git",
+          "name": "HexGFqRing",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "9df3a1b1b68afa462411f528bed2d6f2385a945f",
+          "inputRev": "v0.8.0",
+          "url": "https://github.com/leanprover/hex-gfq-ring.git"
+        },
+        {
+          "type": "git",
+          "name": "HexArith",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "5ae42d0127e49eb3973ae01a5304a7adb2a9ee65",
+          "inputRev": "v0.8.0",
+          "url": "https://github.com/leanprover/hex-arith.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBareiss",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "1515ed559a46f89b858c86b477b7a978833b0ee9",
+          "inputRev": "v0.8.0",
+          "url": "https://github.com/leanprover/hex-bareiss.git"
+        },
+        {
+          "type": "git",
+          "name": "HexDeterminant",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "221b74553a5dc5753808f0ef17baee51850fc1a1",
+          "inputRev": "v0.8.0",
+          "url": "https://github.com/leanprover/hex-determinant.git"
+        },
+        {
+          "type": "git",
+          "name": "HexModArith",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "91db3551f0d0c0716b1356ef387044c474595b45",
+          "inputRev": "v0.8.0",
+          "url": "https://github.com/leanprover/hex-mod-arith.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPrimality",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "002d4127e8963cf2fbc4f7ebbd919ca67988a8e4",
+          "inputRev": "v0.8.0",
+          "url": "https://github.com/leanprover/hex-primality.git"
+        },
+        {
+          "type": "git",
+          "name": "HexTruncatedSeries",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "3dc0eb28907f2715103fcaf64d7353728245b1d5",
+          "inputRev": "v0.8.0",
+          "url": "https://github.com/leanprover/hex-truncated-series.git"
+        },
+        {
+          "type": "git",
+          "name": "HexModular",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "6d2719c3d979142f61e5b777b26fbd1acf28ce83",
+          "inputRev": "v0.8.0",
+          "url": "https://github.com/leanprover/hex-modular.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPolyFast",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "d4063f99fc9ce9045cf9438ef1e0f4113e493476",
+          "inputRev": "v0.8.0",
+          "url": "https://github.com/leanprover/hex-poly-fast.git"
+        }
+      ]
+    },
+    {
+      "version": "0.0.0",
+      "revision": "2a179b1ccfced4e7739aa1c8a8f6c19f75fd502a",
+      "date": "2026-10-06T23:41:11Z",
+      "tag": "v0.7.0",
+      "toolchain": "leanprover/lean4:v4.35.0-rc3",
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "batteries",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "33131f4fb10067cb3009bf4db615d9680c1ccd6b",
+          "inputRev": "main",
+          "url": "https://github.com/leanprover-community/batteries"
+        },
+        {
+          "type": "git",
+          "name": "HexBerlekampZassenhaus",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "6c728f327d8323b767df3db8722748ae9b191ceb",
+          "inputRev": "v0.7.0",
+          "url": "https://github.com/leanprover/hex-berlekamp-zassenhaus.git"
+        },
+        {
+          "type": "git",
+          "name": "HexResultant",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "1ab08374a94bcd324d5484ed2149e47165e325ba",
+          "inputRev": "v0.7.0",
+          "url": "https://github.com/leanprover/hex-resultant.git"
+        },
+        {
+          "type": "git",
+          "name": "HexRowReduce",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "9e846ff3dc04c32f5ccdb70c5ba8e0bec1d93eff",
+          "inputRev": "v0.7.0",
+          "url": "https://github.com/leanprover/hex-row-reduce.git"
+        },
+        {
+          "type": "git",
+          "name": "HexRoots",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "f6c373cc493e9ad801ee46698fcc746571496f68",
+          "inputRev": "v0.7.0",
+          "url": "https://github.com/leanprover/hex-roots.git"
+        },
+        {
+          "type": "git",
+          "name": "HexLLL",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "09f84a0760276a85d754f0753a6bc28649591d28",
+          "inputRev": "v0.7.0",
+          "url": "https://github.com/leanprover/hex-lll.git"
+        },
+        {
+          "type": "git",
+          "name": "HexHensel",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "81281565ab6137e371be145a0d2a352f298979c3",
+          "inputRev": "v0.7.0",
+          "url": "https://github.com/leanprover/hex-hensel.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBerlekamp",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "dc78331550f9f2c8a36ec5af0a96e57605819a97",
+          "inputRev": "v0.7.0",
+          "url": "https://github.com/leanprover/hex-berlekamp.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBasic",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "c5b9f3befd306eba663345c8d0bd3a252e3b803e",
+          "inputRev": "v0.7.0",
+          "url": "https://github.com/leanprover/hex-basic.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPoly",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "847716e5b2a7d09ed55b3c62299da75590e46675",
+          "inputRev": "v0.7.0",
+          "url": "https://github.com/leanprover/hex-poly.git"
+        },
+        {
+          "type": "git",
+          "name": "HexMatrix",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "840c54a6d4c79019e35b61f2337c8cf071542738",
+          "inputRev": "v0.7.0",
+          "url": "https://github.com/leanprover/hex-matrix.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPolyZ",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "7e83d359e1b0638dbea2afcc820965b701d97579",
+          "inputRev": "v0.7.0",
+          "url": "https://github.com/leanprover/hex-poly-z.git"
+        },
+        {
+          "type": "git",
+          "name": "HexGramSchmidt",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "7be5a5b220f99a29a34a4dcc0e15181ff3a0b6b2",
+          "inputRev": "v0.7.0",
+          "url": "https://github.com/leanprover/hex-gram-schmidt.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPolyFp",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "0e7c3b1cba09cd12f8029bbe4966d772de8fd235",
+          "inputRev": "v0.7.0",
+          "url": "https://github.com/leanprover/hex-poly-fp.git"
+        },
+        {
+          "type": "git",
+          "name": "HexGFqRing",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "9b07388764c1ac0ccd4e7765edc520061409dd9d",
+          "inputRev": "v0.7.0",
+          "url": "https://github.com/leanprover/hex-gfq-ring.git"
+        },
+        {
+          "type": "git",
+          "name": "HexArith",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "5ae42d0127e49eb3973ae01a5304a7adb2a9ee65",
+          "inputRev": "v0.7.0",
+          "url": "https://github.com/leanprover/hex-arith.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBareiss",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "9ca4a8f29ff62f33d415057a485b6ee18b41c0f3",
+          "inputRev": "v0.7.0",
+          "url": "https://github.com/leanprover/hex-bareiss.git"
+        },
+        {
+          "type": "git",
+          "name": "HexDeterminant",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "1ec748636f522abba39355b53db582189747d21f",
+          "inputRev": "v0.7.0",
+          "url": "https://github.com/leanprover/hex-determinant.git"
+        },
+        {
+          "type": "git",
+          "name": "HexModArith",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "89b8e529963cba8247b166d1645aa9b63a710d6e",
+          "inputRev": "v0.7.0",
+          "url": "https://github.com/leanprover/hex-mod-arith.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPrimality",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "66936d6d0fc662f30b1dbd1c9b19e293fa64794e",
+          "inputRev": "v0.7.0",
+          "url": "https://github.com/leanprover/hex-primality.git"
+        },
+        {
+          "type": "git",
+          "name": "HexTruncatedSeries",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "414e19b49a327fdc46f47c028d5bc0cbe453cee9",
+          "inputRev": "v0.7.0",
+          "url": "https://github.com/leanprover/hex-truncated-series.git"
+        },
+        {
+          "type": "git",
+          "name": "HexModular",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "ba679b95f320bcca0af64787802ced46ae6c4653",
+          "inputRev": "v0.7.0",
+          "url": "https://github.com/leanprover/hex-modular.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPolyFast",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "e0d57f537a90b73a9ef73efd16a5acfac761320c",
+          "inputRev": "v0.7.0",
+          "url": "https://github.com/leanprover/hex-poly-fast.git"
+        }
+      ]
+    },
+    {
+      "version": "0.0.0",
+      "revision": "cd7fc2ee4300f344b6d6f152c7a3ec8256092fd0",
+      "date": "2026-09-12T10:08:54Z",
+      "tag": "v0.6.0",
+      "toolchain": "leanprover/lean4:v4.34.0-rc2",
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "batteries",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "d54dddc581e08be364c278052863524bff7a99a9",
+          "inputRev": "main",
+          "url": "https://github.com/leanprover-community/batteries"
+        },
+        {
+          "type": "git",
+          "name": "HexBerlekampZassenhaus",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "8da4a9f8a19e4e905ddbd0925f86a7f80cc32f25",
+          "inputRev": "v0.6.0",
+          "url": "https://github.com/leanprover/hex-berlekamp-zassenhaus.git"
+        },
+        {
+          "type": "git",
+          "name": "HexResultant",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "afce87570da8ce291133fa1c9cf67648a55b2346",
+          "inputRev": "v0.6.0",
+          "url": "https://github.com/leanprover/hex-resultant.git"
+        },
+        {
+          "type": "git",
+          "name": "HexRowReduce",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "a3603e6de658f436223827dbcebe1ecd9cc7a2fe",
+          "inputRev": "v0.6.0",
+          "url": "https://github.com/leanprover/hex-row-reduce.git"
+        },
+        {
+          "type": "git",
+          "name": "HexRoots",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "89f1a98baf87e1d6e6264ed7885ad073faa1a1b0",
+          "inputRev": "v0.6.0",
+          "url": "https://github.com/leanprover/hex-roots.git"
+        },
+        {
+          "type": "git",
+          "name": "HexLLL",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "ca30af2c6d5d846327a66268b8258b780dde5a91",
+          "inputRev": "v0.6.0",
+          "url": "https://github.com/leanprover/hex-lll.git"
+        },
+        {
+          "type": "git",
+          "name": "HexHensel",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "b96da5d3ea71cc15d275fdb44389fb8872684c0a",
+          "inputRev": "v0.6.0",
+          "url": "https://github.com/leanprover/hex-hensel.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBerlekamp",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "7e8b5edd881e8694a97b0abb6ee8bfb4406f054a",
+          "inputRev": "v0.6.0",
+          "url": "https://github.com/leanprover/hex-berlekamp.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBasic",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "a7de08cb8ff56c86e43ddb909e16df78e672a303",
+          "inputRev": "v0.6.0",
+          "url": "https://github.com/leanprover/hex-basic.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPoly",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "7723d0331ec68512cb9a814ea5a0516ef458c763",
+          "inputRev": "v0.6.0",
+          "url": "https://github.com/leanprover/hex-poly.git"
+        },
+        {
+          "type": "git",
+          "name": "HexMatrix",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "887323f57cf55b6be3fad6f7cd6f36db8f8e2df5",
+          "inputRev": "v0.6.0",
+          "url": "https://github.com/leanprover/hex-matrix.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPolyZ",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "01aa3e6d54a0818f72f758589d8db1c2b2d47a22",
+          "inputRev": "v0.6.0",
+          "url": "https://github.com/leanprover/hex-poly-z.git"
+        },
+        {
+          "type": "git",
+          "name": "HexGramSchmidt",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "aceb0e9b1a15d7cca887327cdafca33f243107c3",
+          "inputRev": "v0.6.0",
+          "url": "https://github.com/leanprover/hex-gram-schmidt.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPolyFp",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "f14b8f7bb299a8122f1efeadc1ec765df54a1cf2",
+          "inputRev": "v0.6.0",
+          "url": "https://github.com/leanprover/hex-poly-fp.git"
+        },
+        {
+          "type": "git",
+          "name": "HexGFqRing",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "b72959292fcc02c4b67dc2ecc6b9cfa04d5a33f7",
+          "inputRev": "v0.6.0",
+          "url": "https://github.com/leanprover/hex-gfq-ring.git"
+        },
+        {
+          "type": "git",
+          "name": "HexArith",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "4976aa3805cdbc1cbbb3853bcdb784467a754249",
+          "inputRev": "v0.6.0",
+          "url": "https://github.com/leanprover/hex-arith.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBareiss",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "83fd6ddb3de5027234cb90a0a6c28d622146023f",
+          "inputRev": "v0.6.0",
+          "url": "https://github.com/leanprover/hex-bareiss.git"
+        },
+        {
+          "type": "git",
+          "name": "HexDeterminant",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "869ebb42b0b3d764d2385dc511fa71654452c81d",
+          "inputRev": "v0.6.0",
+          "url": "https://github.com/leanprover/hex-determinant.git"
+        },
+        {
+          "type": "git",
+          "name": "HexModArith",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "5ee28ef5a55f907e0ea7eab58747c09238a1ea1d",
+          "inputRev": "v0.6.0",
+          "url": "https://github.com/leanprover/hex-mod-arith.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPrimality",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "4717a54f0e128cc041df82a4274ab0db914cbdde",
+          "inputRev": "v0.6.0",
+          "url": "https://github.com/leanprover/hex-primality.git"
+        }
+      ]
+    },
+    {
+      "version": "0.0.0",
+      "revision": "131a66ec0e0ad217438680fe9085e9c898042d6c",
+      "date": "2026-09-08T10:43:13Z",
+      "tag": "v0.5.0",
+      "toolchain": "leanprover/lean4:v4.34.0-rc2",
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "batteries",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "d54dddc581e08be364c278052863524bff7a99a9",
+          "inputRev": "main",
+          "url": "https://github.com/leanprover-community/batteries"
+        },
+        {
+          "type": "git",
+          "name": "HexBerlekampZassenhaus",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "38803a67dbd78cb6f5f00ea9553a90406811db41",
+          "inputRev": "v0.5.0",
+          "url": "https://github.com/leanprover/hex-berlekamp-zassenhaus.git"
+        },
+        {
+          "type": "git",
+          "name": "HexResultant",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "7ba8f6e4a14ec4f3636d5fc335467d229e632a5b",
+          "inputRev": "v0.5.0",
+          "url": "https://github.com/leanprover/hex-resultant.git"
+        },
+        {
+          "type": "git",
+          "name": "HexRowReduce",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "e0457cf4a48eecc7c78922cef6f5f8616f0e9a42",
+          "inputRev": "v0.5.0",
+          "url": "https://github.com/leanprover/hex-row-reduce.git"
+        },
+        {
+          "type": "git",
+          "name": "HexRoots",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "557e458df98e48138c2f2d8cc9a386a43391cf87",
+          "inputRev": "v0.5.0",
+          "url": "https://github.com/leanprover/hex-roots.git"
+        },
+        {
+          "type": "git",
+          "name": "HexLLL",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "5676b60afa8401aea99c77091e94152d07e9c222",
+          "inputRev": "v0.5.0",
+          "url": "https://github.com/leanprover/hex-lll.git"
+        },
+        {
+          "type": "git",
+          "name": "HexHensel",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "15d2fcfaef006b76126b845992f91fcd5c03183d",
+          "inputRev": "v0.5.0",
+          "url": "https://github.com/leanprover/hex-hensel.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBerlekamp",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "e04aa62776ccfaded3fc051bb2284d38fb26e144",
+          "inputRev": "v0.5.0",
+          "url": "https://github.com/leanprover/hex-berlekamp.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBasic",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "38d0794d2a3dae4ca080b40e0694d212cc357f33",
+          "inputRev": "v0.5.0",
+          "url": "https://github.com/leanprover/hex-basic.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPoly",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "9885a8b6af5c209d66a08a660e300c38dd7d31e3",
+          "inputRev": "v0.5.0",
+          "url": "https://github.com/leanprover/hex-poly.git"
+        },
+        {
+          "type": "git",
+          "name": "HexMatrix",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "3ce0f3dcaf3b51a23af13aa15f8524f387aa015f",
+          "inputRev": "v0.5.0",
+          "url": "https://github.com/leanprover/hex-matrix.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPolyZ",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "7a14f49ff6f8cc3eb13640aebba6e04d0bed1fcb",
+          "inputRev": "v0.5.0",
+          "url": "https://github.com/leanprover/hex-poly-z.git"
+        },
+        {
+          "type": "git",
+          "name": "HexGramSchmidt",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "b429e7229f1af397373da1da5ad1b06c8f9a8287",
+          "inputRev": "v0.5.0",
+          "url": "https://github.com/leanprover/hex-gram-schmidt.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPolyFp",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "b4e58d0fa029fe197a17b67c7f768123d3efc78f",
+          "inputRev": "v0.5.0",
+          "url": "https://github.com/leanprover/hex-poly-fp.git"
+        },
+        {
+          "type": "git",
+          "name": "HexGFqRing",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "5da680c978d29efac2566573fb0b781eec910735",
+          "inputRev": "v0.5.0",
+          "url": "https://github.com/leanprover/hex-gfq-ring.git"
+        },
+        {
+          "type": "git",
+          "name": "HexArith",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "28ee623fae982665bc46301eaa50057c1ead224a",
+          "inputRev": "v0.5.0",
+          "url": "https://github.com/leanprover/hex-arith.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBareiss",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "fea7d537c14531b3a699530f5c7776f69f0ed9a9",
+          "inputRev": "v0.5.0",
+          "url": "https://github.com/leanprover/hex-bareiss.git"
+        },
+        {
+          "type": "git",
+          "name": "HexDeterminant",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "dedc6f2f05b28ebeb66bb74c6d50f8975a67fa2e",
+          "inputRev": "v0.5.0",
+          "url": "https://github.com/leanprover/hex-determinant.git"
+        },
+        {
+          "type": "git",
+          "name": "HexModArith",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "ecf6f6abd38574eefa90315ba6495a9ebdd30622",
+          "inputRev": "v0.5.0",
+          "url": "https://github.com/leanprover/hex-mod-arith.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPrimality",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "4973cb487f03a9128a1cee24cd6b752d1c48bcfb",
+          "inputRev": "v0.5.0",
+          "url": "https://github.com/leanprover/hex-primality.git"
+        }
+      ]
+    },
+    {
+      "version": "0.0.0",
+      "revision": "4b1769393fbb8fc3bc4c98fb6b95a429aa6caaa6",
+      "date": "2026-09-08T09:56:20Z",
+      "tag": "v0.4.0",
+      "toolchain": "leanprover/lean4:v4.34.0-rc2",
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "batteries",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "d54dddc581e08be364c278052863524bff7a99a9",
+          "inputRev": "main",
+          "url": "https://github.com/leanprover-community/batteries"
+        },
+        {
+          "type": "git",
+          "name": "HexBerlekampZassenhaus",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "dd71c5f7d445bd096e43c53042056b5a21478b97",
+          "inputRev": "v0.4.0",
+          "url": "https://github.com/leanprover/hex-berlekamp-zassenhaus.git"
+        },
+        {
+          "type": "git",
+          "name": "HexResultant",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "8953f3fa1d888275a78227830bd9ecdb3881f0d4",
+          "inputRev": "v0.4.0",
+          "url": "https://github.com/leanprover/hex-resultant.git"
+        },
+        {
+          "type": "git",
+          "name": "HexRowReduce",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "28b5fe612bc16afb75885f26bb7d77e9b3472ac9",
+          "inputRev": "v0.4.0",
+          "url": "https://github.com/leanprover/hex-row-reduce.git"
+        },
+        {
+          "type": "git",
+          "name": "HexRoots",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "858869a618f19afc85decf11c1c5fdb6d4c21415",
+          "inputRev": "v0.4.0",
+          "url": "https://github.com/leanprover/hex-roots.git"
+        },
+        {
+          "type": "git",
+          "name": "HexLLL",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "17c8454e3627985128064e3a2d720b9aca738a38",
+          "inputRev": "v0.4.0",
+          "url": "https://github.com/leanprover/hex-lll.git"
+        },
+        {
+          "type": "git",
+          "name": "HexHensel",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "07c36b0236c036495f8d7b4c94f719c075e59436",
+          "inputRev": "v0.4.0",
+          "url": "https://github.com/leanprover/hex-hensel.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBerlekamp",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "6147569d1d308331a8e8ed4e824161d8243f2244",
+          "inputRev": "v0.4.0",
+          "url": "https://github.com/leanprover/hex-berlekamp.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBasic",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "38d0794d2a3dae4ca080b40e0694d212cc357f33",
+          "inputRev": "v0.4.0",
+          "url": "https://github.com/leanprover/hex-basic.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPoly",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "9885a8b6af5c209d66a08a660e300c38dd7d31e3",
+          "inputRev": "v0.4.0",
+          "url": "https://github.com/leanprover/hex-poly.git"
+        },
+        {
+          "type": "git",
+          "name": "HexMatrix",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "5059f0b8bc50b402e5909f5324f36d1a97ff26b0",
+          "inputRev": "v0.4.0",
+          "url": "https://github.com/leanprover/hex-matrix.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPolyZ",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "47ad8511e2724257ea86db30e3b33259c8d905bb",
+          "inputRev": "v0.4.0",
+          "url": "https://github.com/leanprover/hex-poly-z.git"
+        },
+        {
+          "type": "git",
+          "name": "HexGramSchmidt",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "e1b5c5867103e8b72ad46901ce3a27203f2d1035",
+          "inputRev": "v0.4.0",
+          "url": "https://github.com/leanprover/hex-gram-schmidt.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPolyFp",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "f731d8ab67495ee5b35cf8da1bfc9e9c12f33eb3",
+          "inputRev": "v0.4.0",
+          "url": "https://github.com/leanprover/hex-poly-fp.git"
+        },
+        {
+          "type": "git",
+          "name": "HexGFqRing",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "87945538694f3101775e8b67b06b5f02ede8682e",
+          "inputRev": "v0.4.0",
+          "url": "https://github.com/leanprover/hex-gfq-ring.git"
+        },
+        {
+          "type": "git",
+          "name": "HexArith",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "28ee623fae982665bc46301eaa50057c1ead224a",
+          "inputRev": "v0.4.0",
+          "url": "https://github.com/leanprover/hex-arith.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBareiss",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "d1aa8ccf18320c9f57e15019a471b93a70322069",
+          "inputRev": "v0.4.0",
+          "url": "https://github.com/leanprover/hex-bareiss.git"
+        },
+        {
+          "type": "git",
+          "name": "HexDeterminant",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "ee236cce694f1e9814c1bb4a1a41b44d84679c96",
+          "inputRev": "v0.4.0",
+          "url": "https://github.com/leanprover/hex-determinant.git"
+        },
+        {
+          "type": "git",
+          "name": "HexModArith",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "8aaa492cd471890b670481027b0c1419bbfb4933",
+          "inputRev": "v0.4.0",
+          "url": "https://github.com/leanprover/hex-mod-arith.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPrimality",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "b1b1e90e77439aab75cece7102feccc9cc9b8dd8",
+          "inputRev": "v0.4.0",
+          "url": "https://github.com/leanprover/hex-primality.git"
+        }
+      ]
+    },
+    {
+      "version": "0.0.0",
+      "revision": "9762597932b218a9101e9696a02c9c815df33a46",
+      "date": "2026-09-08T07:17:57Z",
+      "tag": "v0.3.0",
+      "toolchain": "leanprover/lean4:v4.34.0-rc2",
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "batteries",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "d54dddc581e08be364c278052863524bff7a99a9",
+          "inputRev": "main",
+          "url": "https://github.com/leanprover-community/batteries"
+        },
+        {
+          "type": "git",
+          "name": "HexBerlekampZassenhaus",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "a589cf2bac47d31ebe659208a172468c68453922",
+          "inputRev": "v0.3.0",
+          "url": "https://github.com/leanprover/hex-berlekamp-zassenhaus.git"
+        },
+        {
+          "type": "git",
+          "name": "HexResultant",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "116710af740eaed7a3fbdc169f55b3b6101156f4",
+          "inputRev": "v0.3.0",
+          "url": "https://github.com/leanprover/hex-resultant.git"
+        },
+        {
+          "type": "git",
+          "name": "HexRowReduce",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "2489c5c80b73b90e4f591f6c99a06610bbf98d37",
+          "inputRev": "v0.3.0",
+          "url": "https://github.com/leanprover/hex-row-reduce.git"
+        },
+        {
+          "type": "git",
+          "name": "HexRoots",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "eb37595a890bfc004cb01ee32d5cba699f22b4aa",
+          "inputRev": "v0.3.0",
+          "url": "https://github.com/leanprover/hex-roots.git"
+        },
+        {
+          "type": "git",
+          "name": "HexLLL",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "de46c02eadc78ab0dc5ea6ee3de3246347f7dbe9",
+          "inputRev": "v0.3.0",
+          "url": "https://github.com/leanprover/hex-lll.git"
+        },
+        {
+          "type": "git",
+          "name": "HexHensel",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "0ff1b915a84eef2be6946b5219fde610b2722f95",
+          "inputRev": "v0.3.0",
+          "url": "https://github.com/leanprover/hex-hensel.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBerlekamp",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "d4a01609ea9342641812d9644704c8f2c680226b",
+          "inputRev": "v0.3.0",
+          "url": "https://github.com/leanprover/hex-berlekamp.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBasic",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "38d0794d2a3dae4ca080b40e0694d212cc357f33",
+          "inputRev": "v0.3.0",
+          "url": "https://github.com/leanprover/hex-basic.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPoly",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "9885a8b6af5c209d66a08a660e300c38dd7d31e3",
+          "inputRev": "v0.3.0",
+          "url": "https://github.com/leanprover/hex-poly.git"
+        },
+        {
+          "type": "git",
+          "name": "HexMatrix",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "6412caf264333d780e05ec683bdb0bfc5e17c5da",
+          "inputRev": "v0.3.0",
+          "url": "https://github.com/leanprover/hex-matrix.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPolyZ",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "a2aba5ebae9bb1c46a696daecdf6393884339988",
+          "inputRev": "v0.3.0",
+          "url": "https://github.com/leanprover/hex-poly-z.git"
+        },
+        {
+          "type": "git",
+          "name": "HexGramSchmidt",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "f1ef484945ca8ef10347d1a07c8878df5b555aea",
+          "inputRev": "v0.3.0",
+          "url": "https://github.com/leanprover/hex-gram-schmidt.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPolyFp",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "875af88052f83b57eacb788aab859347ac4aa5eb",
+          "inputRev": "v0.3.0",
+          "url": "https://github.com/leanprover/hex-poly-fp.git"
+        },
+        {
+          "type": "git",
+          "name": "HexGFqRing",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "fc058296145ff85454390d8e0bfc2fdaa349ee49",
+          "inputRev": "v0.3.0",
+          "url": "https://github.com/leanprover/hex-gfq-ring.git"
+        },
+        {
+          "type": "git",
+          "name": "HexArith",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "28ee623fae982665bc46301eaa50057c1ead224a",
+          "inputRev": "v0.3.0",
+          "url": "https://github.com/leanprover/hex-arith.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBareiss",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "d52355274d1deb16ef91a673c1bd88c710df4858",
+          "inputRev": "v0.3.0",
+          "url": "https://github.com/leanprover/hex-bareiss.git"
+        },
+        {
+          "type": "git",
+          "name": "HexDeterminant",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "96fb843706a58a360eec8717c56d238e75becc32",
+          "inputRev": "v0.3.0",
+          "url": "https://github.com/leanprover/hex-determinant.git"
+        },
+        {
+          "type": "git",
+          "name": "HexModArith",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "4135b4bb57aca3b986d4771c532633ebaa758d06",
+          "inputRev": "v0.3.0",
+          "url": "https://github.com/leanprover/hex-mod-arith.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPrimality",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "c9e305c16274469730947c341520d923b531c635",
+          "inputRev": "v0.3.0",
+          "url": "https://github.com/leanprover/hex-primality.git"
+        }
+      ]
+    },
+    {
+      "version": "0.0.0",
+      "revision": "af946c7446d5faaef5593c837e79dbeefa611c1d",
+      "date": "2026-09-08T03:53:07Z",
+      "tag": "v0.2.0",
+      "toolchain": "leanprover/lean4:v4.34.0-rc2",
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "batteries",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "d54dddc581e08be364c278052863524bff7a99a9",
+          "inputRev": "main",
+          "url": "https://github.com/leanprover-community/batteries"
+        },
+        {
+          "type": "git",
+          "name": "HexBerlekampZassenhaus",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "49ce598ee89964ebf924b9929ff4aeeb058bf4ff",
+          "inputRev": "v0.2.0",
+          "url": "https://github.com/leanprover/hex-berlekamp-zassenhaus.git"
+        },
+        {
+          "type": "git",
+          "name": "HexResultant",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "3eda0605968e39e1fd1b687c19846a0268b6bdc6",
+          "inputRev": "v0.2.0",
+          "url": "https://github.com/leanprover/hex-resultant.git"
+        },
+        {
+          "type": "git",
+          "name": "HexRowReduce",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "fdf9d0fe785d3b1c53518d2d636828f43922b225",
+          "inputRev": "v0.2.0",
+          "url": "https://github.com/leanprover/hex-row-reduce.git"
+        },
+        {
+          "type": "git",
+          "name": "HexRoots",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "3a0eb27ae3e35ecd79ec4ad2dff49f9f6e8404b7",
+          "inputRev": "v0.2.0",
+          "url": "https://github.com/leanprover/hex-roots.git"
+        },
+        {
+          "type": "git",
+          "name": "HexLLL",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "4e7150b39cd565426774df6edfc0a88a51f19e27",
+          "inputRev": "v0.2.0",
+          "url": "https://github.com/leanprover/hex-lll.git"
+        },
+        {
+          "type": "git",
+          "name": "HexHensel",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "230992adebf6c08695253dd052c58aa4cd224f7a",
+          "inputRev": "v0.2.0",
+          "url": "https://github.com/leanprover/hex-hensel.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBerlekamp",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "46169725b142ef413c4b86a32f5d1062707cc09e",
+          "inputRev": "v0.2.0",
+          "url": "https://github.com/leanprover/hex-berlekamp.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBasic",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "38d0794d2a3dae4ca080b40e0694d212cc357f33",
+          "inputRev": "v0.2.0",
+          "url": "https://github.com/leanprover/hex-basic.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPoly",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "9885a8b6af5c209d66a08a660e300c38dd7d31e3",
+          "inputRev": "v0.2.0",
+          "url": "https://github.com/leanprover/hex-poly.git"
+        },
+        {
+          "type": "git",
+          "name": "HexMatrix",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "663a1e667162faebfa327241668fe31cb2b980f6",
+          "inputRev": "v0.2.0",
+          "url": "https://github.com/leanprover/hex-matrix.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPolyZ",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "1852b513d55b320b25a4dacdd209d859e1cccdb8",
+          "inputRev": "v0.2.0",
+          "url": "https://github.com/leanprover/hex-poly-z.git"
+        },
+        {
+          "type": "git",
+          "name": "HexGramSchmidt",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "93e0b2739afbc7de49d553e631cac28c40758861",
+          "inputRev": "v0.2.0",
+          "url": "https://github.com/leanprover/hex-gram-schmidt.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPolyFp",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "375b49e7ff0d2b77d02842d8d52a480db9976a9e",
+          "inputRev": "v0.2.0",
+          "url": "https://github.com/leanprover/hex-poly-fp.git"
+        },
+        {
+          "type": "git",
+          "name": "HexGFqRing",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "136a3f86a17b2f3e404f7057611f4d4dac737356",
+          "inputRev": "v0.2.0",
+          "url": "https://github.com/leanprover/hex-gfq-ring.git"
+        },
+        {
+          "type": "git",
+          "name": "HexArith",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "28ee623fae982665bc46301eaa50057c1ead224a",
+          "inputRev": "v0.2.0",
+          "url": "https://github.com/leanprover/hex-arith.git"
+        },
+        {
+          "type": "git",
+          "name": "HexBareiss",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "7f78a30d72049ca45edf8144c4c5e493e078e36a",
+          "inputRev": "v0.2.0",
+          "url": "https://github.com/leanprover/hex-bareiss.git"
+        },
+        {
+          "type": "git",
+          "name": "HexDeterminant",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "91a2e1af43fed191683873c97c2c8f57b74bdaca",
+          "inputRev": "v0.2.0",
+          "url": "https://github.com/leanprover/hex-determinant.git"
+        },
+        {
+          "type": "git",
+          "name": "HexModArith",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "9f83faf72adff414efeb19c0bc636824d036ad26",
+          "inputRev": "v0.2.0",
+          "url": "https://github.com/leanprover/hex-mod-arith.git"
+        },
+        {
+          "type": "git",
+          "name": "HexPrimality",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "0b4b8b02c653c32eca5bdb41d2878286898d676c",
+          "inputRev": "v0.2.0",
+          "url": "https://github.com/leanprover/hex-primality.git"
+        }
+      ]
+    }
+  ]
+}
