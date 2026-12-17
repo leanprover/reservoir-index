@@ -1,12 +1,12 @@
 {
-  "schemaVersion": "1.2.0",
+  "schemaVersion": "1.3.0",
   "data": [
     {
       "version": "0.1.0",
-      "revision": "538005139dab642df15956b9352e6b83d56fee15",
-      "date": "2026-12-03T17:33:59Z",
-      "tag": "v4.37.0-rc2",
-      "toolchain": "leanprover/lean4:v4.37.0-rc2",
+      "revision": "5f66819b52a4f74b5a390d6be80954336597cd81",
+      "date": "2026-12-16T14:32:30Z",
+      "tag": null,
+      "toolchain": "leanprover/lean4:v4.37.0",
       "platformIndependent": null,
       "license": null,
       "licenseFiles": [
@@ -20,7 +20,7 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": false,
-          "rev": "822fb5789080d95bd20302e90cea438d1c2af396",
+          "rev": "d491ffb3aa9efb481055bac4397a05a518ffdcf4",
           "inputRev": "main",
           "url": "https://github.com/leanprover/verso.git"
         },
@@ -30,7 +30,7 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": true,
-          "rev": "ede83ee5d3be8ccd213d851768a67f53536c52b1",
+          "rev": "34f029c3662d55f9d83b8231c636030769aaa555",
           "inputRev": "main",
           "url": "https://github.com/leanprover/lean4-cli"
         },
@@ -40,7 +40,7 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": true,
-          "rev": "4cd138b97ba9b81a9f297f54c252936827009a84",
+          "rev": "81c656a1af8a0a50a7c40c8a196f599bf35cdd56",
           "inputRev": "main",
           "url": "https://github.com/leanprover/illuminate"
         },
@@ -50,7 +50,7 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": true,
-          "rev": "10a034bc597af9a00d9a375e525ec4a2cc927a07",
+          "rev": "a8bf4891aaf66ddc65658bd750547a9bf92d24e9",
           "inputRev": "main",
           "url": "https://github.com/leanprover-community/plausible"
         },
@@ -70,7 +70,82 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": true,
-          "rev": "afe54f502fc65cbb8a970a5fc76b64d1ca5a4c7e",
+          "rev": "c0ab2360a335e07b4946d70f641e9c23fbbf3ab0",
+          "inputRev": "main",
+          "url": "https://github.com/leanprover/subverso"
+        }
+      ]
+    },
+    {
+      "version": "0.1.0",
+      "revision": "803b9b2999de78811c6d8ee39ea749b4029f75f1",
+      "date": "2026-12-15T13:54:05Z",
+      "tag": "v4.37.0",
+      "toolchain": "leanprover/lean4:v4.37.0",
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "verso",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "df1f1b371ac1dddb9f817ac91e54f4745ab6e0df",
+          "inputRev": "main",
+          "url": "https://github.com/leanprover/verso.git"
+        },
+        {
+          "type": "git",
+          "name": "Cli",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "34f029c3662d55f9d83b8231c636030769aaa555",
+          "inputRev": "main",
+          "url": "https://github.com/leanprover/lean4-cli"
+        },
+        {
+          "type": "git",
+          "name": "illuminate",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "81c656a1af8a0a50a7c40c8a196f599bf35cdd56",
+          "inputRev": "main",
+          "url": "https://github.com/leanprover/illuminate"
+        },
+        {
+          "type": "git",
+          "name": "plausible",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "a8bf4891aaf66ddc65658bd750547a9bf92d24e9",
+          "inputRev": "main",
+          "url": "https://github.com/leanprover-community/plausible"
+        },
+        {
+          "type": "git",
+          "name": "MD4Lean",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "1651a1ae9f51979811c934203503a2c383c79d3e",
+          "inputRev": "main",
+          "url": "https://github.com/acmepjz/md4lean"
+        },
+        {
+          "type": "git",
+          "name": "subverso",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "c0ab2360a335e07b4946d70f641e9c23fbbf3ab0",
           "inputRev": "main",
           "url": "https://github.com/leanprover/subverso"
         }

@@ -1,12 +1,12 @@
 {
-  "schemaVersion": "1.2.0",
+  "schemaVersion": "1.3.0",
   "data": [
     {
       "version": "0.0.0",
-      "revision": "b6c08e4ab3d2e53692e6ff1d59c05756b30633a7",
-      "date": "2026-12-03T00:07:53Z",
-      "tag": "v4.37.0-rc2",
-      "toolchain": "leanprover/lean4:v4.37.0-rc2",
+      "revision": "81b3292c3757f0e7ba906c9ddfd36aa22f6bccd6",
+      "date": "2026-12-17T11:12:31Z",
+      "tag": "v4.38.0-rc1",
+      "toolchain": "leanprover/lean4:v4.38.0-rc1",
       "platformIndependent": true,
       "license": null,
       "licenseFiles": [
@@ -20,8 +20,58 @@
           "scope": "leanprover-community",
           "version": "0.0.0",
           "transitive": false,
-          "rev": "e8e5cbcdeaa844fd93d3b5cab6b64b05f16d633b",
-          "inputRev": "v4.37.0-rc2",
+          "rev": "8002ef06ee5effdaac88429206cffe6a99bd5bfc",
+          "inputRev": "v4.38.0-rc1",
+          "url": "https://github.com/leanprover-community/batteries"
+        }
+      ]
+    },
+    {
+      "version": "0.0.0",
+      "revision": "81b3292c3757f0e7ba906c9ddfd36aa22f6bccd6",
+      "date": "2026-12-17T11:12:31Z",
+      "tag": "v4.38.0-rc1",
+      "toolchain": "leanprover/lean4:v4.38.0-rc1",
+      "platformIndependent": true,
+      "license": null,
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "batteries",
+          "scope": "leanprover-community",
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "8002ef06ee5effdaac88429206cffe6a99bd5bfc",
+          "inputRev": "v4.38.0-rc1",
+          "url": "https://github.com/leanprover-community/batteries"
+        }
+      ]
+    },
+    {
+      "version": "0.0.0",
+      "revision": "ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2",
+      "date": "2026-12-15T12:20:58Z",
+      "tag": "v4.37.0",
+      "toolchain": "leanprover/lean4:v4.37.0",
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "batteries",
+          "scope": "leanprover-community",
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "18769424d1fbdc9c879be31a1c59d2f3aa5622b1",
+          "inputRev": "v4.37.0",
           "url": "https://github.com/leanprover-community/batteries"
         }
       ]
@@ -32,10 +82,10 @@
       "date": "2026-12-03T00:07:53Z",
       "tag": "v4.37.0-rc2",
       "toolchain": "leanprover/lean4:v4.37.0-rc2",
-      "platformIndependent": true,
+      "platformIndependent": null,
       "license": null,
       "licenseFiles": [
-        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+        "LICENSE"
       ],
       "readmeFile": "README.md",
       "dependencies": [

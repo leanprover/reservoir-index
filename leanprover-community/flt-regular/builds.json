@@ -1,6 +1,19 @@
 {
-  "schemaVersion": "1.2.0",
+  "schemaVersion": "1.3.0",
   "data": [
+    {
+      "built": false,
+      "tested": null,
+      "linted": null,
+      "toolchain": "leanprover/lean4:v4.38.0-rc1",
+      "requiredUpdate": false,
+      "archiveSize": null,
+      "archiveHash": null,
+      "runAt": "2026-12-17T14:35:48Z",
+      "url": "https://github.com/leanprover/reservoir/actions/runs/50070823309/job/154366785432#step:4:1",
+      "oldArchiveHashes": [],
+      "revision": "1b749633ca5b646f49694356e1a3362f260e4e2c"
+    },
     {
       "built": true,
       "tested": null,
@@ -10,7 +23,15 @@
       "archiveHash": "b80e29af72a7a6b45b3e8348a84881d7cd18daebac8bb7f2aad59dafe215196e",
       "runAt": "2026-12-14T15:15:13Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/49303912083/job/151704243542#step:4:1",
-      "revision": "e66a0cf8a2a9712c414788a98d1020fd8fa52d32"
+      "revision": "e66a0cf8a2a9712c414788a98d1020fd8fa52d32",
+      "linted": null,
+      "oldArchiveHashes": [
+        "452e155d0c7c4ea8f4f29c65000fbc406287a441875cccd407561397270ed61a",
+        "3013d6d2697513b2082b8fa11c5fba4c6bb31359f41aa78a9a232df92da125ff",
+        "6b20ace159f52c0dc1db3c48866abd213b53ac38b36b76b44eb92a67f87ad167",
+        "d103a1bd7a3346cba56e1960dbd25958338a7c9fdb2c16c7c41301ecb0f27d78",
+        "33c7d3174741544b7bfb39c45f6d3c86b9dc3dabb6483520b21203ee5211071a"
+      ]
     },
     {
       "built": false,
@@ -21,62 +42,9 @@
       "archiveHash": null,
       "runAt": "2026-12-13T14:31:36Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/49119125713/job/151096610491#step:4:1",
-      "revision": "e66a0cf8a2a9712c414788a98d1020fd8fa52d32"
-    },
-    {
-      "built": false,
-      "tested": null,
-      "toolchain": "leanprover/lean4:v4.36.0",
-      "requiredUpdate": false,
-      "archiveSize": null,
-      "archiveHash": null,
-      "runAt": "2026-12-12T14:39:55Z",
-      "url": "https://github.com/leanprover/reservoir/actions/runs/48983483596/job/150661969208#step:4:1",
-      "revision": "e66a0cf8a2a9712c414788a98d1020fd8fa52d32"
-    },
-    {
-      "built": true,
-      "tested": null,
-      "toolchain": "leanprover/lean4:v4.37.0-rc1",
-      "requiredUpdate": false,
-      "archiveSize": 6000153,
-      "archiveHash": "452e155d0c7c4ea8f4f29c65000fbc406287a441875cccd407561397270ed61a",
-      "runAt": "2026-12-11T15:15:22Z",
-      "url": "https://github.com/leanprover/reservoir/actions/runs/48798120231/job/150029520642#step:4:1",
-      "revision": "e66a0cf8a2a9712c414788a98d1020fd8fa52d32"
-    },
-    {
-      "built": true,
-      "tested": null,
-      "toolchain": "leanprover/lean4:v4.37.0-rc1",
-      "requiredUpdate": false,
-      "archiveSize": 5998430,
-      "archiveHash": "3013d6d2697513b2082b8fa11c5fba4c6bb31359f41aa78a9a232df92da125ff",
-      "runAt": "2026-12-09T15:18:17Z",
-      "url": "https://github.com/leanprover/reservoir/actions/runs/48318973294/job/148357330116#step:4:1",
-      "revision": "e66a0cf8a2a9712c414788a98d1020fd8fa52d32"
-    },
-    {
-      "built": true,
-      "tested": null,
-      "toolchain": "leanprover/lean4:v4.37.0-rc1",
-      "requiredUpdate": false,
-      "archiveSize": 6000166,
-      "archiveHash": "6b20ace159f52c0dc1db3c48866abd213b53ac38b36b76b44eb92a67f87ad167",
-      "runAt": "2026-12-07T15:18:09Z",
-      "url": "https://github.com/leanprover/reservoir/actions/runs/47837123195/job/146691528031#step:4:1",
-      "revision": "e66a0cf8a2a9712c414788a98d1020fd8fa52d32"
-    },
-    {
-      "built": true,
-      "tested": null,
-      "toolchain": "leanprover/lean4:v4.37.0-rc1",
-      "requiredUpdate": false,
-      "archiveSize": 6000255,
-      "archiveHash": "d103a1bd7a3346cba56e1960dbd25958338a7c9fdb2c16c7c41301ecb0f27d78",
-      "runAt": "2026-12-04T15:06:34Z",
-      "url": "https://github.com/leanprover/reservoir/actions/runs/47349521241/job/145098309605#step:4:1",
-      "revision": "e66a0cf8a2a9712c414788a98d1020fd8fa52d32"
+      "revision": "e66a0cf8a2a9712c414788a98d1020fd8fa52d32",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -87,18 +55,9 @@
       "archiveHash": "c3bd6514d83381be78d54a5de64a1d753bb0a484fe2317130865648eddc89311",
       "runAt": "2026-12-01T14:38:43Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/46663987488/job/142701565132#step:4:1",
-      "revision": "e66a0cf8a2a9712c414788a98d1020fd8fa52d32"
-    },
-    {
-      "built": true,
-      "tested": null,
-      "toolchain": "leanprover/lean4:v4.37.0-rc1",
-      "requiredUpdate": false,
-      "archiveSize": 6000214,
-      "archiveHash": "33c7d3174741544b7bfb39c45f6d3c86b9dc3dabb6483520b21203ee5211071a",
-      "runAt": "2026-11-30T15:08:43Z",
-      "url": "https://github.com/leanprover/reservoir/actions/runs/46434502991/job/141903552291#step:4:1",
-      "revision": "e66a0cf8a2a9712c414788a98d1020fd8fa52d32"
+      "revision": "e66a0cf8a2a9712c414788a98d1020fd8fa52d32",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -109,7 +68,9 @@
       "archiveHash": "6758e3238c33eb7f4567252e8e766c85b5f9523291cb44fe89bf226cebec8724",
       "runAt": "2026-11-29T14:28:37Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/46270730815/job/141371269814#step:4:1",
-      "revision": "44c57d474ca2929edfa522baa5d3eedbfa9b3a8d"
+      "revision": "44c57d474ca2929edfa522baa5d3eedbfa9b3a8d",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -120,7 +81,9 @@
       "archiveHash": null,
       "runAt": "2026-11-22T14:25:34Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/45030715274/job/137233853055#step:4:1",
-      "revision": "0b18be7264c97208d7529c69da24c0bc2e27da8e"
+      "revision": "0b18be7264c97208d7529c69da24c0bc2e27da8e",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -131,7 +94,9 @@
       "archiveHash": "7a00780226a904168b61ce61df3077a36ba29b1b03abc8f2729035c7a005322d",
       "runAt": "2026-11-18T15:02:12Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/44319686132/job/134855516716#step:4:1",
-      "revision": "83f477ccc8cef9fd9a022b90d87aed49368e7bbd"
+      "revision": "83f477ccc8cef9fd9a022b90d87aed49368e7bbd",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -142,7 +107,9 @@
       "archiveHash": null,
       "runAt": "2026-11-14T14:35:52Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/43602996679/job/132472037835#step:4:1",
-      "revision": "83f477ccc8cef9fd9a022b90d87aed49368e7bbd"
+      "revision": "83f477ccc8cef9fd9a022b90d87aed49368e7bbd",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -153,7 +120,9 @@
       "archiveHash": "0776ed193da884011d4dd31d8db79e82fc33e915a10c57cf0b1789b29f696db6",
       "runAt": "2026-11-07T14:32:58Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/42379912613/job/128425341917#step:4:1",
-      "revision": "69c70f28505f8431496e0cf4b158b97b1863cced"
+      "revision": "69c70f28505f8431496e0cf4b158b97b1863cced",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -164,7 +133,9 @@
       "archiveHash": "bfdc3c5c2224595561e3032f99183cf7c2b59b7aa052859c89bbe27ae4b2719d",
       "runAt": "2026-11-02T14:58:32Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/41458073346/job/125320270298#step:4:1",
-      "revision": "69c70f28505f8431496e0cf4b158b97b1863cced"
+      "revision": "69c70f28505f8431496e0cf4b158b97b1863cced",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -175,7 +146,9 @@
       "archiveHash": "dc4c8c155ef4fad7a5c06a84156eab956785a264c52f54759cd72b95a6ae4128",
       "runAt": "2026-10-25T14:27:55Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/40200615893/job/121191215007#step:4:1",
-      "revision": "83333ac80ca5b030ffa898fa31d91eed1c6ddb3d"
+      "revision": "83333ac80ca5b030ffa898fa31d91eed1c6ddb3d",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -186,7 +159,9 @@
       "archiveHash": "bf4f3c61fe2dbb9f0687d60b92dc3736b4d65ba31c7fbed253107bfac86eb417",
       "runAt": "2026-10-18T14:24:00Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/39134399986/job/117696252685#step:4:1",
-      "revision": "0c52b23f5a31f38f1abfb8b8c6c9843fe44cde48"
+      "revision": "0c52b23f5a31f38f1abfb8b8c6c9843fe44cde48",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -197,7 +172,9 @@
       "archiveHash": "b912a31b52a9cec087497a4fa8d06ee86834a2044ee4d572cc27516fe4a4ff10",
       "runAt": "2026-10-12T14:58:24Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/38260856871/job/114850914048#step:4:1",
-      "revision": "5aa80b9cb7e38e7cd73d118a2a09e47b95887d1a"
+      "revision": "5aa80b9cb7e38e7cd73d118a2a09e47b95887d1a",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -208,7 +185,9 @@
       "archiveHash": null,
       "runAt": "2026-10-11T14:26:38Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/38145842368/job/114489224959#step:4:1",
-      "revision": "5aa80b9cb7e38e7cd73d118a2a09e47b95887d1a"
+      "revision": "5aa80b9cb7e38e7cd73d118a2a09e47b95887d1a",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -219,7 +198,9 @@
       "archiveHash": null,
       "runAt": "2026-10-04T15:53:33Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/37213328737/job/111469066642#step:4:1",
-      "revision": "5aa80b9cb7e38e7cd73d118a2a09e47b95887d1a"
+      "revision": "5aa80b9cb7e38e7cd73d118a2a09e47b95887d1a",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -230,7 +211,9 @@
       "archiveHash": null,
       "runAt": "2026-10-03T15:21:01Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/37131318821/job/111227136365#step:4:1",
-      "revision": "5aa80b9cb7e38e7cd73d118a2a09e47b95887d1a"
+      "revision": "5aa80b9cb7e38e7cd73d118a2a09e47b95887d1a",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -241,7 +224,9 @@
       "archiveHash": null,
       "runAt": "2026-09-19T14:33:15Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/35447854665/job/105910000065#step:4:1",
-      "revision": "faae830a27a7b39748b61487a9f2aa81a6d14450"
+      "revision": "faae830a27a7b39748b61487a9f2aa81a6d14450",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -252,7 +237,9 @@
       "archiveHash": "c393fdd56ef8f3f64855f28f87fd570c28c4320e3f687e8709403812440398df",
       "runAt": "2026-09-18T14:46:32Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/35353801285/job/105628480373#step:4:1",
-      "revision": "faae830a27a7b39748b61487a9f2aa81a6d14450"
+      "revision": "faae830a27a7b39748b61487a9f2aa81a6d14450",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -263,7 +250,9 @@
       "archiveHash": null,
       "runAt": "2026-09-12T14:34:32Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/34698393865/job/103565890362#step:4:1",
-      "revision": "faae830a27a7b39748b61487a9f2aa81a6d14450"
+      "revision": "faae830a27a7b39748b61487a9f2aa81a6d14450",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -274,7 +263,9 @@
       "archiveHash": "384c8cfd6e5586821789f6ffd5a44eae9744b2ef86ee4c19faaaa2040f3259dd",
       "runAt": "2026-09-04T14:40:59Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/33881465033/job/101051102278#step:4:1",
-      "revision": "94a1d78956a348568c80975ec9005dc5762ab10a"
+      "revision": "94a1d78956a348568c80975ec9005dc5762ab10a",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -285,7 +276,9 @@
       "archiveHash": "0eec62538a62365925fa78412e5f80d656952aff54041f471e1ca05bfec8e6bf",
       "runAt": "2026-08-30T14:22:18Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/33315924258/job/99269309171#step:4:1",
-      "revision": "8c3c5a908a632759f3a72f76f5e5ec1249e3db0d"
+      "revision": "8c3c5a908a632759f3a72f76f5e5ec1249e3db0d",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -296,7 +289,9 @@
       "archiveHash": "0c7f53997311b5fd9e4c6b4145fd9f76cf42c993ec92dbef63dc3ad9c842d706",
       "runAt": "2026-08-29T14:20:33Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/33256801809/job/99111897940#step:4:1",
-      "revision": "8c3c5a908a632759f3a72f76f5e5ec1249e3db0d"
+      "revision": "8c3c5a908a632759f3a72f76f5e5ec1249e3db0d",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -307,7 +302,9 @@
       "archiveHash": "b09d1c1b1fb7932c9dcdad36320899d6bf9a9c5f35cf68925634b42e5eb3f039",
       "runAt": "2026-08-22T14:21:42Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/32577638617/job/97042355744#step:4:1",
-      "revision": "7d321621eeacaae20b80d58ebc62e91294b5ae95"
+      "revision": "7d321621eeacaae20b80d58ebc62e91294b5ae95",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -318,7 +315,9 @@
       "archiveHash": "d346940de635e505a4e96f693537ca621c361009b6d5ecbfd0e1960637113bd0",
       "runAt": "2026-08-19T14:43:45Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/32262364157/job/96098944508#step:4:1",
-      "revision": "7d321621eeacaae20b80d58ebc62e91294b5ae95"
+      "revision": "7d321621eeacaae20b80d58ebc62e91294b5ae95",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -329,7 +328,9 @@
       "archiveHash": "b8dba3c94c91bf46e8326fa777025bfe53d7cc0c8f667ab0518251dbf685a2fa",
       "runAt": "2026-08-18T14:36:37Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/32146865061/job/95742913090#step:4:1",
-      "revision": "7d321621eeacaae20b80d58ebc62e91294b5ae95"
+      "revision": "7d321621eeacaae20b80d58ebc62e91294b5ae95",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -340,7 +341,9 @@
       "archiveHash": "4d836c76c4a05e24cc17150d04b5bde510ee0890b389ac1abc2d2d708d8bd81e",
       "runAt": "2026-08-14T14:51:01Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/31808992678/job/94795135386#step:4:1",
-      "revision": "bd81b78ba6e9f1c57215ff096e9e8f45d5d4b54b"
+      "revision": "bd81b78ba6e9f1c57215ff096e9e8f45d5d4b54b",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -351,7 +354,9 @@
       "archiveHash": "cb8adad60c4751cc39c03e8ad6da10ec64125db3e4210b6a5a6df1b25d595a7b",
       "runAt": "2026-08-13T14:44:26Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/31710193062/job/94481029201#step:4:1",
-      "revision": "bd81b78ba6e9f1c57215ff096e9e8f45d5d4b54b"
+      "revision": "bd81b78ba6e9f1c57215ff096e9e8f45d5d4b54b",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -362,7 +367,9 @@
       "archiveHash": "f8fa3f2243922616021dcfde1ea094048c127d21a830dc011a889cf4d9fdcb45",
       "runAt": "2026-08-11T14:35:47Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/31501484985/job/93812592520#step:4:1",
-      "revision": "bd81b78ba6e9f1c57215ff096e9e8f45d5d4b54b"
+      "revision": "bd81b78ba6e9f1c57215ff096e9e8f45d5d4b54b",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -373,7 +380,9 @@
       "archiveHash": "46da990cb5fcf0c149712ccd63799a5cfaa3f7de52ebeb6d3f8d579f213ca0b7",
       "runAt": "2026-08-08T14:32:12Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/31261363352/job/93112722058#step:4:1",
-      "revision": "bd81b78ba6e9f1c57215ff096e9e8f45d5d4b54b"
+      "revision": "bd81b78ba6e9f1c57215ff096e9e8f45d5d4b54b",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -384,7 +393,9 @@
       "archiveHash": "502b8e58113f8aa600d5673ee7bb2083ae8bb58fef2be4e203c30ae179d409c4",
       "runAt": "2026-08-05T15:13:40Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/31016785775/job/92343298910#step:4:1",
-      "revision": "85e1d57378bee015fdd45f5984371c38bc8fbb36"
+      "revision": "85e1d57378bee015fdd45f5984371c38bc8fbb36",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -395,7 +406,9 @@
       "archiveHash": "f9337c5fdd83f6de850016adaa1fa86f06e90236452e145304e1cac67d611280",
       "runAt": "2026-08-01T14:50:06Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/30703941455/job/91379802947#step:4:1",
-      "revision": "85e1d57378bee015fdd45f5984371c38bc8fbb36"
+      "revision": "85e1d57378bee015fdd45f5984371c38bc8fbb36",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -406,7 +419,9 @@
       "archiveHash": "dce63e6426bdf6ba88dbdd0c3d43f4e7cd7489814c48522a200ca9166f688688",
       "runAt": "2026-07-30T15:09:15Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/30553243202/job/90907219653#step:4:1",
-      "revision": "2f24ea2f54a7af5ddaf9f1c6ccd383e4d1a1a8a5"
+      "revision": "2f24ea2f54a7af5ddaf9f1c6ccd383e4d1a1a8a5",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -417,7 +432,9 @@
       "archiveHash": "e5ea6f9c301d90ecbd160cb6f073085425af986b92514cadda5e808875ca7bb6",
       "runAt": "2026-07-26T14:45:46Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/30206205851/job/89804751757#step:4:1",
-      "revision": "1741c80894f4b00b0a38610f524a837177d6d623"
+      "revision": "1741c80894f4b00b0a38610f524a837177d6d623",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -428,7 +445,9 @@
       "archiveHash": "2e4432f62e5184a4c6c2c5515ddc66f9def8dccedd2370aafef0d7f6d84ef169",
       "runAt": "2026-07-23T14:59:23Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/30017194230/job/89240289876#step:4:1",
-      "revision": "926f51d74448219ae45f5ae5a1df10ec146be327"
+      "revision": "926f51d74448219ae45f5ae5a1df10ec146be327",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -439,7 +458,9 @@
       "archiveHash": "42daac234e257d8e29b66c47a7e07824df1bd13467073a6c7450c8ab21db6ccf",
       "runAt": "2026-07-20T14:56:18Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/29751800252/job/88384103833#step:4:1",
-      "revision": "a859475b163864437e430f8442da7ac29a4bf109"
+      "revision": "a859475b163864437e430f8442da7ac29a4bf109",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -450,7 +471,9 @@
       "archiveHash": null,
       "runAt": "2026-07-19T14:35:53Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/29690858571/job/88203330784#step:4:1",
-      "revision": "a859475b163864437e430f8442da7ac29a4bf109"
+      "revision": "a859475b163864437e430f8442da7ac29a4bf109",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -461,7 +484,9 @@
       "archiveHash": "e6224b87996d55d73c08bdf4af8ae3f66156bf1fa62d866d9e77e29791b24f3c",
       "runAt": "2026-07-14T14:47:44Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/29341521542/job/87114697905#step:4:1",
-      "revision": "a859475b163864437e430f8442da7ac29a4bf109"
+      "revision": "a859475b163864437e430f8442da7ac29a4bf109",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -472,7 +497,9 @@
       "archiveHash": "2d8fdd3450ef9e5961d7c3b43641f13f70f434bed2603e6b8bc5b28fb6099471",
       "runAt": "2026-07-11T14:43:32Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/29156152389/job/86553566393#step:4:1",
-      "revision": "a859475b163864437e430f8442da7ac29a4bf109"
+      "revision": "a859475b163864437e430f8442da7ac29a4bf109",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -483,7 +510,9 @@
       "archiveHash": "4e25ba29a47242f93ffd9c4c1bacc0b9da5197061528903cf4295d851dfe9535",
       "runAt": "2026-07-06T15:24:59Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/28801219502/job/85405011821#step:4:1",
-      "revision": "dfb5312b6906bc2611fde0c076504453094bc035"
+      "revision": "dfb5312b6906bc2611fde0c076504453094bc035",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -494,7 +523,9 @@
       "archiveHash": null,
       "runAt": "2026-07-04T14:46:45Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/28709353840/job/85140284061#step:4:1",
-      "revision": "dfb5312b6906bc2611fde0c076504453094bc035"
+      "revision": "dfb5312b6906bc2611fde0c076504453094bc035",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -505,7 +536,9 @@
       "archiveHash": "f840d7eef0b8b8932ed8c186ce8e2eb200503c10f81739416e09060e30538fd1",
       "runAt": "2026-06-24T15:26:15Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/28107565243/job/83226231856#step:4:1",
-      "revision": "abe7ccc8bbb61e1f297423a3687c7582d9b5219c"
+      "revision": "abe7ccc8bbb61e1f297423a3687c7582d9b5219c",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -516,7 +549,9 @@
       "archiveHash": "09354f1fbbe1cc8049a099797f2eb98c3ebdb50a49bbadd148651ce33caabec5",
       "runAt": "2026-06-22T16:03:27Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/27964652604/job/82755363573#step:4:1",
-      "revision": "48be855f681066629ad88317fb9e9e00c096d340"
+      "revision": "48be855f681066629ad88317fb9e9e00c096d340",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -527,7 +562,9 @@
       "archiveHash": "06b563fa055e42cfae4a8b10b39cc5aad394d4683f632f10be80a5362cf4b85c",
       "runAt": "2026-06-20T15:14:32Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/27874523503/job/82491772725#step:4:1",
-      "revision": "40befa0e660c6f132fade4836db9e6fd60a7b948"
+      "revision": "40befa0e660c6f132fade4836db9e6fd60a7b948",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -538,7 +575,9 @@
       "archiveHash": "d247c0ef824392f2d0ec66b108c8b68f63f641ed57f428cbf84312657682ffc2",
       "runAt": "2026-06-14T14:57:54Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/27502307133/job/81287379522#step:4:1",
-      "revision": "29a3bb88f596bd61bdec07456656f8828d71d785"
+      "revision": "29a3bb88f596bd61bdec07456656f8828d71d785",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -549,7 +588,9 @@
       "archiveHash": "175ab8c441a4cd0b98fb05f53bcfaf693f5882ec2f76ed768419fc6c11584dd6",
       "runAt": "2026-06-12T15:17:57Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/27423853392/job/81056366833#step:4:1",
-      "revision": "3bc21327e33581089bde4d10a62517bccf2cf8d2"
+      "revision": "3bc21327e33581089bde4d10a62517bccf2cf8d2",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -560,7 +601,9 @@
       "archiveHash": "b5a61e9fb1f419e5a855b13dd55acf1d5a9991346d89ca1dd5fd347065042459",
       "runAt": "2026-06-09T15:34:35Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/27215465013/job/80358759239#step:4:1",
-      "revision": "3bc21327e33581089bde4d10a62517bccf2cf8d2"
+      "revision": "3bc21327e33581089bde4d10a62517bccf2cf8d2",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -571,7 +614,9 @@
       "archiveHash": "5c721fd0a1723cdd1f16840a811de959fd7549ec6adf9d462b35529c6991804a",
       "runAt": "2026-06-07T14:47:38Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/27095496880/job/79966883887#step:4:1",
-      "revision": "5adf3bcad430166b8001f53f4443ff28ea44cc0f"
+      "revision": "5adf3bcad430166b8001f53f4443ff28ea44cc0f",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -582,7 +627,9 @@
       "archiveHash": null,
       "runAt": "2026-06-06T14:47:30Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/27065030924/job/79884370924#step:4:1",
-      "revision": "5adf3bcad430166b8001f53f4443ff28ea44cc0f"
+      "revision": "5adf3bcad430166b8001f53f4443ff28ea44cc0f",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -593,7 +640,9 @@
       "archiveHash": "5889c02eed7d1999ab1523187aee308074d909db9e46214c05f69c13085fa5f9",
       "runAt": "2026-06-03T15:46:19Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/26895115389/job/79331915671#step:4:1",
-      "revision": "edd24b3f160b0fd5ce0ee489b69f8247117ff1ed"
+      "revision": "edd24b3f160b0fd5ce0ee489b69f8247117ff1ed",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -604,7 +653,9 @@
       "archiveHash": null,
       "runAt": "2026-05-31T14:44:30Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/26715373711/job/78732995010#step:4:1",
-      "revision": "926e125d70c16e510318fe1097fe702f5247cd00"
+      "revision": "926e125d70c16e510318fe1097fe702f5247cd00",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -615,7 +666,9 @@
       "archiveHash": "da27f749449ab3a3e87d24e9e1061d2bca24c6b80145aee52276c6e382dbd6cf",
       "runAt": "2026-05-30T14:44:36Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/26686418260/job/78655409222#step:4:1",
-      "revision": "926e125d70c16e510318fe1097fe702f5247cd00"
+      "revision": "926e125d70c16e510318fe1097fe702f5247cd00",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -626,7 +679,9 @@
       "archiveHash": "a444e290a4343f09fc8e0bde2a4e60f94dfd1798fa66ce7064c0d508d4e4dd76",
       "runAt": "2026-05-27T15:21:00Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/26519437643/job/78106006624#step:4:1",
-      "revision": "ff3daecc6c506b3748b28ff7fbe7ce7e6a23e3e5"
+      "revision": "ff3daecc6c506b3748b28ff7fbe7ce7e6a23e3e5",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -637,7 +692,9 @@
       "archiveHash": null,
       "runAt": "2026-05-02T14:34:11Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/25253979306/job/74050374876#step:4:1",
-      "revision": "4084e4a43aac7970e327dda6a2e0d8be1e12ec2e"
+      "revision": "4084e4a43aac7970e327dda6a2e0d8be1e12ec2e",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -648,7 +705,9 @@
       "archiveHash": "56262ca0daa05d091b529afa1ecebafd335428ce8262a94551c45c6c4880d6c8",
       "runAt": "2026-04-29T14:47:42Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/25115571788/job/73601605574#step:4:1",
-      "revision": "4084e4a43aac7970e327dda6a2e0d8be1e12ec2e"
+      "revision": "4084e4a43aac7970e327dda6a2e0d8be1e12ec2e",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -659,7 +718,9 @@
       "archiveHash": null,
       "runAt": "2026-04-25T14:35:12Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/24932899739/job/73013561502#step:4:1",
-      "revision": "0ba4fc22e1742623c3923c5a7a1eb7df36d01b10"
+      "revision": "0ba4fc22e1742623c3923c5a7a1eb7df36d01b10",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -670,7 +731,9 @@
       "archiveHash": "10094c3372485b3292e70819e8f1e1b3d2e787218df66484507f3e99f866d9e1",
       "runAt": "2026-04-24T14:40:46Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/24894886784/job/72896932721#step:4:1",
-      "revision": "0ba4fc22e1742623c3923c5a7a1eb7df36d01b10"
+      "revision": "0ba4fc22e1742623c3923c5a7a1eb7df36d01b10",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -681,7 +744,9 @@
       "archiveHash": null,
       "runAt": "2026-03-29T14:15:31Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/23710916387/job/69070471796#step:4:1",
-      "revision": "045237372750edc90638e045a4fcf1c2b6c02c70"
+      "revision": "045237372750edc90638e045a4fcf1c2b6c02c70",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -692,7 +757,9 @@
       "archiveHash": "5765cc33cfe9bfda79fb2bf5cf37aaf4f04c05e1f89c798a53c28ee7c59b08e2",
       "runAt": "2026-03-21T14:19:31Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/23381378095/job/68021337073#step:4:1",
-      "revision": "0f44ce71dea39ebe8403fe2dda57de60200f94a4"
+      "revision": "0f44ce71dea39ebe8403fe2dda57de60200f94a4",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -703,7 +770,9 @@
       "archiveHash": "e00d1b40b54261ce0a8ddb1c1512d8bbba3e72f759d3132a74afab304b77fa72",
       "runAt": "2026-03-15T14:22:09Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/23112026786/job/67131099646#step:4:1",
-      "revision": "0f44ce71dea39ebe8403fe2dda57de60200f94a4"
+      "revision": "0f44ce71dea39ebe8403fe2dda57de60200f94a4",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -714,7 +783,9 @@
       "archiveHash": null,
       "runAt": "2026-03-08T14:13:16Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/22822652431/job/66197832992#step:4:1",
-      "revision": "4281db61be333f3e20169201569bbddceb312639"
+      "revision": "4281db61be333f3e20169201569bbddceb312639",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -725,7 +796,9 @@
       "archiveHash": null,
       "runAt": "2026-03-01T14:18:28Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/22545003586/job/65305989298#step:4:1",
-      "revision": "0d73b91e3b6c79ad5d6e70bddb43e2299f7c1b7d"
+      "revision": "0d73b91e3b6c79ad5d6e70bddb43e2299f7c1b7d",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -736,7 +809,9 @@
       "archiveHash": "9dd97b0307fa23536b1dd8847ef1fc7f33117ec10b7940ecc7a322cdd15ddc39",
       "runAt": "2026-02-28T14:17:29Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/22522251118/job/65248835632#step:4:1",
-      "revision": "0d73b91e3b6c79ad5d6e70bddb43e2299f7c1b7d"
+      "revision": "0d73b91e3b6c79ad5d6e70bddb43e2299f7c1b7d",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -747,7 +822,9 @@
       "archiveHash": null,
       "runAt": "2026-02-22T14:15:12Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/22278663564/job/64444974494#step:4:1",
-      "revision": "0d73b91e3b6c79ad5d6e70bddb43e2299f7c1b7d"
+      "revision": "0d73b91e3b6c79ad5d6e70bddb43e2299f7c1b7d",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -758,7 +835,9 @@
       "archiveHash": "baab2662b4e809b9be104633fe19341f36785937fa19faf5633b4bd98334a2eb",
       "runAt": "2026-02-15T14:16:17Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/22037044728/job/63671659162#step:4:1",
-      "revision": "62f44a1eb60ff76bf1e8310355e6203f50f9bad2"
+      "revision": "62f44a1eb60ff76bf1e8310355e6203f50f9bad2",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -769,7 +848,9 @@
       "archiveHash": "0de671c5fe3f7c7fd3273eb79fbacb23380c593d3866d2195698ce31fdf9252b",
       "runAt": "2026-02-14T14:13:14Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/22018785070/job/63624528444#step:4:1",
-      "revision": "62f44a1eb60ff76bf1e8310355e6203f50f9bad2"
+      "revision": "62f44a1eb60ff76bf1e8310355e6203f50f9bad2",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -780,7 +861,9 @@
       "archiveHash": "617bf08414d4d5070ff6697eedc27ab7c19bfeaadc969cc8fd7f099ea66844f3",
       "runAt": "2026-02-01T14:10:36Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/21564223774/job/62133055746#step:4:1",
-      "revision": "a7e86009e61e6084bd463a7e23fe5d6db345c329"
+      "revision": "a7e86009e61e6084bd463a7e23fe5d6db345c329",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -791,7 +874,9 @@
       "archiveHash": "d5f45a35132733c0489eca92616ab46e1ac035c63fec5b16e252d628d6ca3f18",
       "runAt": "2026-01-31T14:21:38Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/21545648785/job/62086638741#step:4:1",
-      "revision": "a7e86009e61e6084bd463a7e23fe5d6db345c329"
+      "revision": "a7e86009e61e6084bd463a7e23fe5d6db345c329",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -802,7 +887,9 @@
       "archiveHash": "f8f1fc77232d1ce83919d554ff8d8cc85149a04b099c6ae682c321fd87543942",
       "runAt": "2026-01-18T14:14:47Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/21112969532/job/60714361979#step:4:1",
-      "revision": "61e617e1e18e0c6b0e05ee2a654ddfbf7dcbb7a1"
+      "revision": "61e617e1e18e0c6b0e05ee2a654ddfbf7dcbb7a1",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -813,7 +900,9 @@
       "archiveHash": "75652fbaf69bf76679acde00705623c09dd63abe324d7da6609f6d0dc4a03b0b",
       "runAt": "2026-01-11T14:06:52Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/20896368994/job/60035593790#step:4:1",
-      "revision": "08ecf0bdc2d9cf0c25dee26869e3016ed7fba65f"
+      "revision": "08ecf0bdc2d9cf0c25dee26869e3016ed7fba65f",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -824,7 +913,9 @@
       "archiveHash": "f2b09e74132f09108980793c5f8ef783bad32cc66408ed5c8f95e954838a2240",
       "runAt": "2026-01-10T14:06:17Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/20879444725/job/59993611546#step:4:1",
-      "revision": "08ecf0bdc2d9cf0c25dee26869e3016ed7fba65f"
+      "revision": "08ecf0bdc2d9cf0c25dee26869e3016ed7fba65f",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -835,7 +926,9 @@
       "archiveHash": "6ac1406559bf5e0e00090eab0e09abbef44defdbddf18817153e2d41e2f1eec7",
       "runAt": "2026-01-05T14:12:07Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/20717782654/job/59473342855#step:4:1",
-      "revision": "583f0bfc21c3e22a568dffa62139a5f836038c0b"
+      "revision": "583f0bfc21c3e22a568dffa62139a5f836038c0b",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -846,7 +939,9 @@
       "archiveHash": "8bef48b61f01e3c715ed03b1f41f5de1a713bb6f4615644001a8b46bfcf91127",
       "runAt": "2026-01-04T14:05:31Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/20694043457/job/59406503483#step:4:1",
-      "revision": "ef865d4b4a0810e382b27e527830b3c7f60a284b"
+      "revision": "ef865d4b4a0810e382b27e527830b3c7f60a284b",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -857,7 +952,9 @@
       "archiveHash": "6e0a7f717f755e363347692e8a9101985b6be4447a0a8d464194aa8b28d377c8",
       "runAt": "2026-01-03T14:13:23Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/20678303168/job/59368987826#step:4:1",
-      "revision": "ef865d4b4a0810e382b27e527830b3c7f60a284b"
+      "revision": "ef865d4b4a0810e382b27e527830b3c7f60a284b",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -868,7 +965,9 @@
       "archiveHash": "a3766c4aff79c46e6fe2cfd9247fb7fe7adeb1f7bf563c23d63d69d892cbbc07",
       "runAt": "2025-12-29T14:11:57Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/20574643805/job/59088957232#step:4:1",
-      "revision": "e0556e3c1f152afb8c69d282831351c866d80cab"
+      "revision": "e0556e3c1f152afb8c69d282831351c866d80cab",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -879,7 +978,9 @@
       "archiveHash": "f04e9472570066ddb4388204967bee82041e112bd33bf4fbcb8c16cddc7451fe",
       "runAt": "2025-12-24T14:04:15Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/20487745401/job/58873617212#step:4:1",
-      "revision": "06c155a71d20d61474909a83873185c18c964f1c"
+      "revision": "06c155a71d20d61474909a83873185c18c964f1c",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -890,7 +991,9 @@
       "archiveHash": "ed6eea60f1fb5773c4e82ce3dc04bbdd9c7931344cad23757929940dd1c01e7d",
       "runAt": "2025-12-23T14:17:47Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/20462821488/job/58799414740#step:4:1",
-      "revision": "06c155a71d20d61474909a83873185c18c964f1c"
+      "revision": "06c155a71d20d61474909a83873185c18c964f1c",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -901,7 +1004,9 @@
       "archiveHash": "a554efee06fa09acd7ab5f1e4d0291ee1ce1f1c9ecc82e0f56b04497b6ab8aa7",
       "runAt": "2025-12-21T14:05:40Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/20410928883/job/58647673604#step:4:1",
-      "revision": "c5becb2add68302e925cf8e51bb4ce18ad081a17"
+      "revision": "c5becb2add68302e925cf8e51bb4ce18ad081a17",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -912,7 +1017,9 @@
       "archiveHash": "5b83fd057e5950503a0b2c007cb2de054de0041287faf2f616f9a80e451f8aed",
       "runAt": "2025-12-20T14:08:24Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/20395441230/job/58610306939#step:4:1",
-      "revision": "c5becb2add68302e925cf8e51bb4ce18ad081a17"
+      "revision": "c5becb2add68302e925cf8e51bb4ce18ad081a17",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -923,7 +1030,9 @@
       "archiveHash": "fc454ded80f464eeceb37a1aa9bae2f4447ba9bfb44c45dc54e61fa6b3d808db",
       "runAt": "2025-12-19T14:15:42Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/20372275520/job/58541698201#step:4:1",
-      "revision": "14b2204313206a6e7d1050e90026500642c6a6c5"
+      "revision": "14b2204313206a6e7d1050e90026500642c6a6c5",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -934,7 +1043,9 @@
       "archiveHash": null,
       "runAt": "2025-12-14T14:08:58Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/20209094020/job/58012230024#step:4:1",
-      "revision": "d09ce17eeba14ec2a7dbef5ffefb361a6abf9773"
+      "revision": "d09ce17eeba14ec2a7dbef5ffefb361a6abf9773",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -945,7 +1056,9 @@
       "archiveHash": null,
       "runAt": "2025-12-11T14:12:48Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/20135750145/job/57788668240#step:4:1",
-      "revision": "d09ce17eeba14ec2a7dbef5ffefb361a6abf9773"
+      "revision": "d09ce17eeba14ec2a7dbef5ffefb361a6abf9773",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -956,7 +1069,9 @@
       "archiveHash": "8717735dd481a0b84432ee9d6bb70400a19f9f3e6582b48e863c1edbdb8cb244",
       "runAt": "2025-11-30T14:23:49Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/19799997256/job/56725914673#step:4:1",
-      "revision": "aa93e8add612fc9b1ea4e08fea685d4869777149"
+      "revision": "aa93e8add612fc9b1ea4e08fea685d4869777149",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -967,7 +1082,9 @@
       "archiveHash": "201b61e30b39b8fa913ea6515999edd88d9354075cfd3d841cae832d0a3ee5fd",
       "runAt": "2025-11-29T14:25:10Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/19784889283/job/56690029479#step:4:1",
-      "revision": "6928b97af35e23fa373390e4236f6deae49b1781"
+      "revision": "6928b97af35e23fa373390e4236f6deae49b1781",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -978,7 +1095,9 @@
       "archiveHash": "282a253335ff3a7d6af34c92db4881fb80d7601b9bc068150d035bc612def665",
       "runAt": "2025-11-27T14:14:53Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/19738812174/job/56557398727#step:4:1",
-      "revision": "b2a413da181136aab9d9c5b6a127bee7f1a24fb2"
+      "revision": "b2a413da181136aab9d9c5b6a127bee7f1a24fb2",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -989,7 +1108,9 @@
       "archiveHash": null,
       "runAt": "2025-11-23T14:13:29Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/19612295281/job/56159937595#step:4:1",
-      "revision": "cc61b5f4a8fc5e745032229ac3fd2af8ee28eb9a"
+      "revision": "cc61b5f4a8fc5e745032229ac3fd2af8ee28eb9a",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -1000,7 +1121,9 @@
       "archiveHash": null,
       "runAt": "2025-11-22T14:16:18Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/19596574036/job/56122019045#step:4:1",
-      "revision": "cc61b5f4a8fc5e745032229ac3fd2af8ee28eb9a"
+      "revision": "cc61b5f4a8fc5e745032229ac3fd2af8ee28eb9a",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1011,7 +1134,9 @@
       "archiveHash": "a0536208eb0daf0bd5912519b3cc3b6444a832d7a9f0b2aeed05a269cad41195",
       "runAt": "2025-11-17T14:13:28Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/19432233254/job/55593979866#step:4:1",
-      "revision": "36f8463c4c4c3be84a78ca074b62f048f008058d"
+      "revision": "36f8463c4c4c3be84a78ca074b62f048f008058d",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1022,7 +1147,9 @@
       "archiveHash": "c7b02b52c85c9bf2ebf46dd20533dc5f246c7f37f531467bfc335feb09a2d249",
       "runAt": "2025-11-16T14:10:31Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/19406760356/job/55522590108#step:4:1",
-      "revision": "03766407f3121cdd501b580ac76ccd3dadaf583e"
+      "revision": "03766407f3121cdd501b580ac76ccd3dadaf583e",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1033,7 +1160,9 @@
       "archiveHash": "da9403ad83acdd3bf47497e325ca34413493584080b230cedfd9b13e6ee89b72",
       "runAt": "2025-11-13T14:15:19Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/19334165405/job/55304723460#step:4:1",
-      "revision": "383c6ac924d11d15749cb8feda37b4b9286b68da"
+      "revision": "383c6ac924d11d15749cb8feda37b4b9286b68da",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1044,7 +1173,9 @@
       "archiveHash": "a8de9be6ae0d95fe4552cf2276a2c659290a7c99e4ce58a76ad510f654c04120",
       "runAt": "2025-11-12T14:19:59Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/19300035548/job/55191907999#step:4:1",
-      "revision": "3c87f7da5d119cd1d432c0b3232ddff8baaf3545"
+      "revision": "3c87f7da5d119cd1d432c0b3232ddff8baaf3545",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1055,7 +1186,9 @@
       "archiveHash": "63cc01de5decf50c6a6dd5c997603d5a78dab4b87746857a97f1d5931fa5ba94",
       "runAt": "2025-11-11T14:14:51Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/19268107356/job/55089063694#step:4:1",
-      "revision": "3c87f7da5d119cd1d432c0b3232ddff8baaf3545"
+      "revision": "3c87f7da5d119cd1d432c0b3232ddff8baaf3545",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1066,7 +1199,9 @@
       "archiveHash": "cdf8ce6ea94be40da96ee9237d4ef877726428006230af570b87a87c6a738e75",
       "runAt": "2025-11-09T14:10:38Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/19209561968/job/54909804941#step:4:1",
-      "revision": "74902187fded0a66170c9d764f40099b13ef830f"
+      "revision": "74902187fded0a66170c9d764f40099b13ef830f",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1077,7 +1212,9 @@
       "archiveHash": "38caa450c9dafe0befac2b92f2f25a5dd88603537a2eb92d12e8ea8fc0be4bcf",
       "runAt": "2025-11-04T14:17:21Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/19071288864/job/54474624022#step:4:1",
-      "revision": "74902187fded0a66170c9d764f40099b13ef830f"
+      "revision": "74902187fded0a66170c9d764f40099b13ef830f",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1088,7 +1225,9 @@
       "archiveHash": "658c4dec34f01a177aa08da195239c4483a10a6ab2991b760f303459d1daebc1",
       "runAt": "2025-10-26T14:14:32Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/18818995536/job/53691588930#step:4:1",
-      "revision": "4abdb60f5adb89f5db46213aaeb96eaff9038298"
+      "revision": "4abdb60f5adb89f5db46213aaeb96eaff9038298",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1099,7 +1238,9 @@
       "archiveHash": "f5bb0af104bd7a596b4d4eb2aacac62da16ec2af4dc6c070bc858e294875852d",
       "runAt": "2025-10-25T14:17:38Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/18804077626/job/53655595619#step:4:1",
-      "revision": "4abdb60f5adb89f5db46213aaeb96eaff9038298"
+      "revision": "4abdb60f5adb89f5db46213aaeb96eaff9038298",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -1110,7 +1251,9 @@
       "archiveHash": null,
       "runAt": "2025-10-23T14:12:38Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/18751022339/job/53490597324#step:4:1",
-      "revision": "e84e00ee863b6e3407d7ac1288178009f42200ff"
+      "revision": "e84e00ee863b6e3407d7ac1288178009f42200ff",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1121,7 +1264,9 @@
       "archiveHash": "700b88cb720cd7a7705e9ad7bf983ac18a191b1d9d6710cdf1a481118016d146",
       "runAt": "2025-10-19T14:11:25Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/18631476838/job/53116829067#step:4:1",
-      "revision": "e84e00ee863b6e3407d7ac1288178009f42200ff"
+      "revision": "e84e00ee863b6e3407d7ac1288178009f42200ff",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1132,7 +1277,9 @@
       "archiveHash": "c240697dcf83ec4e79025f64233ef39da4faf8bd59303e6071f5c722c6e6dcd6",
       "runAt": "2025-10-18T14:14:39Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/18616607667/job/53082023086#step:4:1",
-      "revision": "6a5d0fcd2a2b70be62a92b9c813159b1dbf185b3"
+      "revision": "6a5d0fcd2a2b70be62a92b9c813159b1dbf185b3",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1143,7 +1290,9 @@
       "archiveHash": "a5e06e4c940c7d168e8e1ccbd5b3c3b9a8e067a8d2cbf4f00264ece040bb4673",
       "runAt": "2025-10-12T14:12:24Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/18444970833/job/52550421651#step:4:1",
-      "revision": "5730eab10b7b79bf90c9520e0009cf27dde9f7f6"
+      "revision": "5730eab10b7b79bf90c9520e0009cf27dde9f7f6",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1154,7 +1303,9 @@
       "archiveHash": "c1faaf17d2f54a92cfb6dc005ce6bc15ccd2c8a60a150e1d42ec26986440ec47",
       "runAt": "2025-10-11T14:11:00Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/18430389477/job/52516987133#step:4:1",
-      "revision": "5730eab10b7b79bf90c9520e0009cf27dde9f7f6"
+      "revision": "5730eab10b7b79bf90c9520e0009cf27dde9f7f6",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1165,7 +1316,9 @@
       "archiveHash": "a80263b42c04910f49af147a3aab2125b291a249913de6a803451575fc248d33",
       "runAt": "2025-10-05T14:10:06Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/18259777216/job/51986156760#step:4:1",
-      "revision": "4aef67a4cf57fad60b8a40b7c03a922843ef3971"
+      "revision": "4aef67a4cf57fad60b8a40b7c03a922843ef3971",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1176,7 +1329,9 @@
       "archiveHash": "7ef2ac0d3aa7784118421824842261b4b475867745922c723fec27f3c65837f6",
       "runAt": "2025-10-04T14:07:10Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/18245303313/job/51952494461#step:4:1",
-      "revision": "4aef67a4cf57fad60b8a40b7c03a922843ef3971"
+      "revision": "4aef67a4cf57fad60b8a40b7c03a922843ef3971",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1187,7 +1342,9 @@
       "archiveHash": "decc07b0e625edc91b629affe94aee6dac13a8bf84cd6355e9cee7eb9b0ea31a",
       "runAt": "2025-09-28T14:08:51Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/18075329121/job/51430996073#step:4:1",
-      "revision": "f6d424d154b84e11476c73847faf4c0cfaddaba5"
+      "revision": "f6d424d154b84e11476c73847faf4c0cfaddaba5",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1198,7 +1355,9 @@
       "archiveHash": "7e89d1e82da7824ec0d84363f01c5413c6b4abca9bcd5676eb315a9b85b7304b",
       "runAt": "2025-09-27T14:12:57Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/18060768999/job/51396739397#step:4:1",
-      "revision": "f6d424d154b84e11476c73847faf4c0cfaddaba5"
+      "revision": "f6d424d154b84e11476c73847faf4c0cfaddaba5",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1209,7 +1368,9 @@
       "archiveHash": "23e03cf62e17855b36a72869658540e0d6a383e3681ba4a0bb7174f214cf7b43",
       "runAt": "2025-09-26T14:18:39Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/18039997105/job/51336305664#step:4:1",
-      "revision": "179f92a35a2201cf9c885f040a873c8e49918814"
+      "revision": "179f92a35a2201cf9c885f040a873c8e49918814",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1220,7 +1381,9 @@
       "archiveHash": "0cc0e54066c8055d02d6763c6848be28d62c0c84b2abd2b3e07011c6ee3460cf",
       "runAt": "2025-09-20T14:11:51Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/17880789725/job/50848208665#step:4:1",
-      "revision": "179f92a35a2201cf9c885f040a873c8e49918814"
+      "revision": "179f92a35a2201cf9c885f040a873c8e49918814",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -1231,7 +1394,9 @@
       "archiveHash": null,
       "runAt": "2025-09-16T14:15:06Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/17768463549/job/50498041592#step:4:1",
-      "revision": "4edcbb802d89964f4f5cb643824367ffbf04ca95"
+      "revision": "4edcbb802d89964f4f5cb643824367ffbf04ca95",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1242,7 +1407,9 @@
       "archiveHash": "19f03a66b9740932973241c90a1840770f7af69f19143098514da412d2d20320",
       "runAt": "2025-09-14T14:09:22Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/17712211368/job/50332439196#step:4:1",
-      "revision": "f677dfa40af97ad85d742923af6c78c3e9b63093"
+      "revision": "f677dfa40af97ad85d742923af6c78c3e9b63093",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -1253,7 +1420,9 @@
       "archiveHash": null,
       "runAt": "2025-09-13T14:11:14Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/17697579043/job/50299003510#step:4:1",
-      "revision": "f677dfa40af97ad85d742923af6c78c3e9b63093"
+      "revision": "f677dfa40af97ad85d742923af6c78c3e9b63093",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1264,7 +1433,9 @@
       "archiveHash": "dc5d8ee6571e0cc96ce310862e725ee3748d0a7addf59b41ea509c809e1391cb",
       "runAt": "2025-09-07T14:12:36Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/17529526437/job/49784618979#step:4:1",
-      "revision": "8e277467420038d17fd531837e0f45fd2091af07"
+      "revision": "8e277467420038d17fd531837e0f45fd2091af07",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -1275,7 +1446,9 @@
       "archiveHash": null,
       "runAt": "2025-09-06T14:09:53Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/17515431784/job/49752374243#step:4:1",
-      "revision": "8e277467420038d17fd531837e0f45fd2091af07"
+      "revision": "8e277467420038d17fd531837e0f45fd2091af07",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -1286,7 +1459,9 @@
       "archiveHash": null,
       "runAt": "2025-08-31T14:09:31Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/17358144748/job/49274248502#step:4:1",
-      "revision": "fdaaf2b4542da36a8a806c0de6f1a2b6e537ed60"
+      "revision": "fdaaf2b4542da36a8a806c0de6f1a2b6e537ed60",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1297,7 +1472,9 @@
       "archiveHash": "4f1fddee0f125e99e40a79f31b53f731e72d8255f86883cc9a0987e813f24adf",
       "runAt": "2025-08-30T14:11:39Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/17344678837/job/49243130804#step:4:1",
-      "revision": "fdaaf2b4542da36a8a806c0de6f1a2b6e537ed60"
+      "revision": "fdaaf2b4542da36a8a806c0de6f1a2b6e537ed60",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -1308,7 +1485,9 @@
       "archiveHash": null,
       "runAt": "2025-08-14T14:09:14Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/16967408778/job/48095064609#step:4:1",
-      "revision": "c0f0cc46293f4e1f769acc0f4d4f9991a3eb1cfb"
+      "revision": "c0f0cc46293f4e1f769acc0f4d4f9991a3eb1cfb",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1319,7 +1498,9 @@
       "archiveHash": "34d2f84e6d248849e4d8043a3e0a03c4fafdf8206ddc009958892d8cfd91c1dd",
       "runAt": "2025-08-13T14:09:22Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/16939578793/job/48004899553#step:4:1",
-      "revision": "b21d41cd9b5b84dcf8288501bf97aae5aef3f10c"
+      "revision": "b21d41cd9b5b84dcf8288501bf97aae5aef3f10c",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -1330,7 +1511,9 @@
       "archiveHash": null,
       "runAt": "2025-08-10T14:07:44Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/16862373719/job/47764506007#step:4:1",
-      "revision": "b21d41cd9b5b84dcf8288501bf97aae5aef3f10c"
+      "revision": "b21d41cd9b5b84dcf8288501bf97aae5aef3f10c",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -1341,7 +1524,9 @@
       "archiveHash": null,
       "runAt": "2025-08-09T14:13:20Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/16850188114/job/47735258304#step:4:1",
-      "revision": "b21d41cd9b5b84dcf8288501bf97aae5aef3f10c"
+      "revision": "b21d41cd9b5b84dcf8288501bf97aae5aef3f10c",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1352,7 +1537,9 @@
       "archiveHash": "523af98019b0fcd1aea218d5ff6625c9b5379f82b68dfe0ded74881cac1d25c1",
       "runAt": "2025-07-14T14:13:13Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/16268986624/job/45931550654#step:4:1",
-      "revision": "0beb86de0b9fc057ce69cfae5e93540111da31b9"
+      "revision": "0beb86de0b9fc057ce69cfae5e93540111da31b9",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1363,7 +1550,9 @@
       "archiveHash": "ae7e54edb2a2d167b52a2281fac34898a3e05bed04d38ea34b6deba9f4ef80f3",
       "runAt": "2025-07-12T14:12:29Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/16238763073/job/45852374390#step:4:1",
-      "revision": "0beb86de0b9fc057ce69cfae5e93540111da31b9"
+      "revision": "0beb86de0b9fc057ce69cfae5e93540111da31b9",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1374,7 +1563,9 @@
       "archiveHash": "4fb843284a8699f3aed9ba3b2231b469a38f19653add4ba43b98b20f9f7222e9",
       "runAt": "2025-07-11T14:11:06Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/16221917558/job/45804422290#step:4:1",
-      "revision": "984883a9bc40e7cbfb7913fb5b778658627be673"
+      "revision": "984883a9bc40e7cbfb7913fb5b778658627be673",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1385,7 +1576,9 @@
       "archiveHash": "d5d34fd4f053fa3d3a29bcd5ab5456e4a5575e1dbdf1744bb6a01119a8a4de4b",
       "runAt": "2025-07-08T14:10:33Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/16145525043/job/45563346513#step:4:1",
-      "revision": "984883a9bc40e7cbfb7913fb5b778658627be673"
+      "revision": "984883a9bc40e7cbfb7913fb5b778658627be673",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1396,7 +1589,9 @@
       "archiveHash": "846e7c037ed396cd3f9132ea2e949002149af66295eff617537d204e0e0eb309",
       "runAt": "2025-07-05T14:09:45Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/16088861509/job/45403343177#step:4:1",
-      "revision": "fa666afd831468cab816e20774c2942d9e0ac8cd"
+      "revision": "fa666afd831468cab816e20774c2942d9e0ac8cd",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1407,7 +1602,9 @@
       "archiveHash": "c84e54bc1e51b137c22de39b35cba2b6bb37977835b1d3f07c8fc3b25d0b25ae",
       "runAt": "2025-07-04T14:09:01Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/16075482095/job/45369677786#step:4:1",
-      "revision": "fa666afd831468cab816e20774c2942d9e0ac8cd"
+      "revision": "fa666afd831468cab816e20774c2942d9e0ac8cd",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1418,7 +1615,9 @@
       "archiveHash": "e58d72e9e4275b5241b8df49303103a2de6258e42aaf1f501cafc2203d0ccf2c",
       "runAt": "2025-07-02T14:11:19Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/16027255991/job/45218403254#step:4:1",
-      "revision": "fe554a0df5b9bc6b2ae27dce7b6419d328639b59"
+      "revision": "fe554a0df5b9bc6b2ae27dce7b6419d328639b59",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1429,7 +1628,9 @@
       "archiveHash": "5b9232090af00d2efbef0c208974009d9766f59bd255005da9c50369f373c4ee",
       "runAt": "2025-06-29T14:10:01Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/15955993748/job/45002383185#step:4:1",
-      "revision": "a51b1f049790ae4322c29fad827d20b8bfbfe023"
+      "revision": "a51b1f049790ae4322c29fad827d20b8bfbfe023",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1440,7 +1641,9 @@
       "archiveHash": "593ba7f481c739d63933d115b31c58da961b64479e1978a2d3e1cc6f82a90627",
       "runAt": "2025-06-28T14:12:36Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/15944905406/job/44977754346#step:4:1",
-      "revision": "a51b1f049790ae4322c29fad827d20b8bfbfe023"
+      "revision": "a51b1f049790ae4322c29fad827d20b8bfbfe023",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1451,7 +1654,9 @@
       "archiveHash": "89fc1813245facbefda8500809d9ba142c7c05df42355462d08c7401e1bf9ea0",
       "runAt": "2025-06-23T14:08:43Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/15826385555/job/44607678315#step:4:1",
-      "revision": "0327e88d8d84363f3fe471eb682c4a4f64488733"
+      "revision": "0327e88d8d84363f3fe471eb682c4a4f64488733",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1462,7 +1667,9 @@
       "archiveHash": "cd5085457f10ee4a094f9d05d66b318eda2641033abe96a668ebd2b21d7a195d",
       "runAt": "2025-06-21T14:12:30Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/15796452405/job/44529129216#step:4:1",
-      "revision": "0327e88d8d84363f3fe471eb682c4a4f64488733"
+      "revision": "0327e88d8d84363f3fe471eb682c4a4f64488733",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1473,7 +1680,9 @@
       "archiveHash": "5a25b57ca0cafcd8d1ea7a71df4f8149ece9ad2ca9170db147f5e821e9b223b5",
       "runAt": "2025-06-18T14:10:42Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/15734997107/job/44345343845#step:4:1",
-      "revision": "0dbb2bb63c66b3f45a1a84e5296e56f46e4c1ecb"
+      "revision": "0dbb2bb63c66b3f45a1a84e5296e56f46e4c1ecb",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1484,7 +1693,9 @@
       "archiveHash": "a6197db97eada868273cf88601e09620894f1331e48abe4ce1ee441e34eff935",
       "runAt": "2025-06-17T14:13:58Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/15709493990/job/44263651223#step:4:1",
-      "revision": "34cb497affb3355f8db9bb06ae271cb4b5f10c3b"
+      "revision": "34cb497affb3355f8db9bb06ae271cb4b5f10c3b",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1495,7 +1706,9 @@
       "archiveHash": "e35120abd7aa2d1144497cb894bf43401e6f94ff9767e5162af756af8819cdc9",
       "runAt": "2025-06-16T14:17:22Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/15682966280/job/44178927863#step:4:1",
-      "revision": "34cb497affb3355f8db9bb06ae271cb4b5f10c3b"
+      "revision": "34cb497affb3355f8db9bb06ae271cb4b5f10c3b",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1506,7 +1719,9 @@
       "archiveHash": "25dc20061977c462c1c164cb0bf4cde1c8978679a4228b06ab8dac716dfde0fc",
       "runAt": "2025-06-09T14:11:02Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/15536395835/job/43736666286#step:4:1",
-      "revision": "05b30b586026461e1d87c57b924e37a632fa4ba9"
+      "revision": "05b30b586026461e1d87c57b924e37a632fa4ba9",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1517,7 +1732,9 @@
       "archiveHash": "945a29829eb1d290a41b32cf037b39a8f4103207353e7f1749152422c7ec97a1",
       "runAt": "2025-06-07T14:10:27Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/15508553665/job/43666510313#step:4:1",
-      "revision": "05b30b586026461e1d87c57b924e37a632fa4ba9"
+      "revision": "05b30b586026461e1d87c57b924e37a632fa4ba9",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1528,7 +1745,9 @@
       "archiveHash": "e1432150952ffa52e41d7a49a4a03f3eea6d6eccfe96a4324fd80ac598c16793",
       "runAt": "2025-06-06T14:17:31Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/15492360492/job/43620937994#step:4:1",
-      "revision": "e7bad5ce67e09a4ff62321825fab45f5a0e65dd3"
+      "revision": "e7bad5ce67e09a4ff62321825fab45f5a0e65dd3",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -1539,7 +1758,9 @@
       "archiveHash": null,
       "runAt": "2025-06-03T14:14:10Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/15419527448/job/43390755650#step:4:1",
-      "revision": "3962bec393b232c315dceb0b0f9400e36ce5b29d"
+      "revision": "3962bec393b232c315dceb0b0f9400e36ce5b29d",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1550,7 +1771,9 @@
       "archiveHash": "a553da8c203a3787412d559ed38aaa8eb1d46fc510ab3b2783f2e0a06e396cb0",
       "runAt": "2025-06-02T14:10:20Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/15394285660/job/43311278644#step:4:1",
-      "revision": "aca25d97bf2e7ab4793614b967b715af01ce3e8b"
+      "revision": "aca25d97bf2e7ab4793614b967b715af01ce3e8b",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -1561,7 +1784,9 @@
       "archiveHash": null,
       "runAt": "2025-05-31T14:10:38Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/15364391185/job/43235498663#step:4:1",
-      "revision": "aca25d97bf2e7ab4793614b967b715af01ce3e8b"
+      "revision": "aca25d97bf2e7ab4793614b967b715af01ce3e8b",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1572,7 +1797,9 @@
       "archiveHash": "7ea6c7616b6e80fa3da9bc9f34f6a76256d531abc2ab1c782727b34ba07a5c9e",
       "runAt": "2025-05-19T14:10:30Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/15115047030/job/42483820090#step:4:1",
-      "revision": "6008b753ab3ce426519930475892fcee89eb3d07"
+      "revision": "6008b753ab3ce426519930475892fcee89eb3d07",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1583,7 +1810,9 @@
       "archiveHash": "f14a0d9cf11410ef9024c661aadcea5b6fe303a452a6859c140ea5b062acd2dd",
       "runAt": "2025-05-17T14:10:07Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/15085936074/job/42408523134#step:4:1",
-      "revision": "6008b753ab3ce426519930475892fcee89eb3d07"
+      "revision": "6008b753ab3ce426519930475892fcee89eb3d07",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1594,7 +1823,9 @@
       "archiveHash": "5761641766ec3dce21a06b178db500afe52fb9174028dc824ba9a6a348dc3820",
       "runAt": "2025-05-14T14:12:01Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/15022748382/job/42216111066#step:4:1",
-      "revision": "2919780a12431745b7b6e9e02080239a76d4a412"
+      "revision": "2919780a12431745b7b6e9e02080239a76d4a412",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1605,7 +1836,9 @@
       "archiveHash": "23234ea7a5e0c729c76f62838650c439a3f83c12cc0cc4e6700eb6cdb7067565",
       "runAt": "2025-05-11T14:08:40Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/14956543181/job/42013058246#step:4:1",
-      "revision": "ac5c80e41794bc39a5bbc56742f8c4cf6ef1f7cf"
+      "revision": "ac5c80e41794bc39a5bbc56742f8c4cf6ef1f7cf",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1616,7 +1849,9 @@
       "archiveHash": "47868df17270f48f99e4726918df94423ee07f5c5cd7806e133e9450b63056cb",
       "runAt": "2025-05-10T14:09:44Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/14946053645/job/41989571923#step:4:1",
-      "revision": "ac5c80e41794bc39a5bbc56742f8c4cf6ef1f7cf"
+      "revision": "ac5c80e41794bc39a5bbc56742f8c4cf6ef1f7cf",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1627,7 +1862,9 @@
       "archiveHash": "d456a2d7b932814f6cc4a4aaee94c1c43ef509943e5add30b91d146a0f5e86c7",
       "runAt": "2025-05-05T14:10:35Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/14838290246/job/41654960713#step:4:1",
-      "revision": "9d6d854db83922ae4644949fd7f3109298a1d03a"
+      "revision": "9d6d854db83922ae4644949fd7f3109298a1d03a",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -1638,7 +1875,9 @@
       "archiveHash": null,
       "runAt": "2025-05-04T14:08:37Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/14821959421/job/41610221793#step:4:1",
-      "revision": "546e139ca8e72be6ec6a69a2a86778bdd6c40d42"
+      "revision": "546e139ca8e72be6ec6a69a2a86778bdd6c40d42",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1649,7 +1888,9 @@
       "archiveHash": "1f3f21b1a2961e081f21391a1e487b43a663f77599d0021d84502113f890a025",
       "runAt": "2025-05-03T14:09:48Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/14811569540/job/41586929191#step:4:1",
-      "revision": "546e139ca8e72be6ec6a69a2a86778bdd6c40d42"
+      "revision": "546e139ca8e72be6ec6a69a2a86778bdd6c40d42",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -1660,7 +1901,9 @@
       "archiveHash": null,
       "runAt": "2025-05-01T14:08:27Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/14776693948/job/41486644253#step:4:1",
-      "revision": "7e04327244847aceb79d4134aac818e4cc3261f1"
+      "revision": "7e04327244847aceb79d4134aac818e4cc3261f1",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1671,7 +1914,9 @@
       "archiveHash": "0a0d848a74784ed338f342df7adb4c75b3c31b23800a332a41a7bbc29eba84dd",
       "runAt": "2025-04-30T14:10:26Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/14756450849/job/41426128707#step:4:1",
-      "revision": "7e04327244847aceb79d4134aac818e4cc3261f1"
+      "revision": "7e04327244847aceb79d4134aac818e4cc3261f1",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -1682,7 +1927,9 @@
       "archiveHash": null,
       "runAt": "2025-04-29T14:12:00Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/14733275793/job/41353140713#step:4:1",
-      "revision": "7e04327244847aceb79d4134aac818e4cc3261f1"
+      "revision": "7e04327244847aceb79d4134aac818e4cc3261f1",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1693,7 +1940,9 @@
       "archiveHash": "da34e236a7fa56232e2148d1b26801ce1683c4872ee140e008a55210322a333d",
       "runAt": "2025-04-25T14:10:06Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/14666412442/job/41162497645#step:4:1",
-      "revision": "a440660457b475183acf0d12503071e065e971c0"
+      "revision": "a440660457b475183acf0d12503071e065e971c0",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1704,7 +1953,9 @@
       "archiveHash": "7f3a75fc0a5a350d0e6502f9b196ef8c1d48eb35ee6fd5c59164b47f2d25e285",
       "runAt": "2025-04-22T14:11:21Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/14596795580/job/40945032894#step:4:1",
-      "revision": "a440660457b475183acf0d12503071e065e971c0"
+      "revision": "a440660457b475183acf0d12503071e065e971c0",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1715,7 +1966,9 @@
       "archiveHash": "aa4aeb264bb4c77183c660d7a17e10c3d604d2a0b7a011edac315d37f91d1ef1",
       "runAt": "2025-04-20T14:12:13Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/14560211021/job/40842580982#step:4:1",
-      "revision": "a440660457b475183acf0d12503071e065e971c0"
+      "revision": "a440660457b475183acf0d12503071e065e971c0",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1726,7 +1979,9 @@
       "archiveHash": "5d85b5b1f69437fa6b2f5667442352fef3d33ec42b82c18cf82400b6249696c0",
       "runAt": "2025-03-16T14:09:00Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/13884145394/job/38846644664#step:4:1",
-      "revision": "8229211b7318989289a568d2711990f1edf15740"
+      "revision": "8229211b7318989289a568d2711990f1edf15740",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -1737,7 +1992,9 @@
       "archiveHash": null,
       "runAt": "2025-03-15T14:11:27Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/13873575434/job/38823206362#step:4:1",
-      "revision": "5fe87d6a740107740edc94b4da34271320d738ea"
+      "revision": "5fe87d6a740107740edc94b4da34271320d738ea",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1748,7 +2005,9 @@
       "archiveHash": "7e35a786245a4b5c0846072b0774dcf0722858cd698dc76d5ade43b49427e3ff",
       "runAt": "2025-03-14T14:11:04Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/13858265975/job/38780285808#step:4:1",
-      "revision": "5fe87d6a740107740edc94b4da34271320d738ea"
+      "revision": "5fe87d6a740107740edc94b4da34271320d738ea",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1759,7 +2018,9 @@
       "archiveHash": "4c86cb2f93ce2840fd926aaa1477cff25909f87d40d91df2296f603701f5f1c5",
       "runAt": "2025-03-12T14:12:14Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/13813302430/job/38640302342#step:4:1",
-      "revision": "adbe947106c22cb547d043c84efe81b2b7386fb4"
+      "revision": "adbe947106c22cb547d043c84efe81b2b7386fb4",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1770,7 +2031,9 @@
       "archiveHash": "d987be967620784ef6750e97fbdfef40a03e37383a86420e49722faf85188e9a",
       "runAt": "2025-03-08T14:10:32Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/13738337756/job/38424755928#step:4:1",
-      "revision": "adbe947106c22cb547d043c84efe81b2b7386fb4"
+      "revision": "adbe947106c22cb547d043c84efe81b2b7386fb4",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1781,7 +2044,9 @@
       "archiveHash": "ada51c4e5dcfa633e434465e6c8ce9f4bbbe89179de01045dcc1a89c0d735050",
       "runAt": "2025-03-05T14:11:14Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/13677775702/job/38242419228#step:4:1",
-      "revision": "b68e599b1a2709cc0581570e70484d4f05b6db7d"
+      "revision": "b68e599b1a2709cc0581570e70484d4f05b6db7d",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1792,7 +2057,9 @@
       "archiveHash": "3b25575612eeac1991149edf93f9dcec8c259fd31fff19cf7b5eeaa1c1512be3",
       "runAt": "2025-03-04T14:12:03Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/13655466879/job/38173714329#step:4:1",
-      "revision": "b68e599b1a2709cc0581570e70484d4f05b6db7d"
+      "revision": "b68e599b1a2709cc0581570e70484d4f05b6db7d",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1803,7 +2070,9 @@
       "archiveHash": "cda507470ca15e312ba8a4e1a29fa12f0e6bfe41d935ae146f7b53dc3eba7d33",
       "runAt": "2025-03-03T14:11:15Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/13632688174/job/38104099479#step:4:1",
-      "revision": "4e9b7a7b3b20f12ff73df05d080886eb8ba5bf19"
+      "revision": "4e9b7a7b3b20f12ff73df05d080886eb8ba5bf19",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1814,7 +2083,9 @@
       "archiveHash": "f35dd49d5d6024727d123dba4bc633668d4162846df0cb9a9c75c7f176dc4075",
       "runAt": "2025-03-01T14:10:33Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/13605540918/job/38036658648#step:4:1",
-      "revision": "176ec1a314b2c0c794bbcf68b4bfe1b073459ca3"
+      "revision": "176ec1a314b2c0c794bbcf68b4bfe1b073459ca3",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1825,7 +2096,9 @@
       "archiveHash": "3b2d55ea6cad42b6703a7da252cf5c8a85d265544133e5658877abfceb06b699",
       "runAt": "2025-02-28T14:10:49Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/13589731953/job/37992887879#step:4:1",
-      "revision": "176ec1a314b2c0c794bbcf68b4bfe1b073459ca3"
+      "revision": "176ec1a314b2c0c794bbcf68b4bfe1b073459ca3",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1836,7 +2109,9 @@
       "archiveHash": "04cab31e4e1555fd2d60c1a7109b37f0b0e578fd9644477534666e04b1b07fba",
       "runAt": "2025-02-27T14:09:48Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/13568204221/job/37926442765#step:4:1",
-      "revision": "4ac756b3c8b946feac8b6cc9ac31a28bdbcee819"
+      "revision": "4ac756b3c8b946feac8b6cc9ac31a28bdbcee819",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1847,7 +2122,9 @@
       "archiveHash": "c5fd7157628169b2a0d2cb1c17fa8e4c1767a49ec530ae0ea01f626133d6e32d",
       "runAt": "2025-02-25T14:12:02Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/13523097020/job/37787060979#step:4:1",
-      "revision": "4ac756b3c8b946feac8b6cc9ac31a28bdbcee819"
+      "revision": "4ac756b3c8b946feac8b6cc9ac31a28bdbcee819",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1858,7 +2135,9 @@
       "archiveHash": "045d09f3bf94b764ec2bcb4d3634ecdd207844a08be051c6cbfeb00b67deadc4",
       "runAt": "2025-02-23T14:08:30Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/13483750309/job/37672315137#step:4:1",
-      "revision": "31370e744f1e22f3eed9114d6b565810acf975b0"
+      "revision": "31370e744f1e22f3eed9114d6b565810acf975b0",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1869,7 +2148,9 @@
       "archiveHash": "71380f84937497f96f65b7b6e9e6851b0972d46285cac5149b57c28242afe17a",
       "runAt": "2025-02-22T14:10:26Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/13473603109/job/37650120206#step:4:1",
-      "revision": "31370e744f1e22f3eed9114d6b565810acf975b0"
+      "revision": "31370e744f1e22f3eed9114d6b565810acf975b0",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1880,7 +2161,9 @@
       "archiveHash": "887a03a313a71b2a838a1b5ed3a4298a6e4af70e2190140ced177ba7919f2db6",
       "runAt": "2025-02-19T14:12:51Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/13414420946/job/37472150345#step:4:1",
-      "revision": "28b599888ef6183839dfb9caee3829ae38ebf40e"
+      "revision": "28b599888ef6183839dfb9caee3829ae38ebf40e",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1891,7 +2174,9 @@
       "archiveHash": "0a6715ee44fcb33f0bbffc27cbe3fb4e82149397f5741fca83aa8b82b78777e5",
       "runAt": "2025-02-18T14:11:47Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/13392406793/job/37403274505#step:4:1",
-      "revision": "fd4ffd555078be9e6ba0aa51a4646284125c41a0"
+      "revision": "fd4ffd555078be9e6ba0aa51a4646284125c41a0",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1902,7 +2187,9 @@
       "archiveHash": "8262c91d5ff5509e7f5794b4ae3ee57d0e0fbfb8a89607256ab0cc7c29407c19",
       "runAt": "2025-02-17T14:12:15Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/13372026483/job/37342783552#step:4:1",
-      "revision": "fd4ffd555078be9e6ba0aa51a4646284125c41a0"
+      "revision": "fd4ffd555078be9e6ba0aa51a4646284125c41a0",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1913,7 +2200,9 @@
       "archiveHash": "4311c50b3180e50cf4865108b67a720d8cf4497cfbfd8dc85f48b24ebfcea2ae",
       "runAt": "2025-02-16T14:09:31Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/13355730922/job/37298288174#step:4:1",
-      "revision": "1d5b6ebe8b20b4c82df69e4b7f020af80d694b4a"
+      "revision": "1d5b6ebe8b20b4c82df69e4b7f020af80d694b4a",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -1924,7 +2213,9 @@
       "archiveHash": null,
       "runAt": "2025-02-15T14:10:33Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/13345729606/job/37276007989#step:4:1",
-      "revision": "1d5b6ebe8b20b4c82df69e4b7f020af80d694b4a"
+      "revision": "1d5b6ebe8b20b4c82df69e4b7f020af80d694b4a",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1935,7 +2226,9 @@
       "archiveHash": "aa5a731091cf0d5e75845313edf541f052373509759b528be19561bf08013a86",
       "runAt": "2025-02-14T14:11:11Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/13330774085/job/37234350180#step:4:1",
-      "revision": "c2bbb3b1a8dad642241923c41bdcced9ca4b1d91"
+      "revision": "c2bbb3b1a8dad642241923c41bdcced9ca4b1d91",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1946,7 +2239,9 @@
       "archiveHash": "0c6922e9eaad0d3a92acf14319ce2bf4cbd87baf6496ac3c105857c99ca53fa0",
       "runAt": "2025-02-13T14:09:44Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/13309439883/job/37168292005#step:4:1",
-      "revision": "7d7ef206104cdabb85d5935d228a77355740307e"
+      "revision": "7d7ef206104cdabb85d5935d228a77355740307e",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -1957,7 +2252,9 @@
       "archiveHash": null,
       "runAt": "2025-02-08T14:10:17Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/13216331473/job/36896083796#step:4:1",
-      "revision": "7d7ef206104cdabb85d5935d228a77355740307e"
+      "revision": "7d7ef206104cdabb85d5935d228a77355740307e",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1968,7 +2265,9 @@
       "archiveHash": "9830cd1ce21bea7f0503aad92d0e48fd7d6b080b2a61eee5eaeb2966e002d38c",
       "runAt": "2025-02-03T14:11:18Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/13115226750/job/36588054399#step:4:1",
-      "revision": "a973d90fcd55995c3931547d47913866f0f0cb1e"
+      "revision": "a973d90fcd55995c3931547d47913866f0f0cb1e",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1979,7 +2278,9 @@
       "archiveHash": "708f361288cf2332762321fae00c722879fd4c6c2d03a0afcf554f124229827f",
       "runAt": "2025-02-01T14:10:39Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/13089329110/job/36524232657#step:4:1",
-      "revision": "a973d90fcd55995c3931547d47913866f0f0cb1e"
+      "revision": "a973d90fcd55995c3931547d47913866f0f0cb1e",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -1990,7 +2291,9 @@
       "archiveHash": "242afad3d326ec797729cdc0225f67c8d3bb093c03fc8b10af3fb2190fe26f38",
       "runAt": "2025-01-27T14:11:02Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/12990720349/job/36226825246#step:4:1",
-      "revision": "e360a34f1ab32e1b8a65030948515b4d615cb758"
+      "revision": "e360a34f1ab32e1b8a65030948515b4d615cb758",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2001,7 +2304,9 @@
       "archiveHash": "11ed39e9b271dfeb9905acdc37d2b468e39801d32b96a1c5bdb607d2e93e8592",
       "runAt": "2025-01-25T14:10:11Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/12965600757/job/36165568811#step:4:1",
-      "revision": "e360a34f1ab32e1b8a65030948515b4d615cb758"
+      "revision": "e360a34f1ab32e1b8a65030948515b4d615cb758",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2012,7 +2317,9 @@
       "archiveHash": "1524e2cbe95f9c4c15c83f89628d5c5599ee7c0714a90376577bfc9377197da1",
       "runAt": "2025-01-23T14:09:27Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/12930848792/job/36063580032#step:4:1",
-      "revision": "958c78acee7d255336f032a11f2de1d121122450"
+      "revision": "958c78acee7d255336f032a11f2de1d121122450",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2023,7 +2330,9 @@
       "archiveHash": "8732b3e54d75bfbc8cccf1b577d11caf63a03162e101d8c8ca41750b06535118",
       "runAt": "2025-01-22T14:11:30Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/12909882023/job/35998885219#step:4:1",
-      "revision": "937ab3aa3bd9956013acfab861a9803f0e846969"
+      "revision": "937ab3aa3bd9956013acfab861a9803f0e846969",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2034,7 +2343,9 @@
       "archiveHash": "9e269a0b891832c1a138d634510c636a77aa8b0008a35b6e4dc167984aa33c68",
       "runAt": "2025-01-21T14:11:12Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/12888649800/job/35934270908#step:4:1",
-      "revision": "937ab3aa3bd9956013acfab861a9803f0e846969"
+      "revision": "937ab3aa3bd9956013acfab861a9803f0e846969",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2045,7 +2356,9 @@
       "archiveHash": "d4c99f01446faecadc82f33ba8307477489d71b28724be6c955c9b7b910383fb",
       "runAt": "2025-01-19T14:08:19Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/12854234622/job/35838417096#step:4:1",
-      "revision": "49161d1158434dd7c96b9d33f235039d587bd242"
+      "revision": "49161d1158434dd7c96b9d33f235039d587bd242",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2056,7 +2369,9 @@
       "archiveHash": "9497e1eb6dba81a7ffbb24584402e7becf8fad18303fb3006aecb73a16fc4d08",
       "runAt": "2025-01-18T14:10:19Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/12844663848/job/35817966638#step:4:1",
-      "revision": "49161d1158434dd7c96b9d33f235039d587bd242"
+      "revision": "49161d1158434dd7c96b9d33f235039d587bd242",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -2067,7 +2382,9 @@
       "archiveHash": null,
       "runAt": "2025-01-16T14:09:14Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/12810522544/job/35717999294#step:4:1",
-      "revision": "fbe1ae5ff99d5baf95edc3ebbbf94067a6c3f351"
+      "revision": "fbe1ae5ff99d5baf95edc3ebbbf94067a6c3f351",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2078,7 +2395,9 @@
       "archiveHash": "d10c6634008ef766d7df42844e89d9e27112144140c5cdfc7b970d72c0a271ab",
       "runAt": "2025-01-15T14:10:57Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/12789967057/job/35654891996#step:4:1",
-      "revision": "fbe1ae5ff99d5baf95edc3ebbbf94067a6c3f351"
+      "revision": "fbe1ae5ff99d5baf95edc3ebbbf94067a6c3f351",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -2089,7 +2408,9 @@
       "archiveHash": null,
       "runAt": "2025-01-12T14:10:24Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/12734190873/job/35491521406#step:4:1",
-      "revision": "fbe1ae5ff99d5baf95edc3ebbbf94067a6c3f351"
+      "revision": "fbe1ae5ff99d5baf95edc3ebbbf94067a6c3f351",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -2100,7 +2421,9 @@
       "archiveHash": null,
       "runAt": "2025-01-11T14:12:32Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/12724862398/job/35471543236#step:4:1",
-      "revision": "fbe1ae5ff99d5baf95edc3ebbbf94067a6c3f351"
+      "revision": "fbe1ae5ff99d5baf95edc3ebbbf94067a6c3f351",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2111,7 +2434,9 @@
       "archiveHash": "ed162fde175a9286f4ef020e691912e933133fd7a3e0ce6e807fd0a523c12a79",
       "runAt": "2024-12-31T14:10:58Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/12560464508/job/35017912644#step:4:1",
-      "revision": "fbe1ae5ff99d5baf95edc3ebbbf94067a6c3f351"
+      "revision": "fbe1ae5ff99d5baf95edc3ebbbf94067a6c3f351",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2122,7 +2447,9 @@
       "archiveHash": "bbc3039b9ec19d2eaf048f8a359da7e0f45b92fb9ac96ad34dd1d0debed7d75a",
       "runAt": "2024-12-29T14:08:48Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/12536042894/job/34958665505#step:4:1",
-      "revision": "c0d392275e9e6b0fdcdf36231cf233a21c169396"
+      "revision": "c0d392275e9e6b0fdcdf36231cf233a21c169396",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2133,7 +2460,9 @@
       "archiveHash": "e1ae0bb177ce939ad193408747871e2db0240b1f1b8eec0ed988cf78ca6c4267",
       "runAt": "2024-12-28T14:10:29Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/12527221748/job/34940631924#step:4:1",
-      "revision": "c0d392275e9e6b0fdcdf36231cf233a21c169396"
+      "revision": "c0d392275e9e6b0fdcdf36231cf233a21c169396",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2144,7 +2473,9 @@
       "archiveHash": "b175d238aede2572527ddebd0d9f6848457c405f31233030a5db99699b7a05b1",
       "runAt": "2024-12-23T14:10:26Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/12468023868/job/34798581644#step:4:1",
-      "revision": "60b904598534fcfceb277325a7ed2fe694bd5b65"
+      "revision": "60b904598534fcfceb277325a7ed2fe694bd5b65",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -2155,7 +2486,9 @@
       "archiveHash": null,
       "runAt": "2024-12-21T14:10:44Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/12445809704/job/34747604266#step:4:1",
-      "revision": "b3ebf4e5cc30b09ba993468cae0821dd8e17de55"
+      "revision": "b3ebf4e5cc30b09ba993468cae0821dd8e17de55",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2166,7 +2499,9 @@
       "archiveHash": "df54281885ef6c228bcf4a23a6d834c93c41cd1ee6d5484e9bb22300c9cef3c5",
       "runAt": "2024-12-20T14:09:54Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/12432767228/job/34713054042#step:4:1",
-      "revision": "b3ebf4e5cc30b09ba993468cae0821dd8e17de55"
+      "revision": "b3ebf4e5cc30b09ba993468cae0821dd8e17de55",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2177,7 +2512,9 @@
       "archiveHash": "b03cfb53937aa47b3cc3e7104df4e4b7e5c652db40e7207ddfd1369c0fa22b82",
       "runAt": "2024-12-12T14:10:09Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/12298007970/job/34320676590#step:4:1",
-      "revision": "8973978c7853ecf8bea2c330d061b8474320aa27"
+      "revision": "8973978c7853ecf8bea2c330d061b8474320aa27",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -2188,7 +2525,9 @@
       "archiveHash": null,
       "runAt": "2024-12-07T14:10:55Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/12213495973/job/34073225881#step:4:1",
-      "revision": "8973978c7853ecf8bea2c330d061b8474320aa27"
+      "revision": "8973978c7853ecf8bea2c330d061b8474320aa27",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2199,7 +2538,9 @@
       "archiveHash": "e8bfa8fe9a86526d97c9a7eaeee38cfc873046ce1ccf24096d8947ce339f06c1",
       "runAt": "2024-12-03T14:12:46Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/12141331731/job/33853452124#step:4:1",
-      "revision": "8f1fef9ff32109f91d95f4e9a08c5dabc8386b9c"
+      "revision": "8f1fef9ff32109f91d95f4e9a08c5dabc8386b9c",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2210,7 +2551,9 @@
       "archiveHash": "60591800ed64394b887391d8d4131747fa5e1b47c4a0d8e04c050e5c0985f06c",
       "runAt": "2024-12-01T14:09:04Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/12106128385/job/33751600254#step:4:1",
-      "revision": "c06388bf0efb58ac4e3436e64b983a5ee099f451"
+      "revision": "c06388bf0efb58ac4e3436e64b983a5ee099f451",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2221,7 +2564,9 @@
       "archiveHash": "dc490bb8e6ec2f76eb9bcd14aab6cde90b336feaa762b96e0d54cd17012d1620",
       "runAt": "2024-11-30T14:10:35Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/12096998650/job/33731955936#step:4:1",
-      "revision": "c06388bf0efb58ac4e3436e64b983a5ee099f451"
+      "revision": "c06388bf0efb58ac4e3436e64b983a5ee099f451",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2232,7 +2577,9 @@
       "archiveHash": "330a0c898016177e0412b460359f8f00ab6d96d1db5979f8c2e6b608aee19871",
       "runAt": "2024-11-29T14:10:39Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/12086102052/job/33704862072#step:4:1",
-      "revision": "c06388bf0efb58ac4e3436e64b983a5ee099f451"
+      "revision": "c06388bf0efb58ac4e3436e64b983a5ee099f451",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2243,7 +2590,9 @@
       "archiveHash": "69a03075bb7709dbc3f49ea067a26875d349381c2b7118502a00a0eaf3802197",
       "runAt": "2024-11-27T14:10:56Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/12051907274/job/33604220182#step:4:1",
-      "revision": "16b2e2221058a9812380e6313082e38a8be79bbb"
+      "revision": "16b2e2221058a9812380e6313082e38a8be79bbb",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2254,7 +2603,9 @@
       "archiveHash": "730adc11ca948542a7050289c425f8bc38021550e29fecc7948d02992de1f258",
       "runAt": "2024-11-26T14:11:49Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/12032294510/job/33544006207#step:4:1",
-      "revision": "16b2e2221058a9812380e6313082e38a8be79bbb"
+      "revision": "16b2e2221058a9812380e6313082e38a8be79bbb",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2265,7 +2616,9 @@
       "archiveHash": "9daf1ba7a676b5db9f580bb92b259eb0ecb520d37a1664e3d98534cb20d8a678",
       "runAt": "2024-11-25T14:10:48Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/12011697355/job/33481478067#step:4:1",
-      "revision": "438ada34847cbc76bee5b3cefb873165c29241a5"
+      "revision": "438ada34847cbc76bee5b3cefb873165c29241a5",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2276,7 +2629,9 @@
       "archiveHash": "e8ed7084bd8e609f2e8d42d4774eaa3f7c197826a4db255463ded39dfdf8d732",
       "runAt": "2024-11-23T14:11:38Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/11987776811/job/33422389924#step:4:1",
-      "revision": "438ada34847cbc76bee5b3cefb873165c29241a5"
+      "revision": "438ada34847cbc76bee5b3cefb873165c29241a5",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2287,7 +2642,9 @@
       "archiveHash": "1fcc1832e524791b6f2afda11ad4c87fa1f214a7e646563e266efd9c755f8d74",
       "runAt": "2024-11-22T14:11:45Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/11974071832/job/33384520597#step:4:1",
-      "revision": "8973e0dd2fda327e29c0c6f49b0a7173609a9577"
+      "revision": "8973e0dd2fda327e29c0c6f49b0a7173609a9577",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2298,7 +2655,9 @@
       "archiveHash": "d8876a78946c443194d68b37a79cfcebb5c427fe6d68b71e3f813e81d64da983",
       "runAt": "2024-11-20T14:12:36Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/11934972461/job/33265440512#step:4:1",
-      "revision": "034e702074dc01807c40c8f054022528d61a162c"
+      "revision": "034e702074dc01807c40c8f054022528d61a162c",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -2309,7 +2668,9 @@
       "archiveHash": null,
       "runAt": "2024-11-19T14:12:02Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/11914729492/job/33203561991#step:4:1",
-      "revision": "b68131b4eb9eaef9f320b5d1c0da88071f53f201"
+      "revision": "b68131b4eb9eaef9f320b5d1c0da88071f53f201",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2320,7 +2681,9 @@
       "archiveHash": "647e3e682111578d10d933afbf51e6c5deec7063ea036b572844ea5ffb6b8ae3",
       "runAt": "2024-11-18T14:10:49Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/11894081033/job/33140729439#step:4:1",
-      "revision": "c85937b6c18305508f9e78bb917f7e28dab2421f"
+      "revision": "c85937b6c18305508f9e78bb917f7e28dab2421f",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2331,7 +2694,9 @@
       "archiveHash": "0f93fb0a7f8b93e9a7582ec6a5ab7ddfd741b3be4c8122c0cc305de46700e6e9",
       "runAt": "2024-11-17T14:09:11Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/11879484911/job/33101518302#step:4:1",
-      "revision": "537c812d6ac58d6b86643793d678c8e8bcb8e807"
+      "revision": "537c812d6ac58d6b86643793d678c8e8bcb8e807",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2342,7 +2707,9 @@
       "archiveHash": "6757e849693902958dbd663df5435fc5f01600b7e9dce8491365b7d42998aaa3",
       "runAt": "2024-11-16T14:10:30Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/11870695161/job/33082448985#step:4:1",
-      "revision": "537c812d6ac58d6b86643793d678c8e8bcb8e807"
+      "revision": "537c812d6ac58d6b86643793d678c8e8bcb8e807",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2353,7 +2720,9 @@
       "archiveHash": "6f7990e37bc6a99a50fa44f0f98ac0228f0704297ca530352c4d94bc372a3aaf",
       "runAt": "2024-11-14T14:09:42Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/11838772554/job/32988844558#step:4:1",
-      "revision": "94205eb2d92b487de8ba98ba74209cde61c2300b"
+      "revision": "94205eb2d92b487de8ba98ba74209cde61c2300b",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2364,7 +2733,9 @@
       "archiveHash": "608c0dfb57d7b2067cb59028b41efb20bf05020a910b6a1206564ee2132dee1e",
       "runAt": "2024-11-13T14:11:16Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/11818870326/job/32927672548#step:4:1",
-      "revision": "59c9644490df77d84cab499449e15ef717278b35"
+      "revision": "59c9644490df77d84cab499449e15ef717278b35",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2375,7 +2746,9 @@
       "archiveHash": "838c5d0c22eb0329c1a12325c1d67d9f6298cfb1464c8e01313126218e5a4650",
       "runAt": "2024-11-11T14:11:10Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/11780049144/job/32809961682#step:4:1",
-      "revision": "5cb025c9d9dda2170793e46c7a4987f7bf309d98"
+      "revision": "5cb025c9d9dda2170793e46c7a4987f7bf309d98",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -2386,7 +2759,9 @@
       "archiveHash": null,
       "runAt": "2024-11-09T14:10:47Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/11756868930/job/32753535249#step:4:1",
-      "revision": "5cb025c9d9dda2170793e46c7a4987f7bf309d98"
+      "revision": "5cb025c9d9dda2170793e46c7a4987f7bf309d98",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -2397,7 +2772,9 @@
       "archiveHash": null,
       "runAt": "2024-11-05T14:11:01Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/11685798199/job/32540276941#step:4:1",
-      "revision": "43b30e86449484f8eeeb9f856045ad2b4cd3ca7c"
+      "revision": "43b30e86449484f8eeeb9f856045ad2b4cd3ca7c",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2408,7 +2785,9 @@
       "archiveHash": "f616cb6d869e586952932a3d039ee1fb5f141f7a19b5d53ebce2442e2e93aaef",
       "runAt": "2024-11-04T14:09:48Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/11665795175/job/32479480823#step:4:1",
-      "revision": "43b30e86449484f8eeeb9f856045ad2b4cd3ca7c"
+      "revision": "43b30e86449484f8eeeb9f856045ad2b4cd3ca7c",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2419,7 +2798,9 @@
       "archiveHash": "2557a8880b4ac0dfb133363e3cd574a2c1e5134891efe1b88b5690e948189c21",
       "runAt": "2024-10-31T14:09:16Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/11613407258/job/32339321285#step:4:1",
-      "revision": "43b30e86449484f8eeeb9f856045ad2b4cd3ca7c"
+      "revision": "43b30e86449484f8eeeb9f856045ad2b4cd3ca7c",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -2430,7 +2811,9 @@
       "archiveHash": null,
       "runAt": "2024-10-29T14:10:39Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/11575566951/job/32222686348#step:4:1",
-      "revision": "43b30e86449484f8eeeb9f856045ad2b4cd3ca7c"
+      "revision": "43b30e86449484f8eeeb9f856045ad2b4cd3ca7c",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -2441,7 +2824,9 @@
       "archiveHash": null,
       "runAt": "2024-10-27T14:08:51Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/11541119189/job/32122780662#step:4:1",
-      "revision": "33953c1ee121a1eae474bdaa4e651f31c026f2cf"
+      "revision": "33953c1ee121a1eae474bdaa4e651f31c026f2cf",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -2452,7 +2837,9 @@
       "archiveHash": null,
       "runAt": "2024-10-26T14:08:56Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/11532415555/job/32104239907#step:4:1",
-      "revision": "33953c1ee121a1eae474bdaa4e651f31c026f2cf"
+      "revision": "33953c1ee121a1eae474bdaa4e651f31c026f2cf",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2463,7 +2850,9 @@
       "archiveHash": "09fa7292ec7137cc19bd6175dd4b3194e731303da880d8b46446ea417c6d98a6",
       "runAt": "2024-10-25T14:09:10Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/11519714180/job/32069548464#step:4:1",
-      "revision": "33953c1ee121a1eae474bdaa4e651f31c026f2cf"
+      "revision": "33953c1ee121a1eae474bdaa4e651f31c026f2cf",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2474,7 +2863,9 @@
       "archiveHash": "669d612cc51d6ad39743c9cd88efeff8a5205f2c111093933b446d6fe9c30fa4",
       "runAt": "2024-10-24T14:09:01Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/11500958627/job/32012656351#step:4:1",
-      "revision": "b0eb9f8b6b0e642ae7df8886ebcd033f779746f8"
+      "revision": "b0eb9f8b6b0e642ae7df8886ebcd033f779746f8",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2485,7 +2876,9 @@
       "archiveHash": "7dcedd1656908c5b26bf1499b5142abe0abb6f33784cba3c8adb3c31f8ce38e4",
       "runAt": "2024-10-23T14:09:31Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/11481588730/job/31952845233#step:4:1",
-      "revision": "6919d8c2d0d1b5fdf9de5bf9184ff83a9bd70af4"
+      "revision": "6919d8c2d0d1b5fdf9de5bf9184ff83a9bd70af4",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -2496,7 +2889,9 @@
       "archiveHash": null,
       "runAt": "2024-10-22T14:10:10Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/11461939897/job/31892367871#step:4:1",
-      "revision": "769ba16c43aeac6235a0cb848b05d54231a2012f"
+      "revision": "769ba16c43aeac6235a0cb848b05d54231a2012f",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2507,7 +2902,9 @@
       "archiveHash": "33c669c95831da3e2ea85ac9f2eaa9c4d9e4822444d279951d7db507d01bd850",
       "runAt": "2024-10-21T14:10:22Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/11441856328/job/31831235631#step:4:1",
-      "revision": "cb7fcfed8a80b92bf9d5eb15220789cc8b438b85"
+      "revision": "cb7fcfed8a80b92bf9d5eb15220789cc8b438b85",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -2518,7 +2915,9 @@
       "archiveHash": null,
       "runAt": "2024-10-19T14:09:32Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/11418175745/job/31771353502#step:4:1",
-      "revision": "cb7fcfed8a80b92bf9d5eb15220789cc8b438b85"
+      "revision": "cb7fcfed8a80b92bf9d5eb15220789cc8b438b85",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -2529,7 +2928,9 @@
       "archiveHash": null,
       "runAt": "2024-10-15T14:10:18Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/11347782668/job/31560222111#step:4:1",
-      "revision": "6cea9249b7e50bacd677290fd2771accb641592d"
+      "revision": "6cea9249b7e50bacd677290fd2771accb641592d",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2540,7 +2941,9 @@
       "archiveHash": "bc670fe5465169056fb0738485ad8dac299e833fe6f10a624927165bba235d53",
       "runAt": "2024-10-14T14:09:21Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/11329169093/job/31504254703#step:4:1",
-      "revision": "82763ff91a32d6ab0e194eb44e05b02fb8aa361b"
+      "revision": "82763ff91a32d6ab0e194eb44e05b02fb8aa361b",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -2551,7 +2954,9 @@
       "archiveHash": null,
       "runAt": "2024-10-13T14:08:22Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/11315007606/job/31465712013#step:4:1",
-      "revision": "82763ff91a32d6ab0e194eb44e05b02fb8aa361b"
+      "revision": "82763ff91a32d6ab0e194eb44e05b02fb8aa361b",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": false,
@@ -2562,7 +2967,9 @@
       "archiveHash": null,
       "runAt": "2024-10-12T14:09:55Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/11306247711/job/31446679636#step:4:1",
-      "revision": "82763ff91a32d6ab0e194eb44e05b02fb8aa361b"
+      "revision": "82763ff91a32d6ab0e194eb44e05b02fb8aa361b",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2573,7 +2980,9 @@
       "archiveHash": "bae640f3c0356f4e53938cec21f6f1d1ed77d386523680929c643578c889d6a7",
       "runAt": "2024-10-03T14:08:28Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/11163514181/job/31030819977#step:4:1",
-      "revision": "82763ff91a32d6ab0e194eb44e05b02fb8aa361b"
+      "revision": "82763ff91a32d6ab0e194eb44e05b02fb8aa361b",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2584,7 +2993,9 @@
       "archiveHash": null,
       "runAt": "2024-09-28T14:09:34Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/11084520841/job/30799958260#step:4:1",
-      "revision": "82763ff91a32d6ab0e194eb44e05b02fb8aa361b"
+      "revision": "82763ff91a32d6ab0e194eb44e05b02fb8aa361b",
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2595,7 +3006,9 @@
       "runAt": "2024-09-25T14:09:01Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/11034687253/job/30649032255#step:4:1",
       "revision": "8fd4f5e448ea0da32694b95404cc166c227a8c61",
-      "archiveHash": null
+      "archiveHash": null,
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2606,7 +3019,9 @@
       "runAt": "2024-09-24T14:09:46Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/11015482218/job/30588833055#step:4:1",
       "revision": "8fd4f5e448ea0da32694b95404cc166c227a8c61",
-      "archiveHash": null
+      "archiveHash": null,
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2617,7 +3032,9 @@
       "runAt": "2024-09-15T22:20:12Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/10874708944/job/30172324532#step:4:1",
       "revision": "85e46f5e18856cc13195e3cc9d6774ba95487d03",
-      "archiveHash": null
+      "archiveHash": null,
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "built": true,
@@ -2628,7 +3045,9 @@
       "runAt": "2024-09-14T17:12:32Z",
       "url": "https://github.com/leanprover/reservoir/actions/runs/10863019024/job/30146735488#step:4:1",
       "revision": "85e46f5e18856cc13195e3cc9d6774ba95487d03",
-      "archiveHash": null
+      "archiveHash": null,
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "url": "https://github.com/leanprover/reservoir/actions/runs/10654668023/job/29531318952#step:4:1",
@@ -2639,7 +3058,9 @@
       "requiredUpdate": null,
       "revision": "8a49bb7ba95ef99e164785273c4c146248443966",
       "runAt": "2024-09-01T14:22:45Z",
-      "archiveHash": null
+      "archiveHash": null,
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "url": "https://github.com/leanprover/reservoir/actions/runs/10579755527/job/29313152070#step:4:1",
@@ -2650,7 +3071,9 @@
       "requiredUpdate": true,
       "revision": "8a49bb7ba95ef99e164785273c4c146248443966",
       "runAt": "2024-08-27T16:49:27Z",
-      "archiveHash": null
+      "archiveHash": null,
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "url": "https://github.com/leanprover/reservoir/actions/runs/10547565248/job/29220463365#step:4:1",
@@ -2661,7 +3084,9 @@
       "requiredUpdate": null,
       "revision": "8a49bb7ba95ef99e164785273c4c146248443966",
       "runAt": "2024-08-25T14:22:13Z",
-      "archiveHash": null
+      "archiveHash": null,
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "url": "https://github.com/leanprover/reservoir/actions/runs/10340342131/job/28620898944#step:4:1",
@@ -2672,7 +3097,9 @@
       "requiredUpdate": null,
       "revision": "3ed02a8947d7e67856a351a4a7704bc3b9d087c7",
       "runAt": "2024-08-11T15:15:51Z",
-      "archiveHash": null
+      "archiveHash": null,
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "url": "https://github.com/leanprover/reservoir/actions/runs/10181734945/job/28162797479#step:4:1",
@@ -2683,7 +3110,9 @@
       "requiredUpdate": null,
       "revision": "22f39e89c263c4b908fe13cf598592770a4401f1",
       "runAt": "2024-07-31T14:36:30Z",
-      "archiveHash": null
+      "archiveHash": null,
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "url": "https://github.com/leanprover/reservoir/actions/runs/10163897541/job/28108142911#step:4:1",
@@ -2694,7 +3123,9 @@
       "requiredUpdate": null,
       "revision": "53e3a939e4cbad1219417ea1d655f5920bf0ec2a",
       "runAt": "2024-07-30T16:52:54Z",
-      "archiveHash": null
+      "archiveHash": null,
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "url": "https://github.com/leanprover/reservoir/actions/runs/9858485245/job/27220134940#step:4:1",
@@ -2705,7 +3136,9 @@
       "requiredUpdate": null,
       "revision": "7d2f05d58bf237b5f4d42bca1adcf2aa2ae9ebf8",
       "runAt": "2024-07-09T16:47:21Z",
-      "archiveHash": null
+      "archiveHash": null,
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "url": "https://github.com/leanprover/reservoir/actions/runs/9849657765/job/27193726340#step:4:1",
@@ -2716,7 +3149,9 @@
       "requiredUpdate": null,
       "revision": "7d2f05d58bf237b5f4d42bca1adcf2aa2ae9ebf8",
       "runAt": "2024-07-09T02:39:12Z",
-      "archiveHash": null
+      "archiveHash": null,
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "url": "https://github.com/leanprover/reservoir/actions/runs/9695058833/job/26754099712#step:4:1",
@@ -2727,7 +3162,9 @@
       "requiredUpdate": null,
       "revision": "e75f1354c1673cc140b7bbc65ab13523815e490e",
       "runAt": "2024-06-27T13:20:01Z",
-      "archiveHash": null
+      "archiveHash": null,
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "url": "https://github.com/leanprover/reservoir/actions/runs/9643857493/job/26594800675#step:4:1",
@@ -2738,7 +3175,9 @@
       "requiredUpdate": null,
       "revision": "f08cbd21639a8bab6c937a3a2f4be72b5748a1fe",
       "runAt": "2024-06-24T10:52:28Z",
-      "archiveHash": null
+      "archiveHash": null,
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "url": "https://github.com/leanprover/reservoir/actions/runs/9514723936/job/26227552251#step:4:1",
@@ -2749,7 +3188,9 @@
       "requiredUpdate": null,
       "revision": "90156d71b13ed782d488d91b409990dd57e40531",
       "runAt": "2024-06-14T10:51:40Z",
-      "archiveHash": null
+      "archiveHash": null,
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "url": "https://github.com/leanprover/reservoir/actions/runs/9464011319/job/26070502700#step:4:1",
@@ -2760,7 +3201,9 @@
       "requiredUpdate": null,
       "revision": "359ab563c7ba5d775c1878ac7b3d0c4095b37ec4",
       "runAt": "2024-06-11T13:22:34Z",
-      "archiveHash": null
+      "archiveHash": null,
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "url": "https://github.com/leanprover/reservoir/actions/runs/9446830182/job/26017401044#step:4:1",
@@ -2771,7 +3214,9 @@
       "requiredUpdate": null,
       "revision": "359ab563c7ba5d775c1878ac7b3d0c4095b37ec4",
       "runAt": "2024-06-10T10:53:26Z",
-      "archiveHash": null
+      "archiveHash": null,
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "url": "https://github.com/leanprover/reservoir/actions/runs/9189737492/job/25272504900#step:4:1",
@@ -2782,7 +3227,9 @@
       "requiredUpdate": null,
       "revision": "41e16d880dfecdadc085bf9670c358c8f4a36b29",
       "runAt": "2024-05-22T10:50:59Z",
-      "archiveHash": null
+      "archiveHash": null,
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "url": "https://github.com/leanprover/reservoir/actions/runs/8922456032/job/24504687329#step:4:1",
@@ -2793,7 +3240,9 @@
       "requiredUpdate": null,
       "revision": "fe2463d1e17f4b26b4c092206cf0464ecdc03177",
       "runAt": "2024-05-02T11:47:13Z",
-      "archiveHash": null
+      "archiveHash": null,
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "url": "https://github.com/leanprover/reservoir/actions/runs/8598651611/job/23559965354#step:4:1",
@@ -2804,7 +3253,9 @@
       "requiredUpdate": null,
       "revision": "55c97e92c57a0609979a07be73e7d5f648ac5d02",
       "runAt": "2024-04-08T10:55:34Z",
-      "archiveHash": null
+      "archiveHash": null,
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "url": "https://github.com/leanprover/reservoir/actions/runs/8341511133/job/22827752452#step:4:1",
@@ -2815,7 +3266,9 @@
       "requiredUpdate": true,
       "revision": "b5f2ee8620638ed3e693762fc7054052f24db421",
       "runAt": "2024-03-19T11:51:59Z",
-      "archiveHash": null
+      "archiveHash": null,
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "url": "https://github.com/leanprover/reservoir/actions/runs/8231388533/job/22506642827#step:4:1",
@@ -2826,7 +3279,9 @@
       "requiredUpdate": null,
       "revision": "3727a95f7975eb25a465c9024ab40045d92b5407",
       "runAt": "2024-03-11T10:53:11Z",
-      "archiveHash": null
+      "archiveHash": null,
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "url": "https://github.com/leanprover/reservoir/actions/runs/8110086886/job/22166640082#step:4:1",
@@ -2837,7 +3292,9 @@
       "requiredUpdate": null,
       "revision": "e413b0aac129771fa0fd138a775b039053c5e081",
       "runAt": "2024-03-01T10:51:42Z",
-      "archiveHash": null
+      "archiveHash": null,
+      "linted": null,
+      "oldArchiveHashes": []
     },
     {
       "url": "https://github.com/leanprover/reservoir/actions/runs/8029984520/job/21936876888#step:4:1",
@@ -2848,7 +3305,9 @@
       "requiredUpdate": true,
       "revision": "4743a84b1bccf83228877142a86e68f7d7e6a92d",
       "runAt": "2024-02-24T13:22:42Z",
-      "archiveHash": null
+      "archiveHash": null,
+      "linted": null,
+      "oldArchiveHashes": []
     }
   ]
 }
