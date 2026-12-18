@@ -1,12 +1,12 @@
 {
-  "schemaVersion": "1.2.0",
+  "schemaVersion": "1.3.0",
   "data": [
     {
       "version": "0.1.0",
-      "revision": "93bbd199cec8033a22859ec91406bd91a7d57a06",
-      "date": "2026-09-24T15:32:00Z",
+      "revision": "9d50fd7bdc29d32eea0ef437c6aeceae65f74903",
+      "date": "2026-12-15T16:13:20Z",
       "tag": null,
-      "toolchain": "leanprover/lean4:v4.29.1",
+      "toolchain": "leanprover/lean4:v4.35.0",
       "platformIndependent": null,
       "license": null,
       "licenseFiles": [],
@@ -14,22 +14,12 @@
       "dependencies": [
         {
           "type": "git",
-          "name": "mathlib",
-          "scope": null,
-          "version": "0.0.0",
-          "transitive": false,
-          "rev": "5e932f97dd25535344f80f9dd8da3aab83df0fe6",
-          "inputRev": "v4.29.1",
-          "url": "https://github.com/leanprover-community/mathlib4.git"
-        },
-        {
-          "type": "git",
           "name": "smt",
           "scope": null,
           "version": "0.0.0",
           "transitive": false,
-          "rev": "7d1d8239e78daa5197f9a71948776c4627049f5f",
-          "inputRev": "7d1d823",
+          "rev": "cbec5bd226c79d80ce0c2d2ea28e1e6359c5f207",
+          "inputRev": "cbec5bd226c79d80ce0c2d2ea28e1e6359c5f207",
           "url": "https://github.com/ufmg-smite/lean-smt"
         },
         {
@@ -38,9 +28,39 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": false,
-          "rev": "62d26d945c8c6507cea0df967198554acc5bf43a",
-          "inputRev": "62d26d945c8c6507cea0df967198554acc5bf43a",
+          "rev": "66964241274d57f2860ea9b839e86405b4632f15",
+          "inputRev": "66964241274d57f2860ea9b839e86405b4632f15",
           "url": "https://github.com/strata-org/Strata"
+        },
+        {
+          "type": "git",
+          "name": "mathlib",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+          "inputRev": "v4.35.0",
+          "url": "https://github.com/leanprover-community/mathlib4.git"
+        },
+        {
+          "type": "git",
+          "name": "cvc5",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "d19a134c237ec7f0cb86c2027062eedeb577a9a9",
+          "inputRev": "d19a134",
+          "url": "https://github.com/abdoo8080/lean-cvc5.git"
+        },
+        {
+          "type": "git",
+          "name": "auto",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "30f46ddb9a68d6878f5a1337eb2565ba4e70126b",
+          "inputRev": "v4.35.0",
+          "url": "https://github.com/leanprover-community/lean-auto.git"
         },
         {
           "type": "git",
@@ -48,9 +68,19 @@
           "scope": "leanprover-community",
           "version": "0.0.0",
           "transitive": true,
-          "rev": "83e90935a17ca19ebe4b7893c7f7066e266f50d3",
+          "rev": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
           "inputRev": "main",
           "url": "https://github.com/leanprover-community/plausible"
+        },
+        {
+          "type": "git",
+          "name": "StrataDDM",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "51f55d9d73f7499e048f9f73419aa0c6e1535488",
+          "inputRev": "main",
+          "url": "https://github.com/strata-org/Strata-DDM"
         },
         {
           "type": "git",
@@ -58,7 +88,7 @@
           "scope": "leanprover-community",
           "version": "0.0.0",
           "transitive": true,
-          "rev": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+          "rev": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
           "inputRev": "main",
           "url": "https://github.com/leanprover-community/LeanSearchClient"
         },
@@ -68,7 +98,7 @@
           "scope": "leanprover-community",
           "version": "0.0.0",
           "transitive": true,
-          "rev": "48d5698bc464786347c1b0d859b18f938420f060",
+          "rev": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
           "inputRev": "main",
           "url": "https://github.com/leanprover-community/import-graph"
         },
@@ -78,8 +108,8 @@
           "scope": "leanprover-community",
           "version": "0.0.0",
           "transitive": true,
-          "rev": "4dd0959c44d1af0462bd604d0f87c5781307d709",
-          "inputRev": "v0.0.95+lean-v4.29.1",
+          "rev": "df72b022e558978a1c50264cfc4d7fec86fa8e04",
+          "inputRev": "main",
           "url": "https://github.com/leanprover-community/ProofWidgets4"
         },
         {
@@ -88,7 +118,7 @@
           "scope": "leanprover-community",
           "version": "0.0.0",
           "transitive": true,
-          "rev": "7152850e7b216a0d409701617721b6e469d34bf6",
+          "rev": "4a174c490d8707121c4a9290800489f105d85e07",
           "inputRev": "master",
           "url": "https://github.com/leanprover-community/aesop"
         },
@@ -98,7 +128,7 @@
           "scope": "leanprover-community",
           "version": "0.0.0",
           "transitive": true,
-          "rev": "707efb56d0696634e9e965523a1bbe9ac6ce141d",
+          "rev": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
           "inputRev": "master",
           "url": "https://github.com/leanprover-community/quote4"
         },
@@ -108,7 +138,7 @@
           "scope": "leanprover-community",
           "version": "0.0.0",
           "transitive": true,
-          "rev": "756e3321fd3b02a85ffda19fef789916223e578c",
+          "rev": "66e469188fe07963e5cf666c7d4433f45b8131c5",
           "inputRev": "main",
           "url": "https://github.com/leanprover-community/batteries"
         },
@@ -118,39 +148,9 @@
           "scope": "leanprover",
           "version": "0.0.0",
           "transitive": true,
-          "rev": "7802da01beb530bf051ab657443f9cd9bc3e1a29",
-          "inputRev": "v4.29.0",
+          "rev": "c24fe6078c630e89b489bffe59b3e20ac30d12c8",
+          "inputRev": "v4.35.0",
           "url": "https://github.com/leanprover/lean4-cli"
-        },
-        {
-          "type": "git",
-          "name": "cvc5",
-          "scope": null,
-          "version": "0.0.0",
-          "transitive": true,
-          "rev": "4ecae27437dc9ae97500fcdbbc9ccb771852004d",
-          "inputRev": "4ecae27",
-          "url": "https://github.com/abdoo8080/lean-cvc5.git"
-        },
-        {
-          "type": "git",
-          "name": "auto",
-          "scope": null,
-          "version": "0.0.0",
-          "transitive": true,
-          "rev": "5c4433f6047a918a85439b2d6ab8cd2639621110",
-          "inputRev": "5c4433f",
-          "url": "https://github.com/leanprover-community/lean-auto.git"
-        },
-        {
-          "type": "git",
-          "name": "StrataDDM",
-          "scope": null,
-          "version": "0.0.0",
-          "transitive": true,
-          "rev": "60c4f0cc44f8e0ce48903f85bf3f9d36deaaab6a",
-          "inputRev": "main",
-          "url": "https://github.com/strata-org/Strata-DDM"
         }
       ]
     }

@@ -2,7 +2,7 @@
   "name": "regula",
   "owner": "rbeauchamp",
   "fullName": "rbeauchamp/regula",
-  "description": "A checker of Lean builds: proof holes, project axioms, native proofs, axioms outside a profile, unsafe and partial declarations, Lean's loop constructs, constants whose compiled code is replaced, constants whose value mentions a panic form, and a closed language checked before anything is compiled.",
+  "description": "A checker of Lean builds: proof holes, project axioms, native proofs, axioms outside a profile, unsafe and partial declarations, Lean's loop constructs, constants whose compiled code is replaced, constants whose value mentions a panic form, claimed modules that are not `module` files, and a closed language checked before anything is compiled.",
   "keywords": [
     "linter",
     "devtool",
@@ -12,7 +12,7 @@
   "homepage": null,
   "license": "MIT",
   "createdAt": "2026-09-14T03:29:55Z",
-  "updatedAt": "2026-11-12T09:14:09Z",
+  "updatedAt": "2026-12-18T03:00:30Z",
   "stars": 2,
   "sources": [
     {
@@ -25,5 +25,5 @@
       "defaultBranch": "main"
     }
   ],
-  "schemaVersion": "1.2.0"
+  "schemaVersion": "1.3.0"
 }

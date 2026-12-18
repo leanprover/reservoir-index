@@ -1,12 +1,12 @@
 {
-  "schemaVersion": "1.2.0",
+  "schemaVersion": "1.3.0",
   "data": [
     {
       "version": "0.1.0",
-      "revision": "973f63b29e0e218234a1d26c9f330fb0d7c84d01",
-      "date": "2026-09-18T09:01:55Z",
+      "revision": "6999adb5e5b5eb91ea630ff424b8c17e52a7c9ce",
+      "date": "2026-12-03T12:36:57Z",
       "tag": null,
-      "toolchain": "leanprover/lean4:v4.33.1",
+      "toolchain": "leanprover/lean4:v4.36.0",
       "platformIndependent": null,
       "license": null,
       "licenseFiles": [
@@ -16,12 +16,22 @@
       "dependencies": [
         {
           "type": "git",
+          "name": "css",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "20db356eae635b6f2f0b2b50b2a38e57200f1bcf",
+          "inputRev": "v0.3.0",
+          "url": "https://github.com/paulbutcher/lean-css"
+        },
+        {
+          "type": "git",
           "name": "json",
           "scope": null,
           "version": "0.0.0",
           "transitive": false,
-          "rev": "c7323a3eb8323fb16ee451de495ff91192453aa5",
-          "inputRev": "v0.3.0",
+          "rev": "d17e50003c27a817e3e93ed24a009b7b6226aea5",
+          "inputRev": "v0.4.0",
           "url": "https://github.com/paulbutcher/lean-json"
         },
         {
@@ -30,8 +40,8 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": false,
-          "rev": "fd50fac7da8c0b502568e5d1a1f0bff4d39e4f59",
-          "inputRev": "v0.16.0",
+          "rev": "6a8cb6bcec4757390f3bb50a40e863402c71d90b",
+          "inputRev": "v0.22.2",
           "url": "https://github.com/paulbutcher/lean-middleware"
         },
         {
@@ -40,8 +50,8 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": false,
-          "rev": "fd50fac7da8c0b502568e5d1a1f0bff4d39e4f59",
-          "inputRev": "v0.16.0",
+          "rev": "6a8cb6bcec4757390f3bb50a40e863402c71d90b",
+          "inputRev": "v0.22.2",
           "url": "https://github.com/paulbutcher/lean-middleware"
         },
         {
@@ -50,8 +60,8 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": false,
-          "rev": "fd50fac7da8c0b502568e5d1a1f0bff4d39e4f59",
-          "inputRev": "v0.16.0",
+          "rev": "6a8cb6bcec4757390f3bb50a40e863402c71d90b",
+          "inputRev": "v0.22.2",
           "url": "https://github.com/paulbutcher/lean-middleware"
         },
         {
@@ -60,8 +70,8 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": false,
-          "rev": "7bc1ed7ffc713a27b4528cd12a8fafd501fa557f",
-          "inputRev": "v0.6.0",
+          "rev": "b5c82af6df782281c1eff08ee50338e5703fd92e",
+          "inputRev": "v0.9.1",
           "url": "https://github.com/paulbutcher/leanmigrate"
         },
         {
@@ -70,8 +80,8 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": false,
-          "rev": "3d6ff9fec10a4556618383e2b1e468cc76f2de8f",
-          "inputRev": "v0.16.5",
+          "rev": "1e202d1773990afe4b54e600cf97c431d4e6bf47",
+          "inputRev": "v0.27.1",
           "url": "https://github.com/paulbutcher/lean-authentication"
         },
         {
@@ -80,9 +90,19 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": false,
-          "rev": "fd50fac7da8c0b502568e5d1a1f0bff4d39e4f59",
-          "inputRev": "v0.16.0",
+          "rev": "6a8cb6bcec4757390f3bb50a40e863402c71d90b",
+          "inputRev": "v0.22.2",
           "url": "https://github.com/paulbutcher/lean-middleware"
+        },
+        {
+          "type": "git",
+          "name": "routing-std",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "20aff6555c1688781923bb48112b2d56f0d5a043",
+          "inputRev": "v0.16.0",
+          "url": "https://github.com/paulbutcher/lean-routing"
         },
         {
           "type": "git",
@@ -90,8 +110,8 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": false,
-          "rev": "5b3091605deacb2a85d00131de75c6e46afbc6f6",
-          "inputRev": "v0.7.2",
+          "rev": "20aff6555c1688781923bb48112b2d56f0d5a043",
+          "inputRev": "v0.16.0",
           "url": "https://github.com/paulbutcher/lean-routing"
         },
         {
@@ -100,8 +120,8 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": false,
-          "rev": "42cde56da0d5eeff70796973f1dafb561981e45a",
-          "inputRev": "v0.6.1",
+          "rev": "df04b0098dae9eafaa9cec24f0e317e2e7135766",
+          "inputRev": "v0.9.3",
           "url": "https://github.com/paulbutcher/lean-htmx"
         },
         {
@@ -110,8 +130,8 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": false,
-          "rev": "9119ae98445fefbe4f29f0ec90a455c186da7a75",
-          "inputRev": "v0.4.1",
+          "rev": "19d734813c8e0286d2d3b9c8585e92df2b07f98f",
+          "inputRev": "v0.5.0",
           "url": "https://github.com/paulbutcher/leancrypto"
         },
         {
@@ -130,8 +150,8 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": false,
-          "rev": "957d4f5a5215bd9f12520f09199654acd60161f0",
-          "inputRev": "v0.9.3",
+          "rev": "245a3a053aa99fece53f037ccc25aa8459f787f3",
+          "inputRev": "v0.13.0",
           "url": "https://github.com/paulbutcher/lean-llmclient"
         },
         {
@@ -140,8 +160,8 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": false,
-          "rev": "f3ab36c0ef434c507a934eee316571ca9a214963",
-          "inputRev": "v0.7.1",
+          "rev": "075d577b537bdf194eb05bab92792f528091aec5",
+          "inputRev": "v0.10.1",
           "url": "https://github.com/paulbutcher/lean-markdown"
         },
         {
@@ -150,8 +170,8 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": false,
-          "rev": "9721f7888a8177f98096a570653e0e8ff0b0f9b0",
-          "inputRev": "v0.9.0",
+          "rev": "a63f2f7360a66a12adbbbcc8cd65aa4da76ebacb",
+          "inputRev": "v0.15.3",
           "url": "https://github.com/paulbutcher/lean-html"
         },
         {
@@ -160,8 +180,8 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": false,
-          "rev": "8f529b555fe07cf445eb18cb9fa2dbdac090b3eb",
-          "inputRev": "v0.5.1",
+          "rev": "f7a28690e45bdb9e1ac06131283273c5a0c07726",
+          "inputRev": "v0.5.2",
           "url": "https://github.com/paulbutcher/lean-telemetry"
         },
         {
@@ -170,8 +190,8 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": false,
-          "rev": "07d80ac4a96e28bd9cec516534d390bbecb04e06",
-          "inputRev": "v0.7.3",
+          "rev": "c2edf31ebcefe75b3ac032c272b43c93cfb7ae79",
+          "inputRev": "v0.10.0",
           "url": "https://github.com/paulbutcher/leanpostgres"
         },
         {
@@ -180,8 +200,8 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": false,
-          "rev": "91d0f9422d7b3075c8345baf9e5ab49105e4fa99",
-          "inputRev": "v0.4.1",
+          "rev": "8d294ac1b40f8d26e2049dea804a52efdefe09e9",
+          "inputRev": "v0.6.2",
           "url": "https://github.com/paulbutcher/lean-aws-lambda"
         },
         {
@@ -190,8 +210,8 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": true,
-          "rev": "d246281419d8df65c9405a86c5351609535dfeda",
-          "inputRev": "v0.2.0",
+          "rev": "9b019294c425eab0e64a04d49328b27d958ab465",
+          "inputRev": "v0.4.0",
           "url": "https://github.com/paulbutcher/lean-libcrypto"
         },
         {
@@ -210,8 +230,8 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": true,
-          "rev": "354b1bf5d948234eb8328f6c37e6910cf06f6b6f",
-          "inputRev": "v0.3.1",
+          "rev": "04629dc0d575585bd449a02c53b25a6053b28cbc",
+          "inputRev": "v0.4.1",
           "url": "https://github.com/paulbutcher/lean-aws"
         },
         {
@@ -220,8 +240,8 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": true,
-          "rev": "d722d4a55c9dfebffe69dde58d8087ae3c004e09",
-          "inputRev": "v0.1.1",
+          "rev": "ad0d9f69515ef4600bf06d8788fc8c611e4f35ff",
+          "inputRev": "v0.3.0",
           "url": "https://github.com/paulbutcher/jose-libcrypto"
         },
         {
@@ -230,9 +250,19 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": true,
-          "rev": "0a5699fba82ca6563958037e0ecde5dc98973c73",
-          "inputRev": "v0.2.1",
+          "rev": "f7ae945bca936381a0385b52278f98774a8715f0",
+          "inputRev": "v0.3.1",
           "url": "https://github.com/paulbutcher/lean-jose"
+        },
+        {
+          "type": "git",
+          "name": "cbor",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "4f2dd9f0288bf662cf337c2be6f0a4cf1c2e00fb",
+          "inputRev": "v0.2.1",
+          "url": "https://github.com/paulbutcher/lean-cbor"
         },
         {
           "type": "git",
@@ -240,8 +270,8 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": true,
-          "rev": "51509fc282616fbd13144381f2afbc3d70e4b5c3",
-          "inputRev": "v0.3.1",
+          "rev": "766231caf1cbdcefc22bc0483a8669d0e7b7f9ff",
+          "inputRev": "v0.3.2",
           "url": "https://github.com/paulbutcher/leancurl"
         },
         {
@@ -260,9 +290,29 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": true,
-          "rev": "bbb75c5c9b7f30d5e397f27bd099655aed7db410",
-          "inputRev": "bbb75c5c9b7f30d5e397f27bd099655aed7db410",
+          "rev": "0e569d08b6443ce0908d356884c765397253e2f0",
+          "inputRev": "v2.0.4",
           "url": "https://github.com/fgdorais/lean4-unicode-basic.git"
+        },
+        {
+          "type": "git",
+          "name": "html-renderer",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "5f64a5f1d07e97b199fe38340564a6de2fef8bb2",
+          "inputRev": "v0.2.1",
+          "url": "https://github.com/paulbutcher/lean-html-renderer"
+        },
+        {
+          "type": "git",
+          "name": "html-model",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "b4c1193264e1925b7fd09fc9982310c6c970789e",
+          "inputRev": "v0.5.1",
+          "url": "https://github.com/paulbutcher/lean-html-model"
         },
         {
           "type": "path",
@@ -273,6 +323,16 @@
           "rev": null,
           "inputRev": null,
           "url": null
+        },
+        {
+          "type": "git",
+          "name": "regular",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "6391b1ef73eefd2ba5a0a4deaab6140c638d9542",
+          "inputRev": "v0.3.0",
+          "url": "https://github.com/paulbutcher/lean-regular"
         }
       ]
     }

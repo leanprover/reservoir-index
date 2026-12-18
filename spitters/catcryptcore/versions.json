@@ -1,12 +1,12 @@
 {
-  "schemaVersion": "1.2.0",
+  "schemaVersion": "1.3.0",
   "data": [
     {
       "version": "0.0.0",
-      "revision": "4572121f4321ac0df359440540b2440901e58b53",
-      "date": "2026-07-24T20:06:09Z",
+      "revision": "0acc0900c079ce1b49d542173c0e11e2288aec39",
+      "date": "2026-12-16T16:41:43Z",
       "tag": null,
-      "toolchain": "leanprover/lean4:v4.30.0",
+      "toolchain": "leanprover/lean4:v4.36.0",
       "platformIndependent": null,
       "license": null,
       "licenseFiles": [
@@ -20,9 +20,49 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": false,
-          "rev": "c5ea00351c28e24afc9f0f84379aa41082b1188f",
-          "inputRev": "v4.30.0",
+          "rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+          "inputRev": "v4.36.0",
           "url": "https://github.com/leanprover-community/mathlib4"
+        },
+        {
+          "type": "git",
+          "name": "hax-lean",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "338550113b1cf801eb42b2ba323d5bf8ae26a1ac",
+          "inputRev": "master",
+          "url": "https://github.com/spitters/hax-lean.git"
+        },
+        {
+          "type": "git",
+          "name": "refinement-wp",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "7f631d54c0adfef89cb0cf9cea92a199c7343e14",
+          "inputRev": "7f631d54c0adfef89cb0cf9cea92a199c7343e14",
+          "url": "https://github.com/spitters/refinement-wp"
+        },
+        {
+          "type": "git",
+          "name": "paramTransfer",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "fd3eacb116c82bd18d0083cd1dbe422bc9108206",
+          "inputRev": "fd3eacb116c82bd18d0083cd1dbe422bc9108206",
+          "url": "https://github.com/spitters/ParamTransfer.git"
+        },
+        {
+          "type": "git",
+          "name": "CompPoly",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "afb9b1363984a70f10e24bd597f6ff40ebc8afbb",
+          "inputRev": "v4.36.0",
+          "url": "https://github.com/Verified-zkEVM/CompPoly"
         },
         {
           "type": "git",
@@ -30,8 +70,8 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": false,
-          "rev": "d65d9fd36b0f33a5b704e56c0d104470dd3ba0a5",
-          "inputRev": "d65d9fd36b0f33a5b704e56c0d104470dd3ba0a5",
+          "rev": "53116542dd6806bd9f9c0d36cf69ed275ce0d765",
+          "inputRev": "53116542dd6806bd9f9c0d36cf69ed275ce0d765",
           "url": "https://github.com/spitters/nominal-lean"
         },
         {
@@ -40,7 +80,7 @@
           "scope": "leanprover-community",
           "version": "0.0.0",
           "transitive": true,
-          "rev": "a456461b368b71d2accd95234832cd9c174b5437",
+          "rev": "054b228ce0ac61d767c6e71ba73a24728f191b72",
           "inputRev": "main",
           "url": "https://github.com/leanprover-community/plausible"
         },
@@ -50,7 +90,7 @@
           "scope": "leanprover-community",
           "version": "0.0.0",
           "transitive": true,
-          "rev": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+          "rev": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9",
           "inputRev": "main",
           "url": "https://github.com/leanprover-community/LeanSearchClient"
         },
@@ -60,7 +100,7 @@
           "scope": "leanprover-community",
           "version": "0.0.0",
           "transitive": true,
-          "rev": "515cf9d0c00ece5e661f6de4326a53dedc1e8ea1",
+          "rev": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0",
           "inputRev": "main",
           "url": "https://github.com/leanprover-community/import-graph"
         },
@@ -70,8 +110,8 @@
           "scope": "leanprover-community",
           "version": "0.0.0",
           "transitive": true,
-          "rev": "a84b3e2475d5c5ab979567b1ad8aea21b764bcf8",
-          "inputRev": "v0.0.99",
+          "rev": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203",
+          "inputRev": "main",
           "url": "https://github.com/leanprover-community/ProofWidgets4"
         },
         {
@@ -80,8 +120,8 @@
           "scope": "leanprover-community",
           "version": "0.0.0",
           "transitive": true,
-          "rev": "558915ae105bfd8074e22d597613d1961822adc2",
-          "inputRev": "v4.30.0",
+          "rev": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a",
+          "inputRev": "master",
           "url": "https://github.com/leanprover-community/aesop"
         },
         {
@@ -90,8 +130,8 @@
           "scope": "leanprover-community",
           "version": "0.0.0",
           "transitive": true,
-          "rev": "a6e6c34c4ef182f83b219a3a5a385f51f44bdc4c",
-          "inputRev": "v4.30.0",
+          "rev": "ff055a2fcc835935e0ae607339b455a5f5896b4b",
+          "inputRev": "master",
           "url": "https://github.com/leanprover-community/quote4"
         },
         {
@@ -100,7 +140,7 @@
           "scope": "leanprover-community",
           "version": "0.0.0",
           "transitive": true,
-          "rev": "32dc18cde3684679f3c003de608743b57498c56f",
+          "rev": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
           "inputRev": "main",
           "url": "https://github.com/leanprover-community/batteries"
         },
@@ -110,9 +150,99 @@
           "scope": "leanprover",
           "version": "0.0.0",
           "transitive": true,
-          "rev": "6b907cf12b2e445ccb7c24bc208ef04a1f39e84c",
-          "inputRev": "v4.30.0",
+          "rev": "50810f72af7618bee62fe9800dc26e806c188703",
+          "inputRev": "v4.36.0",
           "url": "https://github.com/leanprover/lean4-cli"
+        },
+        {
+          "type": "git",
+          "name": "iris",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "9161dbcc5fa6870bbe8cc0440516f5e59f48244d",
+          "inputRev": "v4.36.0-catcrypt.1",
+          "url": "https://github.com/spitters/iris-catcrypt"
+        },
+        {
+          "type": "git",
+          "name": "doc-gen4",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "b3ed25bf7905565f793c47f2a13737d742d96f14",
+          "inputRev": "v4.36.0",
+          "url": "https://github.com/leanprover/doc-gen4"
+        },
+        {
+          "type": "git",
+          "name": "leansqlite",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "fed8102bf2d68d7eb1b1ec6c784cc1e0126584b7",
+          "inputRev": "main",
+          "url": "https://github.com/leanprover/leansqlite"
+        },
+        {
+          "type": "git",
+          "name": "UnicodeBasic",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "3a0e60a84c672431415e2cf664b6fc143f10e930",
+          "inputRev": "main",
+          "url": "https://github.com/fgdorais/lean4-unicode-basic"
+        },
+        {
+          "type": "git",
+          "name": "BibtexQuery",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "d5c536c4c75f197ed5e164120c86aa858767fb1c",
+          "inputRev": "master",
+          "url": "https://github.com/dupuisf/BibtexQuery"
+        },
+        {
+          "type": "git",
+          "name": "MD4Lean",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "31907cc18f48a95384f99cee5582c00fb39e0f67",
+          "inputRev": "main",
+          "url": "https://github.com/acmepjz/md4lean"
+        },
+        {
+          "type": "git",
+          "name": "QuantumFoundations",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "810b7a7f8c2d1942af3ff079f36d026349789f69",
+          "inputRev": "810b7a7f8c2d1942af3ff079f36d026349789f69",
+          "url": "https://github.com/lean-crypto-foundations/QuantumFoundations"
+        },
+        {
+          "type": "git",
+          "name": "PolyFun",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "528b3b1fda285487e55704409bd1b058dc18fcad",
+          "inputRev": "528b3b1fda285487e55704409bd1b058dc18fcad",
+          "url": "https://github.com/Verified-zkEVM/PolyFun"
+        },
+        {
+          "type": "git",
+          "name": "cslib",
+          "scope": "leanprover",
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "22b39634cb3dc80d829683ad1f65c5680b722309",
+          "inputRev": "v4.36.0",
+          "url": "https://github.com/leanprover/cslib"
         }
       ]
     }

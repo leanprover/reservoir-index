@@ -1,11 +1,446 @@
 {
-  "schemaVersion": "1.2.0",
+  "schemaVersion": "1.3.0",
   "data": [
     {
-      "version": "0.7.0",
-      "revision": "cd064d6781faa4cc116c2a0f36326394720ce65b",
-      "date": "2026-08-30T14:04:34Z",
-      "tag": null,
+      "version": "0.10.1",
+      "revision": "075d577b537bdf194eb05bab92792f528091aec5",
+      "date": "2026-11-24T12:25:38Z",
+      "tag": "v0.10.1",
+      "toolchain": "leanprover/lean4:v4.36.0",
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "UnicodeBasic",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "0e569d08b6443ce0908d356884c765397253e2f0",
+          "inputRev": "v2.0.4",
+          "url": "https://github.com/fgdorais/lean4-unicode-basic.git"
+        },
+        {
+          "type": "git",
+          "name": "html-renderer",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "5f64a5f1d07e97b199fe38340564a6de2fef8bb2",
+          "inputRev": "v0.2.1",
+          "url": "https://github.com/paulbutcher/lean-html-renderer"
+        },
+        {
+          "type": "git",
+          "name": "html-model",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "b4c1193264e1925b7fd09fc9982310c6c970789e",
+          "inputRev": "v0.5.1",
+          "url": "https://github.com/paulbutcher/lean-html-model"
+        },
+        {
+          "type": "git",
+          "name": "regular",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "6391b1ef73eefd2ba5a0a4deaab6140c638d9542",
+          "inputRev": "v0.3.0",
+          "url": "https://github.com/paulbutcher/lean-regular"
+        }
+      ]
+    },
+    {
+      "version": "0.10.1",
+      "revision": "075d577b537bdf194eb05bab92792f528091aec5",
+      "date": "2026-11-24T12:25:38Z",
+      "tag": "v0.10.1",
+      "toolchain": "leanprover/lean4:v4.36.0",
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "UnicodeBasic",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "0e569d08b6443ce0908d356884c765397253e2f0",
+          "inputRev": "v2.0.4",
+          "url": "https://github.com/fgdorais/lean4-unicode-basic.git"
+        },
+        {
+          "type": "git",
+          "name": "html-renderer",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "5f64a5f1d07e97b199fe38340564a6de2fef8bb2",
+          "inputRev": "v0.2.1",
+          "url": "https://github.com/paulbutcher/lean-html-renderer"
+        },
+        {
+          "type": "git",
+          "name": "html-model",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "b4c1193264e1925b7fd09fc9982310c6c970789e",
+          "inputRev": "v0.5.1",
+          "url": "https://github.com/paulbutcher/lean-html-model"
+        },
+        {
+          "type": "git",
+          "name": "regular",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "6391b1ef73eefd2ba5a0a4deaab6140c638d9542",
+          "inputRev": "v0.3.0",
+          "url": "https://github.com/paulbutcher/lean-regular"
+        }
+      ]
+    },
+    {
+      "version": "0.10.0",
+      "revision": "0598c98edddc6311a3ea9818b7630bae1a8aac3b",
+      "date": "2026-11-24T11:49:15Z",
+      "tag": "v0.10.0",
+      "toolchain": "leanprover/lean4:v4.36.0",
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "UnicodeBasic",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "0e569d08b6443ce0908d356884c765397253e2f0",
+          "inputRev": "v2.0.4",
+          "url": "https://github.com/fgdorais/lean4-unicode-basic.git"
+        },
+        {
+          "type": "git",
+          "name": "html-renderer",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "87e4e9c5e8a1955066020ce4b31bd603727f24b7",
+          "inputRev": "v0.1.1",
+          "url": "https://github.com/paulbutcher/lean-html-renderer"
+        },
+        {
+          "type": "git",
+          "name": "html-model",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "d748d3caeefbe7e556872bddfbcff320593fb913",
+          "inputRev": "v0.5.0",
+          "url": "https://github.com/paulbutcher/lean-html-model"
+        },
+        {
+          "type": "git",
+          "name": "regular",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "86853350a90fcf062bedfeefe0cc7b85851146a5",
+          "inputRev": "v0.2.1",
+          "url": "https://github.com/paulbutcher/lean-regular"
+        }
+      ]
+    },
+    {
+      "version": "0.9.1",
+      "revision": "3be5196c7776063164d039dfe69e63f3953f5cc7",
+      "date": "2026-11-06T18:17:15Z",
+      "tag": "v0.9.1",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "UnicodeBasic",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "0e569d08b6443ce0908d356884c765397253e2f0",
+          "inputRev": "v2.0.4",
+          "url": "https://github.com/fgdorais/lean4-unicode-basic.git"
+        },
+        {
+          "type": "git",
+          "name": "html-renderer",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "87e4e9c5e8a1955066020ce4b31bd603727f24b7",
+          "inputRev": "v0.1.1",
+          "url": "https://github.com/paulbutcher/lean-html-renderer"
+        },
+        {
+          "type": "git",
+          "name": "html-model",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "813baa456ac6cb5137c99af80ebe82843e202a25",
+          "inputRev": "v0.4.1",
+          "url": "https://github.com/paulbutcher/lean-html-model"
+        },
+        {
+          "type": "git",
+          "name": "regular",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "86853350a90fcf062bedfeefe0cc7b85851146a5",
+          "inputRev": "v0.2.1",
+          "url": "https://github.com/paulbutcher/lean-regular"
+        }
+      ]
+    },
+    {
+      "version": "0.9.0",
+      "revision": "5bf51bf28c760d2a0fa3de7b58250f86375b3906",
+      "date": "2026-11-02T14:31:11Z",
+      "tag": "v0.9.0",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "UnicodeBasic",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "0e569d08b6443ce0908d356884c765397253e2f0",
+          "inputRev": "v2.0.4",
+          "url": "https://github.com/fgdorais/lean4-unicode-basic.git"
+        },
+        {
+          "type": "git",
+          "name": "html-renderer",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "149ef862dea70487a901ad29cdc2dfe2b20e2981",
+          "inputRev": "v0.1.0",
+          "url": "https://github.com/paulbutcher/lean-html-renderer"
+        },
+        {
+          "type": "git",
+          "name": "html-model",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "813baa456ac6cb5137c99af80ebe82843e202a25",
+          "inputRev": "v0.4.1",
+          "url": "https://github.com/paulbutcher/lean-html-model"
+        },
+        {
+          "type": "git",
+          "name": "regular",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "bf91ec713c8939000a3507b6290681c56c905067",
+          "inputRev": "v0.2.0",
+          "url": "https://github.com/paulbutcher/lean-regular"
+        }
+      ]
+    },
+    {
+      "version": "0.8.3",
+      "revision": "815710e0b3cb89702d65db0214e0f7309c029dfc",
+      "date": "2026-11-01T14:05:20Z",
+      "tag": "v0.8.3",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "UnicodeBasic",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "0e569d08b6443ce0908d356884c765397253e2f0",
+          "inputRev": "v2.0.4",
+          "url": "https://github.com/fgdorais/lean4-unicode-basic.git"
+        },
+        {
+          "type": "git",
+          "name": "html",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "ee50cf065fb08469c7381838b0a94543fb7c70c6",
+          "inputRev": "v0.13.0",
+          "url": "https://github.com/paulbutcher/lean-html"
+        },
+        {
+          "type": "git",
+          "name": "html-model",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "4faf5990feea9b7b7a8c6071e688a4390e2be877",
+          "inputRev": "v0.3.1",
+          "url": "https://github.com/paulbutcher/lean-html-model"
+        },
+        {
+          "type": "git",
+          "name": "regular",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "bf91ec713c8939000a3507b6290681c56c905067",
+          "inputRev": "v0.2.0",
+          "url": "https://github.com/paulbutcher/lean-regular"
+        }
+      ]
+    },
+    {
+      "version": "0.8.2",
+      "revision": "7c964ce02aab3db4556fda6ea82a6308e9d51893",
+      "date": "2026-10-30T22:50:32Z",
+      "tag": "v0.8.2",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "UnicodeBasic",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "0e569d08b6443ce0908d356884c765397253e2f0",
+          "inputRev": "v2.0.4",
+          "url": "https://github.com/fgdorais/lean4-unicode-basic.git"
+        },
+        {
+          "type": "git",
+          "name": "html",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "573ae2609ceef7afd509d0fcce533ddc913e990f",
+          "inputRev": "v0.12.0",
+          "url": "https://github.com/paulbutcher/lean-html"
+        }
+      ]
+    },
+    {
+      "version": "0.8.1",
+      "revision": "5ac3ee79930a9b5ab34ada6c71f178eed48ecb04",
+      "date": "2026-10-18T20:18:16Z",
+      "tag": "v0.8.1",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "UnicodeBasic",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "0e569d08b6443ce0908d356884c765397253e2f0",
+          "inputRev": "v2.0.4",
+          "url": "https://github.com/fgdorais/lean4-unicode-basic.git"
+        },
+        {
+          "type": "git",
+          "name": "html",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "98ab27d4f0006dd0574ec5e3e8002cc6064c659e",
+          "inputRev": "v0.10.1",
+          "url": "https://github.com/paulbutcher/lean-html"
+        }
+      ]
+    },
+    {
+      "version": "0.8.0",
+      "revision": "f63d833bfd382bde0c85ae97edf336f83cff056a",
+      "date": "2026-10-06T14:10:03Z",
+      "tag": "v0.8.0",
+      "toolchain": "leanprover/lean4:v4.34.1",
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "UnicodeBasic",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "0e569d08b6443ce0908d356884c765397253e2f0",
+          "inputRev": "v2.0.4",
+          "url": "https://github.com/fgdorais/lean4-unicode-basic.git"
+        },
+        {
+          "type": "git",
+          "name": "html",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "56d842fe8b1f05028b0b5083fc25270235f19857",
+          "inputRev": "v0.10.0",
+          "url": "https://github.com/paulbutcher/lean-html"
+        }
+      ]
+    },
+    {
+      "version": "0.7.1",
+      "revision": "f3ab36c0ef434c507a934eee316571ca9a214963",
+      "date": "2026-08-30T14:13:02Z",
+      "tag": "v0.7.1",
       "toolchain": "leanprover/lean4:v4.34.0-rc2",
       "platformIndependent": null,
       "license": null,

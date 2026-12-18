@@ -1,12 +1,12 @@
 {
-  "schemaVersion": "1.2.0",
+  "schemaVersion": "1.3.0",
   "data": [
     {
       "version": "0.0.0",
-      "revision": "8d7bd73afb67c560c277570e3f513a4a354a00e4",
-      "date": "2026-11-20T15:23:05Z",
-      "tag": "v4.36.0",
-      "toolchain": "leanprover/lean4:v4.36.0",
+      "revision": "c4a1ed4ba79c4a5272f9292af18ba36c3f5566f0",
+      "date": "2026-12-16T22:06:22Z",
+      "tag": "v4.37.0",
+      "toolchain": "leanprover/lean4:v4.37.0",
       "platformIndependent": null,
       "license": null,
       "licenseFiles": [
@@ -20,8 +20,8 @@
           "scope": "leanprover-community",
           "version": "0.0.0",
           "transitive": false,
-          "rev": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0",
-          "inputRev": "v4.36.0",
+          "rev": "f0ec96a5dd1e6b3bc30b24b8d4a8654f44400fb4",
+          "inputRev": "v4.37.0",
           "url": "https://github.com/leanprover-community/import-graph"
         },
         {
@@ -30,8 +30,8 @@
           "scope": "hhu-adam",
           "version": "0.0.0",
           "transitive": false,
-          "rev": "b932dae1f0872da19f53594ddb922fead0d7b793",
-          "inputRev": "v4.36.0",
+          "rev": "c8a871a6a67ab2bd27a69d664c40f6c5d7a98f99",
+          "inputRev": "v4.37.0",
           "url": "https://github.com/hhu-adam/lean-i18n"
         },
         {
@@ -39,9 +39,9 @@
           "name": "batteries",
           "scope": "leanprover-community",
           "version": "0.0.0",
-          "transitive": true,
-          "rev": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
-          "inputRev": "v4.36.0",
+          "transitive": false,
+          "rev": "18769424d1fbdc9c879be31a1c59d2f3aa5622b1",
+          "inputRev": "v4.37.0",
           "url": "https://github.com/leanprover-community/batteries"
         },
         {
@@ -50,16 +50,71 @@
           "scope": "leanprover",
           "version": "0.0.0",
           "transitive": true,
-          "rev": "50810f72af7618bee62fe9800dc26e806c188703",
-          "inputRev": "v4.36.0",
+          "rev": "34f029c3662d55f9d83b8231c636030769aaa555",
+          "inputRev": "v4.37.0",
           "url": "https://github.com/leanprover/lean4-cli"
         }
       ]
     },
     {
       "version": "0.0.0",
-      "revision": "8d7bd73afb67c560c277570e3f513a4a354a00e4",
-      "date": "2026-11-20T15:23:05Z",
+      "revision": "c4a1ed4ba79c4a5272f9292af18ba36c3f5566f0",
+      "date": "2026-12-16T22:06:22Z",
+      "tag": "v4.37.0",
+      "toolchain": "leanprover/lean4:v4.37.0",
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "importGraph",
+          "scope": "leanprover-community",
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "f0ec96a5dd1e6b3bc30b24b8d4a8654f44400fb4",
+          "inputRev": "v4.37.0",
+          "url": "https://github.com/leanprover-community/import-graph"
+        },
+        {
+          "type": "git",
+          "name": "i18n",
+          "scope": "hhu-adam",
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "c8a871a6a67ab2bd27a69d664c40f6c5d7a98f99",
+          "inputRev": "v4.37.0",
+          "url": "https://github.com/hhu-adam/lean-i18n"
+        },
+        {
+          "type": "git",
+          "name": "batteries",
+          "scope": "leanprover-community",
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "18769424d1fbdc9c879be31a1c59d2f3aa5622b1",
+          "inputRev": "v4.37.0",
+          "url": "https://github.com/leanprover-community/batteries"
+        },
+        {
+          "type": "git",
+          "name": "Cli",
+          "scope": "leanprover",
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "34f029c3662d55f9d83b8231c636030769aaa555",
+          "inputRev": "v4.37.0",
+          "url": "https://github.com/leanprover/lean4-cli"
+        }
+      ]
+    },
+    {
+      "version": "0.0.0",
+      "revision": "5a20d428de380aa233285ef465df3b37d909fd05",
+      "date": "2026-11-26T23:36:27Z",
       "tag": "v4.36.0",
       "toolchain": "leanprover/lean4:v4.36.0",
       "platformIndependent": null,

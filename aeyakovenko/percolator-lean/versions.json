@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "1.3.0",
+  "data": [
+    {
+      "version": "0.1.0",
+      "revision": "d8979ed088466a186d3fb9de989f0e3298e25315",
+      "date": "2026-12-18T11:55:29Z",
+      "tag": null,
+      "toolchain": "leanprover/lean4:v4.36.0",
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "lean-svm",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "9e1783a9c25614d741b40a6c4f2e46fe8cba2805",
+          "inputRev": "9e1783a9c25614d741b40a6c4f2e46fe8cba2805",
+          "url": "https://github.com/aeyakovenko/lean-svm.git"
+        },
+        {
+          "type": "git",
+          "name": "iris",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "40e6418437a794dcd0429bfbe4d6b60fdafb2ecd",
+          "inputRev": "40e6418437a794dcd0429bfbe4d6b60fdafb2ecd",
+          "url": "https://github.com/leanprover-community/iris-lean.git"
+        },
+        {
+          "type": "git",
+          "name": "batteries",
+          "scope": "leanprover-community",
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+          "inputRev": "v4.36.0",
+          "url": "https://github.com/leanprover-community/batteries"
+        },
+        {
+          "type": "git",
+          "name": "Qq",
+          "scope": "leanprover-community",
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "ff055a2fcc835935e0ae607339b455a5f5896b4b",
+          "inputRev": "v4.36.0",
+          "url": "https://github.com/leanprover-community/quote4"
+        }
+      ]
+    }
+  ]
+}

@@ -1,11 +1,37 @@
 {
-  "schemaVersion": "1.2.0",
+  "schemaVersion": "1.3.0",
   "data": [
     {
-      "version": "1.0.1",
-      "revision": "4d305b987603d93969429f7936890bdd64910747",
-      "date": "2026-08-06T23:02:54Z",
-      "tag": null,
+      "version": "1.1.0",
+      "revision": "425e8ebd94664326f8e4c22e25a4dabe1420a623",
+      "date": "2026-09-01T09:29:03Z",
+      "tag": "v1.1.0",
+      "toolchain": "leanprover/lean4:v4.32.1",
+      "platformIndependent": null,
+      "license": "Apache-2.0",
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE",
+        "/home/runner/work/reservoir/reservoir/testbed/repo/NOTICE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "lean-grpc",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "0887548b7fdfea9fe76d645514f42e8206cee270",
+          "inputRev": "v1.1.0",
+          "url": "https://github.com/RileyBetts/lean-grpc.git"
+        }
+      ]
+    },
+    {
+      "version": "1.1.0",
+      "revision": "425e8ebd94664326f8e4c22e25a4dabe1420a623",
+      "date": "2026-09-01T09:29:03Z",
+      "tag": "v1.1.0",
       "toolchain": "leanprover/lean4:v4.32.1",
       "platformIndependent": null,
       "license": "Apache-2.0",
