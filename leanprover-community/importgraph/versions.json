@@ -3,10 +3,10 @@
   "data": [
     {
       "version": "0.0.0",
-      "revision": "5367cb7fd6fc27cccab7924403700b02f1b04304",
-      "date": "2026-12-17T11:12:34Z",
-      "tag": "v4.38.0-rc1",
-      "toolchain": "leanprover/lean4:v4.38.0-rc1",
+      "revision": "f056aa77bfb9d33973444dc50bde42e58afbdc39",
+      "date": "2026-12-19T12:12:41Z",
+      "tag": "v4.38.0-rc2",
+      "toolchain": "leanprover/lean4:v4.38.0-rc2",
       "platformIndependent": null,
       "license": "Apache-2.0",
       "licenseFiles": [
@@ -20,8 +20,33 @@
           "scope": "leanprover",
           "version": "0.0.0",
           "transitive": false,
-          "rev": "9fa0fa47ad078749f0fb4d8de1ba707bf5bdda01",
-          "inputRev": "v4.38.0-rc1",
+          "rev": "176e4337311004b244d9b1ff6574406153a40960",
+          "inputRev": "v4.38.0-rc2",
+          "url": "https://github.com/leanprover/lean4-cli"
+        }
+      ]
+    },
+    {
+      "version": "0.0.0",
+      "revision": "f056aa77bfb9d33973444dc50bde42e58afbdc39",
+      "date": "2026-12-19T12:12:41Z",
+      "tag": "v4.38.0-rc2",
+      "toolchain": "leanprover/lean4:v4.38.0-rc2",
+      "platformIndependent": null,
+      "license": "Apache-2.0",
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "Cli",
+          "scope": "leanprover",
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "176e4337311004b244d9b1ff6574406153a40960",
+          "inputRev": "v4.38.0-rc2",
           "url": "https://github.com/leanprover/lean4-cli"
         }
       ]
@@ -33,9 +58,9 @@
       "tag": "v4.38.0-rc1",
       "toolchain": "leanprover/lean4:v4.38.0-rc1",
       "platformIndependent": null,
-      "license": "Apache-2.0",
+      "license": null,
       "licenseFiles": [
-        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+        "LICENSE"
       ],
       "readmeFile": "README.md",
       "dependencies": [
@@ -883,9 +908,9 @@
       "tag": "v4.28.0",
       "toolchain": "leanprover/lean4:v4.28.0",
       "platformIndependent": null,
-      "license": "Apache-2.0",
+      "license": null,
       "licenseFiles": [
-        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+        "LICENSE"
       ],
       "readmeFile": "README.md",
       "dependencies": [
@@ -958,9 +983,9 @@
       "tag": "v4.27.0-rc1",
       "toolchain": "leanprover/lean4:v4.27.0-rc1",
       "platformIndependent": null,
-      "license": "Apache-2.0",
+      "license": null,
       "licenseFiles": [
-        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+        "LICENSE"
       ],
       "readmeFile": "README.md",
       "dependencies": [

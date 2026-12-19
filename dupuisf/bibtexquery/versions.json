@@ -3,10 +3,10 @@
   "data": [
     {
       "version": "0.0.0",
-      "revision": "e9e4ffa5bdca81af50369eb8ecf18382eb4c6f0b",
-      "date": "2026-12-17T11:04:14Z",
-      "tag": "v4.38.0-rc1",
-      "toolchain": "leanprover/lean4:v4.38.0-rc1",
+      "revision": "b065468f26a7619fab01ccbb3b0b7d8bdfb68869",
+      "date": "2026-12-19T12:08:05Z",
+      "tag": "v4.38.0-rc2",
+      "toolchain": "leanprover/lean4:v4.38.0-rc2",
       "platformIndependent": null,
       "license": null,
       "licenseFiles": [
@@ -20,7 +20,32 @@
           "scope": "fgdorais",
           "version": "0.0.0",
           "transitive": false,
-          "rev": "c5b019bc1fcdc07941345182efeb017fc3ed6fd2",
+          "rev": "2ab6be9ac3d64ef594852c5d12ea8a211ecd2035",
+          "inputRev": "main",
+          "url": "https://github.com/fgdorais/lean4-unicode-basic"
+        }
+      ]
+    },
+    {
+      "version": "0.0.0",
+      "revision": "b065468f26a7619fab01ccbb3b0b7d8bdfb68869",
+      "date": "2026-12-19T12:08:05Z",
+      "tag": "v4.38.0-rc2",
+      "toolchain": "leanprover/lean4:v4.38.0-rc2",
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "UnicodeBasic",
+          "scope": "fgdorais",
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "2ab6be9ac3d64ef594852c5d12ea8a211ecd2035",
           "inputRev": "main",
           "url": "https://github.com/fgdorais/lean4-unicode-basic"
         }
@@ -35,7 +60,7 @@
       "platformIndependent": null,
       "license": null,
       "licenseFiles": [
-        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+        "LICENSE"
       ],
       "readmeFile": "README.md",
       "dependencies": [
@@ -310,7 +335,7 @@
       "platformIndependent": null,
       "license": null,
       "licenseFiles": [
-        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+        "LICENSE"
       ],
       "readmeFile": "README.md",
       "dependencies": [

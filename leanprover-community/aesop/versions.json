@@ -3,10 +3,10 @@
   "data": [
     {
       "version": "0.0.0",
-      "revision": "81b3292c3757f0e7ba906c9ddfd36aa22f6bccd6",
-      "date": "2026-12-17T11:12:31Z",
-      "tag": "v4.38.0-rc1",
-      "toolchain": "leanprover/lean4:v4.38.0-rc1",
+      "revision": "f87ccd51e281863b9c2122609584fed4e6146ead",
+      "date": "2026-12-19T12:11:41Z",
+      "tag": "v4.38.0-rc2",
+      "toolchain": "leanprover/lean4:v4.38.0-rc2",
       "platformIndependent": true,
       "license": null,
       "licenseFiles": [
@@ -20,8 +20,33 @@
           "scope": "leanprover-community",
           "version": "0.0.0",
           "transitive": false,
-          "rev": "8002ef06ee5effdaac88429206cffe6a99bd5bfc",
-          "inputRev": "v4.38.0-rc1",
+          "rev": "208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4",
+          "inputRev": "v4.38.0-rc2",
+          "url": "https://github.com/leanprover-community/batteries"
+        }
+      ]
+    },
+    {
+      "version": "0.0.0",
+      "revision": "f87ccd51e281863b9c2122609584fed4e6146ead",
+      "date": "2026-12-19T12:11:41Z",
+      "tag": "v4.38.0-rc2",
+      "toolchain": "leanprover/lean4:v4.38.0-rc2",
+      "platformIndependent": true,
+      "license": null,
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "batteries",
+          "scope": "leanprover-community",
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4",
+          "inputRev": "v4.38.0-rc2",
           "url": "https://github.com/leanprover-community/batteries"
         }
       ]
@@ -32,10 +57,10 @@
       "date": "2026-12-17T11:12:31Z",
       "tag": "v4.38.0-rc1",
       "toolchain": "leanprover/lean4:v4.38.0-rc1",
-      "platformIndependent": true,
+      "platformIndependent": null,
       "license": null,
       "licenseFiles": [
-        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+        "LICENSE"
       ],
       "readmeFile": "README.md",
       "dependencies": [
@@ -882,10 +907,10 @@
       "date": "2026-02-16T13:49:34Z",
       "tag": "v4.28.0",
       "toolchain": "leanprover/lean4:v4.28.0",
-      "platformIndependent": true,
+      "platformIndependent": null,
       "license": null,
       "licenseFiles": [
-        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+        "LICENSE"
       ],
       "readmeFile": "README.md",
       "dependencies": [
@@ -907,10 +932,10 @@
       "date": "2026-01-26T06:47:47Z",
       "tag": "v4.28.0-rc1",
       "toolchain": "leanprover/lean4:v4.28.0-rc1",
-      "platformIndependent": true,
+      "platformIndependent": null,
       "license": null,
       "licenseFiles": [
-        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+        "LICENSE"
       ],
       "readmeFile": "README.md",
       "dependencies": [
