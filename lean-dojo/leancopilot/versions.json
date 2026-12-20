@@ -3,10 +3,10 @@
   "data": [
     {
       "version": "0.0.0",
-      "revision": "ee9eb62cf3357d0991ce942f718ce0dafc75dc73",
-      "date": "2026-11-16T22:51:59Z",
-      "tag": "v4.36.0",
-      "toolchain": "leanprover/lean4:v4.36.0",
+      "revision": "4e12e03b20a97a65a595c8a68770ec7f1c308665",
+      "date": "2026-12-20T05:40:32Z",
+      "tag": "v4.37.1",
+      "toolchain": "leanprover/lean4:v4.37.1",
       "platformIndependent": null,
       "license": null,
       "licenseFiles": [
@@ -20,8 +20,8 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": false,
-          "rev": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a",
-          "inputRev": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a",
+          "rev": "ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2",
+          "inputRev": "ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2",
           "url": "https://github.com/leanprover-community/aesop"
         },
         {
@@ -30,8 +30,43 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": false,
-          "rev": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
-          "inputRev": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+          "rev": "18769424d1fbdc9c879be31a1c59d2f3aa5622b1",
+          "inputRev": "18769424d1fbdc9c879be31a1c59d2f3aa5622b1",
+          "url": "https://github.com/leanprover-community/batteries.git"
+        }
+      ]
+    },
+    {
+      "version": "0.0.0",
+      "revision": "4e12e03b20a97a65a595c8a68770ec7f1c308665",
+      "date": "2026-12-20T05:40:32Z",
+      "tag": "v4.37.1",
+      "toolchain": "leanprover/lean4:v4.37.1",
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "aesop",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2",
+          "inputRev": "ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2",
+          "url": "https://github.com/leanprover-community/aesop"
+        },
+        {
+          "type": "git",
+          "name": "batteries",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "18769424d1fbdc9c879be31a1c59d2f3aa5622b1",
+          "inputRev": "18769424d1fbdc9c879be31a1c59d2f3aa5622b1",
           "url": "https://github.com/leanprover-community/batteries.git"
         }
       ]

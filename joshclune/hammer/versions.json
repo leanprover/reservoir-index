@@ -3,10 +3,10 @@
   "data": [
     {
       "version": "0.0.0",
-      "revision": "93ab54b694b29352ac4a5862cd218a314c4501bd",
-      "date": "2026-11-26T03:10:08Z",
-      "tag": "v4.36.0",
-      "toolchain": "leanprover/lean4:v4.36.0",
+      "revision": "3b13fb04598de5655fbcc8b678efd43d6eff6ad1",
+      "date": "2026-12-20T06:50:38Z",
+      "tag": "v4.37.0",
+      "toolchain": "leanprover/lean4:v4.37.0",
       "platformIndependent": null,
       "license": null,
       "licenseFiles": [
@@ -20,8 +20,8 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": false,
-          "rev": "0958200fe25740c5a171bb2bf67559d631165d59",
-          "inputRev": "v4.36.0",
+          "rev": "abc6eddb881d0bf3d5616a9908c26462923a495b",
+          "inputRev": "v4.37.0",
           "url": "https://github.com/leanprover-community/duper.git"
         },
         {
@@ -30,8 +30,8 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": false,
-          "rev": "c11ac54de44b5e0218ac01239d70c7bd9950ef87",
-          "inputRev": "c11ac54de44b5e0218ac01239d70c7bd9950ef87",
+          "rev": "0f959736c07c7f0b49812b84bf4ef8b3534a6c3b",
+          "inputRev": "0f959736c07c7f0b49812b84bf4ef8b3534a6c3b",
           "url": "https://github.com/ufmg-smite/lean-smt.git"
         },
         {
@@ -40,8 +40,8 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": false,
-          "rev": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a",
-          "inputRev": "v4.36.0",
+          "rev": "ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2",
+          "inputRev": "v4.37.0",
           "url": "https://github.com/leanprover-community/aesop"
         },
         {
@@ -50,8 +50,8 @@
           "scope": "chasenorman",
           "version": "0.0.0",
           "transitive": false,
-          "rev": "3dc6a0f8634259b4e3da3a7dd1549b4e222b7a36",
-          "inputRev": "v4.36.0",
+          "rev": "30746ea4fda4bbf372a3aef2f1b65c39d620a81c",
+          "inputRev": "v4.37.0",
           "url": "https://github.com/chasenorman/PremiseSelection"
         },
         {
@@ -60,8 +60,8 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": true,
-          "rev": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
-          "inputRev": "v4.36.0",
+          "rev": "18769424d1fbdc9c879be31a1c59d2f3aa5622b1",
+          "inputRev": "v4.37.0",
           "url": "https://github.com/leanprover-community/batteries"
         },
         {
@@ -70,8 +70,8 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": true,
-          "rev": "1b07c5c089785e5811165f2c67d11ec3ffb3e58c",
-          "inputRev": "v4.36.0",
+          "rev": "5243d4b87ca694e93b5d9732abc00df0c6d8fe62",
+          "inputRev": "v4.37.0",
           "url": "https://github.com/leanprover-community/lean-auto.git"
         },
         {
@@ -80,8 +80,8 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": true,
-          "rev": "ff055a2fcc835935e0ae607339b455a5f5896b4b",
-          "inputRev": "v4.36.0",
+          "rev": "18f91fdfbd847b5caa9f53cab0431d61a070bb7e",
+          "inputRev": "v4.37.0",
           "url": "https://github.com/leanprover-community/quote4"
         },
         {
@@ -90,8 +90,103 @@
           "scope": null,
           "version": "0.0.0",
           "transitive": true,
-          "rev": "8744fd2b77e226858177cd41de600b7ff6041fa9",
-          "inputRev": "8744fd2",
+          "rev": "25ee3a853ba38bfdcac65c146331fe8320a380ab",
+          "inputRev": "25ee3a8",
+          "url": "https://github.com/abdoo8080/lean-cvc5.git"
+        }
+      ]
+    },
+    {
+      "version": "0.0.0",
+      "revision": "3b13fb04598de5655fbcc8b678efd43d6eff6ad1",
+      "date": "2026-12-20T06:50:38Z",
+      "tag": "v4.37.0",
+      "toolchain": "leanprover/lean4:v4.37.0",
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "Duper",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "abc6eddb881d0bf3d5616a9908c26462923a495b",
+          "inputRev": "v4.37.0",
+          "url": "https://github.com/leanprover-community/duper.git"
+        },
+        {
+          "type": "git",
+          "name": "Smt",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "0f959736c07c7f0b49812b84bf4ef8b3534a6c3b",
+          "inputRev": "0f959736c07c7f0b49812b84bf4ef8b3534a6c3b",
+          "url": "https://github.com/ufmg-smite/lean-smt.git"
+        },
+        {
+          "type": "git",
+          "name": "aesop",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2",
+          "inputRev": "v4.37.0",
+          "url": "https://github.com/leanprover-community/aesop"
+        },
+        {
+          "type": "git",
+          "name": "PremiseSelection",
+          "scope": "chasenorman",
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "30746ea4fda4bbf372a3aef2f1b65c39d620a81c",
+          "inputRev": "v4.37.0",
+          "url": "https://github.com/chasenorman/PremiseSelection"
+        },
+        {
+          "type": "git",
+          "name": "batteries",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "18769424d1fbdc9c879be31a1c59d2f3aa5622b1",
+          "inputRev": "v4.37.0",
+          "url": "https://github.com/leanprover-community/batteries"
+        },
+        {
+          "type": "git",
+          "name": "auto",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "5243d4b87ca694e93b5d9732abc00df0c6d8fe62",
+          "inputRev": "v4.37.0",
+          "url": "https://github.com/leanprover-community/lean-auto.git"
+        },
+        {
+          "type": "git",
+          "name": "quote4",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "18f91fdfbd847b5caa9f53cab0431d61a070bb7e",
+          "inputRev": "v4.37.0",
+          "url": "https://github.com/leanprover-community/quote4"
+        },
+        {
+          "type": "git",
+          "name": "cvc5",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "25ee3a853ba38bfdcac65c146331fe8320a380ab",
+          "inputRev": "25ee3a8",
           "url": "https://github.com/abdoo8080/lean-cvc5.git"
         }
       ]
