@@ -3,9 +3,54 @@
   "data": [
     {
       "version": "0.0.0",
-      "revision": "cc29e52d40ad54cf3d0d5b030abab56950ec1a13",
-      "date": "2026-12-22T13:46:23Z",
+      "revision": "af9b63b6a51ffe6e750cd2563cb1577ae729a13f",
+      "date": "2026-12-23T06:06:31Z",
       "tag": null,
+      "toolchain": "leanprover/lean4:v4.38.0-rc2",
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "git",
+          "name": "lean_object_model",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "a0d0ca0a785307b3b787a181ef4dd2a0e674882d",
+          "inputRev": "a0d0ca0a785307b3b787a181ef4dd2a0e674882d",
+          "url": "https://github.com/kim-em/lean-object-model"
+        },
+        {
+          "type": "git",
+          "name": "Kraken",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "c14249854a62efbb8bd149cf5e38c17c8aeee07d",
+          "inputRev": "c14249854a62efbb8bd149cf5e38c17c8aeee07d",
+          "url": "https://github.com/kim-em/kraken"
+        },
+        {
+          "type": "git",
+          "name": "hardwarefloat",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "030807f8bd929ce34eda7fadeb0fca2bf5cbc990",
+          "inputRev": "v4.38.0-rc1",
+          "url": "https://github.com/kim-em/lean-hardware-float"
+        }
+      ]
+    },
+    {
+      "version": "0.0.0",
+      "revision": "e8a29f3532032abe917174d03cea6aa6ccc563a5",
+      "date": "2026-12-22T22:12:16Z",
+      "tag": "v1.0.6",
       "toolchain": "leanprover/lean4:v4.38.0-rc2",
       "platformIndependent": null,
       "license": null,
