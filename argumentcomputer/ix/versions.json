@@ -5,7 +5,190 @@
       "version": "0.5.0",
       "revision": "c160d10a6ef6959f48dbc7e68c3a400a0b361207",
       "date": "2026-12-24T13:52:11Z",
-      "tag": null,
+      "tag": "v0.5.0",
+      "toolchain": "leanprover/lean4:v4.34.1",
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [],
+      "readmeFile": "README.md",
+      "dependencies": [
+        {
+          "type": "path",
+          "name": "ix-ck",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": null,
+          "inputRev": null,
+          "url": null
+        },
+        {
+          "type": "git",
+          "name": "batteries",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "f2effa3d803fda822b1f97b806c47cf2adfbcbc2",
+          "inputRev": "v4.34.0",
+          "url": "https://github.com/leanprover-community/batteries"
+        },
+        {
+          "type": "git",
+          "name": "Cli",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204",
+          "inputRev": "v4.34.0",
+          "url": "https://github.com/leanprover/lean4-cli"
+        },
+        {
+          "type": "git",
+          "name": "Blake3",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "3f8b805614a0bae1c033469ff893a8f0ee85f601",
+          "inputRev": "3f8b805614a0bae1c033469ff893a8f0ee85f601",
+          "url": "https://github.com/argumentcomputer/Blake3.lean"
+        },
+        {
+          "type": "git",
+          "name": "LSpec",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "b12338b60c87cc2d2dfeeeaa16d859100ec038c8",
+          "inputRev": "b12338b60c87cc2d2dfeeeaa16d859100ec038c8",
+          "url": "https://github.com/argumentcomputer/LSpec"
+        },
+        {
+          "type": "git",
+          "name": "certifri-proofs",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "64a17ec8d298f210850c74394c3092d85d00b8f4",
+          "inputRev": "64a17ec8d298f210850c74394c3092d85d00b8f4",
+          "url": "https://github.com/argumentcomputer/CertiFRI"
+        },
+        {
+          "type": "git",
+          "name": "certifri",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": "64a17ec8d298f210850c74394c3092d85d00b8f4",
+          "inputRev": "64a17ec8d298f210850c74394c3092d85d00b8f4",
+          "url": "https://github.com/argumentcomputer/CertiFRI"
+        },
+        {
+          "type": "path",
+          "name": "multiStark",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": null,
+          "inputRev": null,
+          "url": null
+        },
+        {
+          "type": "path",
+          "name": "ixvm_a",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": null,
+          "inputRev": null,
+          "url": null
+        },
+        {
+          "type": "path",
+          "name": "aiur",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": false,
+          "rev": null,
+          "inputRev": null,
+          "url": null
+        },
+        {
+          "type": "git",
+          "name": "mathlib",
+          "scope": null,
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+          "inputRev": "v4.34.1",
+          "url": "https://github.com/leanprover-community/mathlib4"
+        },
+        {
+          "type": "git",
+          "name": "plausible",
+          "scope": "leanprover-community",
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "118aa17ee84656b8bd727fef7c458ee8c833385c",
+          "inputRev": "main",
+          "url": "https://github.com/leanprover-community/plausible"
+        },
+        {
+          "type": "git",
+          "name": "LeanSearchClient",
+          "scope": "leanprover-community",
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "ddf04cf3949fa556442341e87d47f9f6e6074707",
+          "inputRev": "main",
+          "url": "https://github.com/leanprover-community/LeanSearchClient"
+        },
+        {
+          "type": "git",
+          "name": "importGraph",
+          "scope": "leanprover-community",
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "e928b72544873815af278d38681b31c0293588e3",
+          "inputRev": "main",
+          "url": "https://github.com/leanprover-community/import-graph"
+        },
+        {
+          "type": "git",
+          "name": "proofwidgets",
+          "scope": "leanprover-community",
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "106ff4fafc74ef4ac99d81dbf3ab399118f497a5",
+          "inputRev": "main",
+          "url": "https://github.com/leanprover-community/ProofWidgets4"
+        },
+        {
+          "type": "git",
+          "name": "aesop",
+          "scope": "leanprover-community",
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "355695d523e41d0554926416cba2a2b3544fbbc9",
+          "inputRev": "master",
+          "url": "https://github.com/leanprover-community/aesop"
+        },
+        {
+          "type": "git",
+          "name": "Qq",
+          "scope": "leanprover-community",
+          "version": "0.0.0",
+          "transitive": true,
+          "rev": "6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259",
+          "inputRev": "master",
+          "url": "https://github.com/leanprover-community/quote4"
+        }
+      ]
+    },
+    {
+      "version": "0.5.0",
+      "revision": "c160d10a6ef6959f48dbc7e68c3a400a0b361207",
+      "date": "2026-12-24T13:52:11Z",
+      "tag": "v0.5.0",
       "toolchain": "leanprover/lean4:v4.34.1",
       "platformIndependent": null,
       "license": null,
