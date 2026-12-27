@@ -3,14 +3,14 @@
   "data": [
     {
       "version": "0.1.0",
-      "revision": "606c8f1009056215ad038caa053bd90e4ab76253",
-      "date": "2026-12-21T00:45:13Z",
+      "revision": "20479c8859783ad743932e574a3798e16bdc9d31",
+      "date": "2026-12-27T01:10:11Z",
       "tag": null,
       "toolchain": "leanprover/lean4:v4.29.0-rc4",
       "platformIndependent": null,
       "license": null,
       "licenseFiles": [
-        "LICENSE"
+        "/home/runner/work/reservoir/reservoir/testbed/repo/LICENSE"
       ],
       "readmeFile": "README.md",
       "dependencies": [
@@ -107,9 +107,51 @@
       ]
     },
     {
-      "version": "0.1.0",
-      "revision": "530917b19d679ab016de25ef1dcd8f973d7641d6",
-      "date": "2026-03-09T04:50:31Z",
+      "version": "0.0.0",
+      "revision": "75e0cf8a022871770d9be0e43a9145f7c9cc9439",
+      "date": "2026-12-25T17:08:57Z",
+      "tag": "v1.0.0",
+      "toolchain": null,
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": []
+    },
+    {
+      "version": "0.0.0",
+      "revision": "9910be5560cf26f80d6b8de2543c233fcafd09e3",
+      "date": "2026-12-25T17:08:57Z",
+      "tag": "v1.0.1",
+      "toolchain": null,
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": []
+    },
+    {
+      "version": "0.0.0",
+      "revision": "9910be5560cf26f80d6b8de2543c233fcafd09e3",
+      "date": "2026-12-25T17:08:57Z",
+      "tag": "v1.0.2",
+      "toolchain": null,
+      "platformIndependent": null,
+      "license": null,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "readmeFile": "README.md",
+      "dependencies": []
+    },
+    {
+      "version": "0.0.0",
+      "revision": "37115e583921a33b05a6b3a69e83e90418372c00",
+      "date": "2026-12-25T17:08:57Z",
       "tag": "v2",
       "toolchain": "leanprover/lean4:v4.29.0-rc4",
       "platformIndependent": null,
@@ -207,321 +249,6 @@
           "transitive": true,
           "rev": "06c8b4d690d9b7ef98d594672bbdaa618156215a",
           "inputRev": "v4.29.0-rc4",
-          "url": "https://github.com/leanprover/lean4-cli"
-        }
-      ]
-    },
-    {
-      "version": "0.1.0",
-      "revision": "238a6cbc4f08b488eed431431783dc439576ad06",
-      "date": "2026-03-06T16:13:10Z",
-      "tag": "v1.0.1",
-      "toolchain": "leanprover/lean4:v4.26.0-rc2",
-      "platformIndependent": null,
-      "license": null,
-      "licenseFiles": [
-        "LICENSE"
-      ],
-      "readmeFile": "README.md",
-      "dependencies": [
-        {
-          "type": "git",
-          "name": "mathlib",
-          "scope": null,
-          "version": "0.0.0",
-          "transitive": false,
-          "rev": "8f62007a980111b87be592665493301acbb05ea4",
-          "inputRev": null,
-          "url": "https://github.com/leanprover-community/mathlib4.git"
-        },
-        {
-          "type": "git",
-          "name": "plausible",
-          "scope": "leanprover-community",
-          "version": "0.0.0",
-          "transitive": true,
-          "rev": "74835c84b38e4070b8240a063c6417c767e551ae",
-          "inputRev": "main",
-          "url": "https://github.com/leanprover-community/plausible"
-        },
-        {
-          "type": "git",
-          "name": "LeanSearchClient",
-          "scope": "leanprover-community",
-          "version": "0.0.0",
-          "transitive": true,
-          "rev": "3591c3f664ac3719c4c86e4483e21e228707bfa2",
-          "inputRev": "main",
-          "url": "https://github.com/leanprover-community/LeanSearchClient"
-        },
-        {
-          "type": "git",
-          "name": "importGraph",
-          "scope": "leanprover-community",
-          "version": "0.0.0",
-          "transitive": true,
-          "rev": "55071afabe2966180b96a6a01f7fdc6661bf7bb4",
-          "inputRev": "main",
-          "url": "https://github.com/leanprover-community/import-graph"
-        },
-        {
-          "type": "git",
-          "name": "proofwidgets",
-          "scope": "leanprover-community",
-          "version": "0.0.0",
-          "transitive": true,
-          "rev": "2aaad968dd10a168b644b6a5afd4b92496af4710",
-          "inputRev": "v0.0.82",
-          "url": "https://github.com/leanprover-community/ProofWidgets4"
-        },
-        {
-          "type": "git",
-          "name": "aesop",
-          "scope": "leanprover-community",
-          "version": "0.0.0",
-          "transitive": true,
-          "rev": "d64436048ff3caeee542c4ee8b1a8b85ea635145",
-          "inputRev": "master",
-          "url": "https://github.com/leanprover-community/aesop"
-        },
-        {
-          "type": "git",
-          "name": "Qq",
-          "scope": "leanprover-community",
-          "version": "0.0.0",
-          "transitive": true,
-          "rev": "a31845b5557fd5e47d52b9e2977a1b0eff3c38c3",
-          "inputRev": "master",
-          "url": "https://github.com/leanprover-community/quote4"
-        },
-        {
-          "type": "git",
-          "name": "batteries",
-          "scope": "leanprover-community",
-          "version": "0.0.0",
-          "transitive": true,
-          "rev": "44cdfa76dc744fb0cd356457dcdcc5366ec647ac",
-          "inputRev": "main",
-          "url": "https://github.com/leanprover-community/batteries"
-        },
-        {
-          "type": "git",
-          "name": "Cli",
-          "scope": "leanprover",
-          "version": "0.0.0",
-          "transitive": true,
-          "rev": "7e1ced9e049a4fab2508980ec4877ca9c46dffc9",
-          "inputRev": "v4.26.0-rc2",
-          "url": "https://github.com/leanprover/lean4-cli"
-        }
-      ]
-    },
-    {
-      "version": "0.1.0",
-      "revision": "238a6cbc4f08b488eed431431783dc439576ad06",
-      "date": "2026-03-06T16:13:10Z",
-      "tag": "v1.0.2",
-      "toolchain": "leanprover/lean4:v4.26.0-rc2",
-      "platformIndependent": null,
-      "license": null,
-      "licenseFiles": [
-        "LICENSE"
-      ],
-      "readmeFile": "README.md",
-      "dependencies": [
-        {
-          "type": "git",
-          "name": "mathlib",
-          "scope": null,
-          "version": "0.0.0",
-          "transitive": false,
-          "rev": "8f62007a980111b87be592665493301acbb05ea4",
-          "inputRev": null,
-          "url": "https://github.com/leanprover-community/mathlib4.git"
-        },
-        {
-          "type": "git",
-          "name": "plausible",
-          "scope": "leanprover-community",
-          "version": "0.0.0",
-          "transitive": true,
-          "rev": "74835c84b38e4070b8240a063c6417c767e551ae",
-          "inputRev": "main",
-          "url": "https://github.com/leanprover-community/plausible"
-        },
-        {
-          "type": "git",
-          "name": "LeanSearchClient",
-          "scope": "leanprover-community",
-          "version": "0.0.0",
-          "transitive": true,
-          "rev": "3591c3f664ac3719c4c86e4483e21e228707bfa2",
-          "inputRev": "main",
-          "url": "https://github.com/leanprover-community/LeanSearchClient"
-        },
-        {
-          "type": "git",
-          "name": "importGraph",
-          "scope": "leanprover-community",
-          "version": "0.0.0",
-          "transitive": true,
-          "rev": "55071afabe2966180b96a6a01f7fdc6661bf7bb4",
-          "inputRev": "main",
-          "url": "https://github.com/leanprover-community/import-graph"
-        },
-        {
-          "type": "git",
-          "name": "proofwidgets",
-          "scope": "leanprover-community",
-          "version": "0.0.0",
-          "transitive": true,
-          "rev": "2aaad968dd10a168b644b6a5afd4b92496af4710",
-          "inputRev": "v0.0.82",
-          "url": "https://github.com/leanprover-community/ProofWidgets4"
-        },
-        {
-          "type": "git",
-          "name": "aesop",
-          "scope": "leanprover-community",
-          "version": "0.0.0",
-          "transitive": true,
-          "rev": "d64436048ff3caeee542c4ee8b1a8b85ea635145",
-          "inputRev": "master",
-          "url": "https://github.com/leanprover-community/aesop"
-        },
-        {
-          "type": "git",
-          "name": "Qq",
-          "scope": "leanprover-community",
-          "version": "0.0.0",
-          "transitive": true,
-          "rev": "a31845b5557fd5e47d52b9e2977a1b0eff3c38c3",
-          "inputRev": "master",
-          "url": "https://github.com/leanprover-community/quote4"
-        },
-        {
-          "type": "git",
-          "name": "batteries",
-          "scope": "leanprover-community",
-          "version": "0.0.0",
-          "transitive": true,
-          "rev": "44cdfa76dc744fb0cd356457dcdcc5366ec647ac",
-          "inputRev": "main",
-          "url": "https://github.com/leanprover-community/batteries"
-        },
-        {
-          "type": "git",
-          "name": "Cli",
-          "scope": "leanprover",
-          "version": "0.0.0",
-          "transitive": true,
-          "rev": "7e1ced9e049a4fab2508980ec4877ca9c46dffc9",
-          "inputRev": "v4.26.0-rc2",
-          "url": "https://github.com/leanprover/lean4-cli"
-        }
-      ]
-    },
-    {
-      "version": "0.1.0",
-      "revision": "0681dd9aef476fd707d94a567ec7cce60795c213",
-      "date": "2026-03-06T15:03:54Z",
-      "tag": "v1.0.0",
-      "toolchain": "leanprover/lean4:v4.26.0-rc2",
-      "platformIndependent": null,
-      "license": null,
-      "licenseFiles": [
-        "LICENSE"
-      ],
-      "readmeFile": "README.md",
-      "dependencies": [
-        {
-          "type": "git",
-          "name": "mathlib",
-          "scope": null,
-          "version": "0.0.0",
-          "transitive": false,
-          "rev": "8f62007a980111b87be592665493301acbb05ea4",
-          "inputRev": null,
-          "url": "https://github.com/leanprover-community/mathlib4.git"
-        },
-        {
-          "type": "git",
-          "name": "plausible",
-          "scope": "leanprover-community",
-          "version": "0.0.0",
-          "transitive": true,
-          "rev": "74835c84b38e4070b8240a063c6417c767e551ae",
-          "inputRev": "main",
-          "url": "https://github.com/leanprover-community/plausible"
-        },
-        {
-          "type": "git",
-          "name": "LeanSearchClient",
-          "scope": "leanprover-community",
-          "version": "0.0.0",
-          "transitive": true,
-          "rev": "3591c3f664ac3719c4c86e4483e21e228707bfa2",
-          "inputRev": "main",
-          "url": "https://github.com/leanprover-community/LeanSearchClient"
-        },
-        {
-          "type": "git",
-          "name": "importGraph",
-          "scope": "leanprover-community",
-          "version": "0.0.0",
-          "transitive": true,
-          "rev": "55071afabe2966180b96a6a01f7fdc6661bf7bb4",
-          "inputRev": "main",
-          "url": "https://github.com/leanprover-community/import-graph"
-        },
-        {
-          "type": "git",
-          "name": "proofwidgets",
-          "scope": "leanprover-community",
-          "version": "0.0.0",
-          "transitive": true,
-          "rev": "2aaad968dd10a168b644b6a5afd4b92496af4710",
-          "inputRev": "v0.0.82",
-          "url": "https://github.com/leanprover-community/ProofWidgets4"
-        },
-        {
-          "type": "git",
-          "name": "aesop",
-          "scope": "leanprover-community",
-          "version": "0.0.0",
-          "transitive": true,
-          "rev": "d64436048ff3caeee542c4ee8b1a8b85ea635145",
-          "inputRev": "master",
-          "url": "https://github.com/leanprover-community/aesop"
-        },
-        {
-          "type": "git",
-          "name": "Qq",
-          "scope": "leanprover-community",
-          "version": "0.0.0",
-          "transitive": true,
-          "rev": "a31845b5557fd5e47d52b9e2977a1b0eff3c38c3",
-          "inputRev": "master",
-          "url": "https://github.com/leanprover-community/quote4"
-        },
-        {
-          "type": "git",
-          "name": "batteries",
-          "scope": "leanprover-community",
-          "version": "0.0.0",
-          "transitive": true,
-          "rev": "44cdfa76dc744fb0cd356457dcdcc5366ec647ac",
-          "inputRev": "main",
-          "url": "https://github.com/leanprover-community/batteries"
-        },
-        {
-          "type": "git",
-          "name": "Cli",
-          "scope": "leanprover",
-          "version": "0.0.0",
-          "transitive": true,
-          "rev": "7e1ced9e049a4fab2508980ec4877ca9c46dffc9",
-          "inputRev": "v4.26.0-rc2",
           "url": "https://github.com/leanprover/lean4-cli"
         }
       ]
